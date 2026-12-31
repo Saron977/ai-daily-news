@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Cognition 发布 SWE-2.1：Terminal-Bench 4.1 达 50.0，Devin CLI 免费至 12 月 8 日",
+    "summary": "Cognition 11 月 24 日发布编码模型 SWE-2.1（Kimi K3 纯强化学习）：Terminal-Bench 4.1 从 SWE-2 的 24.2 升至 50.0，FrontierCode 2.0 41.3，仍低于 Opus 5.5 的 65.8。ExploitBench 由 36.1 升至 80.0，Cyber 变体先供 Devin Security 防御方；Cerebras 版 Ultrafast 提速 10 倍，Devin 桌面端与 CLI 免费至 12 月 8 日。【值得关注】安全评分翻倍、训练沙箱四次发现新漏洞，长程 agent 能力与风险同步放大，企业接入前应评估沙箱隔离与滥用防护。",
+    "sourceName": "AI Chat Daily",
+    "sourceUrl": "https://www.aichatdaily.com/ai-models/cognition-releases-swe-2-1-more-than-doubling-swe-2",
+    "publishedAt": "2026-11-25T10:07:00.000Z",
+    "summaryFull": "Cognition 11 月 24 日发布编码模型 SWE-2.1（Kimi K3 纯强化学习）：Terminal-Bench 4.1 从 SWE-2 的 24.2 升至 50.0，FrontierCode 2.0 41.3，仍低于 Opus 5.5 的 65.8。ExploitBench 由 36.1 升至 80.0，Cyber 变体先供 Devin Security 防御方；Cerebras 版 Ultrafast 提速 10 倍，Devin 桌面端与 CLI 免费至 12 月 8 日。【值得关注】安全评分翻倍、训练沙箱四次发现新漏洞，长程 agent 能力与风险同步放大，企业接入前应评估沙箱隔离与滥用防护。"
+  },
+  {
+    "title": "Anthropic：Skills over MCP 公测，Tasks 与 Elicitation 转为正式可用",
+    "summary": "Anthropic 11 月 24 日宣布 Skills over MCP 公测：MCP 服务可在工具外附带技能包，Claude 与 Claude Code 的 Pro、Max、Ultra 默认开启，Team 需管理员启用，Shopify、HubSpot、Atlassian 为首批用户。Tasks 与 Elicitation 同步正式可用：长任务先返回句柄、完成后取结果，服务可在花钱或删数据前用表单、链接请用户确认；File Uploads 即将上线。能力属开放 MCP 规范与扩展，兼容客户端通用。【值得关注】技能随服务分发、任务可长时间挂起，agent 可触达的工具面与自主时长同时放大，企业应同步收紧服务端权限并保留人工确认点。",
+    "sourceName": "Anthropic 官方博客",
+    "sourceUrl": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "summaryFull": "Anthropic 11 月 24 日宣布 Skills over MCP 公测：MCP 服务可在工具外附带技能包，Claude 与 Claude Code 的 Pro、Max、Ultra 默认开启，Team 需管理员启用，Shopify、HubSpot、Atlassian 为首批用户。Tasks 与 Elicitation 同步正式可用：长任务先返回句柄、完成后取结果，服务可在花钱或删数据前用表单、链接请用户确认；File Uploads 即将上线。能力属开放 MCP 规范与扩展，兼容客户端通用。【值得关注】技能随服务分发、任务可长时间挂起，agent 可触达的工具面与自主时长同时放大，企业应同步收紧服务端权限并保留人工确认点。"
+  },
+  {
+    "title": "Claude Code 2.1.332：Foundry 默认换 Sonnet 5.5，新增技能 shell 校验钩子",
+    "summary": "Claude Code 11 月 25 日发布 2.1.332：Microsoft Foundry 默认模型改为 Sonnet 5.5，Foundry 与 Google Cloud Agent Platform 的 sonnet 别名升 5.5，Amazon Bedrock 仍为 4.5；Sonnet 4、Opus 4/4.1 在 Foundry 计为退役。新增 PreSkillShellCommand 钩子，技能加载时可拒绝其内联 shell 命令；MCP 任务句柄 ID 上限放宽到 1,024 位。【值得关注】多云模型别名随版本漂移，建议 CI 与 Bedrock/Foundry 部署固定显式模型 ID，并复核新钩子配置。",
+    "sourceName": "Claude Code 官方更新日志",
+    "sourceUrl": "https://code.claude.com/docs/en/changelog",
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "summaryFull": "Claude Code 11 月 25 日发布 2.1.332：Microsoft Foundry 默认模型改为 Sonnet 5.5，Foundry 与 Google Cloud Agent Platform 的 sonnet 别名升 5.5，Amazon Bedrock 仍为 4.5；Sonnet 4、Opus 4/4.1 在 Foundry 计为退役。新增 PreSkillShellCommand 钩子，技能加载时可拒绝其内联 shell 命令；MCP 任务句柄 ID 上限放宽到 1,024 位。【值得关注】多云模型别名随版本漂移，建议 CI 与 Bedrock/Foundry 部署固定显式模型 ID，并复核新钩子配置。"
+  },
+  {
+    "title": "ShellBench 评测：模型比 harness 更关键，最强 agent 完成率仅 62.5%",
+    "summary": "arXiv 11 月 24 日公开 ShellBench 论文：100 个日常任务取自逾 1,000 万条真实请求，按正确性与安全性评分；12 个模型 × 5 个 harness × 3 档推理共 53,100 次运行。结论是模型比 harness 影响更大，但前三名仅差 1.1 个百分点：GPT-6 Astra 62.5% 居首，GPT-6.1 Sol 61.4% 且 token 成本约为前者六分之一；harness pass@1 仅在 42.9（Claude Code）到 45.2（OpenClaw）之间。【值得关注】最强配置仍有三成以上任务失败，换 harness 几乎不改成绩，选型应先看模型与成本，再谈框架。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2611.32946",
+    "publishedAt": "2026-11-24T16:48:06.000Z",
+    "summaryFull": "arXiv 11 月 24 日公开 ShellBench 论文：100 个日常任务取自逾 1,000 万条真实请求，按正确性与安全性评分；12 个模型 × 5 个 harness × 3 档推理共 53,100 次运行。结论是模型比 harness 影响更大，但前三名仅差 1.1 个百分点：GPT-6 Astra 62.5% 居首，GPT-6.1 Sol 61.4% 且 token 成本约为前者六分之一；harness pass@1 仅在 42.9（Claude Code）到 45.2（OpenClaw）之间。【值得关注】最强配置仍有三成以上任务失败，换 harness 几乎不改成绩，选型应先看模型与成本，再谈框架。"
+  }
+]

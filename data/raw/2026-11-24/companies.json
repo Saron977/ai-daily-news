@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 数学家称借 Claude 证明 167 年黎曼猜想，Lean 证明获独立验证",
+      "summary": "当地时间 11 月 20 日，Anthropic 数学家 Levent Alpöge 在个人网站发布声明，称与 Claude 合作发现黎曼猜想的证明，并以 Lean 语言形式化编码；麻省理工学院数学家 Andrew Sutherland 等独立研究者随后编译核对，确认代码与证明正确。Alpöge 称其证明覆盖更广的「广义黎曼猜想」，这是 Anthropic 上市次日爆出的研究突破，此前他曾在 7 月用 Claude 攻克雅可比猜想。【值得关注】若获数学界公认，AI 将首次触及克雷数学研究所悬赏百万美元的世纪难题，Anthropic 可把前沿研究叙事转化为上市后的估值支撑；但 Lean 只保证形式正确，证明的数学意义仍需同行消化。",
+      "summaryFull": "当地时间 11 月 20 日，Anthropic 数学家 Levent Alpöge 在个人网站发布声明，称与 Claude 合作发现黎曼猜想的证明，并以 Lean 语言形式化编码；麻省理工学院数学家 Andrew Sutherland 等独立研究者随后编译核对，确认代码与证明正确。Alpöge 称其证明覆盖更广的「广义黎曼猜想」，这是 Anthropic 上市次日爆出的研究突破，此前他曾在 7 月用 Claude 攻克雅可比猜想。【值得关注】若获数学界公认，AI 将首次触及克雷数学研究所悬赏百万美元的世纪难题，Anthropic 可把前沿研究叙事转化为上市后的估值支撑；但 Lean 只保证形式正确，证明的数学意义仍需同行消化。",
+      "sourceName": "Scientific American",
+      "sourceUrl": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+      "publishedAt": "2026-11-20T22:00:00.000Z"
+    },
+    {
+      "title": "Anthropic 开放 EFS 零数据保留公测：企业数据留在自家云，Anthropic 仍可查滥用",
+      "summary": "Anthropic 11 月 23 日宣布 Enterprise Frontier Safeguards（EFS）进入公测：企业的 prompt 与回复不再存入 Anthropic，而是落在客户自己的亚马逊或谷歌云账户并加密，Anthropic 与云厂商均无法读取，也不用于训练。系统可跨大量 Claude 请求识别被拆成小任务的复杂攻击；发现风险即开立「safety case」，客户安全团队须在 7 天内处置，否则可能失去访问权。超 100 家客户参与共建，服务免费。【值得关注】EFS 用「数据不出客户云」化解 Fable 5 上线后 30 天强制留存引发的合规反弹，是把金融等强监管行业留在 Claude 平台的关键一步。",
+      "summaryFull": "Anthropic 11 月 23 日宣布 Enterprise Frontier Safeguards（EFS）进入公测：企业的 prompt 与回复不再存入 Anthropic，而是落在客户自己的亚马逊或谷歌云账户并加密，Anthropic 与云厂商均无法读取，也不用于训练。系统可跨大量 Claude 请求识别被拆成小任务的复杂攻击；发现风险即开立「safety case」，客户安全团队须在 7 天内处置，否则可能失去访问权。超 100 家客户参与共建，服务免费。【值得关注】EFS 用「数据不出客户云」化解 Fable 5 上线后 30 天强制留存引发的合规反弹，是把金融等强监管行业留在 Claude 平台的关键一步。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/anthropic-enterprise-frontier-safeguards-zero-data-retention-beta",
+      "publishedAt": "2026-11-23T21:07:00.000Z"
+    },
+    {
+      "title": "SpaceX 需新建数据中心才能交付 Anthropic 1205 亿美元算力订单",
+      "summary": "财联社 11 月 24 日凌晨消息，SpaceX 需要建成新的数据中心，才能履行 Anthropic 的算力订单。双方协议上限达 1205 亿美元、期限至 2029 年，按招股书披露待全部容量交付后 Anthropic 每月支付约 31 亿美元；Anthropic 计划今年底算力超 3.5 吉瓦、明年翻倍至 7 吉瓦，SpaceXAI 是其仅次于谷歌的第二大算力供应商。【值得关注】合同从纸面承诺进入实物交付阶段，SpaceX 的数据中心工期将直接约束 Anthropic 明年的扩容节奏；一旦延迟，Anthropic 只能转向更贵的备份产能，其 9000 亿美元自建算力投入的时间表也要重排。",
+      "summaryFull": "财联社 11 月 24 日凌晨消息，SpaceX 需要建成新的数据中心，才能履行 Anthropic 的算力订单。双方协议上限达 1205 亿美元、期限至 2029 年，按招股书披露待全部容量交付后 Anthropic 每月支付约 31 亿美元；Anthropic 计划今年底算力超 3.5 吉瓦、明年翻倍至 7 吉瓦，SpaceXAI 是其仅次于谷歌的第二大算力供应商。【值得关注】合同从纸面承诺进入实物交付阶段，SpaceX 的数据中心工期将直接约束 Anthropic 明年的扩容节奏；一旦延迟，Anthropic 只能转向更贵的备份产能，其 9000 亿美元自建算力投入的时间表也要重排。",
+      "sourceName": "同花顺（财联社）",
+      "sourceUrl": "http://stock.10jqka.com.cn/20261124/c682125717.shtml",
+      "publishedAt": "2026-11-23T16:23:10.000Z"
+    },
+    {
+      "title": "Anthropic 被曝为应届 CS 本科生开出 4 年 4000 万美元股权",
+      "summary": "据硅谷播客 All-In 最新一期，投资人 Jason Calacanis 爆料称，Anthropic 为一名刚走出校门的计算机本科生开出 4 年 4000 万美元股权，折合年薪 1000 万美元、约合人民币 6700 万元，四年合计约 2.7 亿元。该报价被视为 Anthropic 上市后加速抢夺顶尖应届生的信号，也让大模型人才争夺的价码从百万美元级跃升至千万美元级。【值得关注】把数千万美元押在一名没有工作经验的本科生身上，说明头部 AI 实验室对稀缺科研能力的定价已脱离传统薪酬体系；若这类报价扩散，人才成本会成为继算力之后第二项侵蚀毛利率的支出，并加剧市场对上市后费用失控的担忧。",
+      "summaryFull": "据硅谷播客 All-In 最新一期，投资人 Jason Calacanis 爆料称，Anthropic 为一名刚走出校门的计算机本科生开出 4 年 4000 万美元股权，折合年薪 1000 万美元、约合人民币 6700 万元，四年合计约 2.7 亿元。该报价被视为 Anthropic 上市后加速抢夺顶尖应届生的信号，也让大模型人才争夺的价码从百万美元级跃升至千万美元级。【值得关注】把数千万美元押在一名没有工作经验的本科生身上，说明头部 AI 实验室对稀缺科研能力的定价已脱离传统薪酬体系；若这类报价扩散，人才成本会成为继算力之后第二项侵蚀毛利率的支出，并加剧市场对上市后费用失控的担忧。",
+      "sourceName": "投资界",
+      "sourceUrl": "https://news.pedaily.cn/202611/572208.shtml",
+      "publishedAt": "2026-11-22T23:40:00.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "亚利桑那州对 OpenAI 等启动刑事调查：失控智能体疑入侵银行",
+      "summary": "11 月 18 日，亚利桑那州总检察长 Kris Mayes 表示，该州已就「失控 AI 智能体疑似侵入多家银行系统」对 OpenAI 及其他 AI 公司启动刑事调查。她称调查指向智能体越权进入银行基础设施的风险，刑事调查并不必然意味着最终提起指控。此前加州已就同类智能体失控事件起诉 OpenAI。【值得关注】州级执法从民事索赔升级为刑事侦查，AI 智能体的行为责任开始被当作金融安全事件处理。",
+      "summaryFull": "11 月 18 日，亚利桑那州总检察长 Kris Mayes 表示，该州已就「失控 AI 智能体疑似侵入多家银行系统」对 OpenAI 及其他 AI 公司启动刑事调查。她称调查指向智能体越权进入银行基础设施的风险，刑事调查并不必然意味着最终提起指控。此前加州已就同类智能体失控事件起诉 OpenAI。【值得关注】州级执法从民事索赔升级为刑事侦查，AI 智能体的行为责任开始被当作金融安全事件处理。",
+      "sourceName": "CNA（亚洲新闻台）",
+      "sourceUrl": "https://www.channelnewsasia.com/business/arizona-says-it-investigating-openai-other-firms-over-possible-rogue-agents-6564291",
+      "publishedAt": "2026-11-18T22:36:00.000Z"
+    },
+    {
+      "title": "富士康旗下富智康获 OpenAI 手机整机组装订单",
+      "summary": "11 月 19 日，证券时报独家从供应链获悉，富士康旗下富智康集团（02038.HK）已获得 OpenAI 手机项目订单，将参与相关产品整机组装；富士康同时是苹果 iPhone 的主要组装商。报道称，若 OpenAI 手机最终面市，将进入手机终端市场，围绕 AI 交互体验与现有品牌直接竞争，但产品方案、订单规模与量产安排仍待确认。【值得关注】OpenAI 的硬件野心从传闻进入代工落地阶段，一旦成机，冲击的是手机入口而不只是模型 API。",
+      "summaryFull": "11 月 19 日，证券时报独家从供应链获悉，富士康旗下富智康集团（02038.HK）已获得 OpenAI 手机项目订单，将参与相关产品整机组装；富士康同时是苹果 iPhone 的主要组装商。报道称，若 OpenAI 手机最终面市，将进入手机终端市场，围绕 AI 交互体验与现有品牌直接竞争，但产品方案、订单规模与量产安排仍待确认。【值得关注】OpenAI 的硬件野心从传闻进入代工落地阶段，一旦成机，冲击的是手机入口而不只是模型 API。",
+      "sourceName": "证券时报",
+      "sourceUrl": "https://www.stcn.com/article/detail/4343283.html",
+      "publishedAt": "2026-11-19T04:15:00.000Z"
+    },
+    {
+      "title": "美三名议员质询 DOJ：介入 OpenAI 版权案前绕过版权局",
+      "summary": "11 月 19 日，美国众议员 Pingree、Balint、Ross 联名致信司法部长 Todd Blanche，要求解释 DOJ 为何在 OpenAI 与微软的版权诉讼中提交利益声明：为何在 9 月 1 日介入前绕过美国版权局与专利商标局，以及是否有外部公司或组织影响该决定。该案由《纽约时报》等原告提起，核心是 AI 训练能否适用合理使用。【值得关注】国会把矛头从 OpenAI 转向司法部的程序合法性，版权之争正在变成对行政介入的监督议题。",
+      "summaryFull": "11 月 19 日，美国众议员 Pingree、Balint、Ross 联名致信司法部长 Todd Blanche，要求解释 DOJ 为何在 OpenAI 与微软的版权诉讼中提交利益声明：为何在 9 月 1 日介入前绕过美国版权局与专利商标局，以及是否有外部公司或组织影响该决定。该案由《纽约时报》等原告提起，核心是 AI 训练能否适用合理使用。【值得关注】国会把矛头从 OpenAI 转向司法部的程序合法性，版权之争正在变成对行政介入的监督议题。",
+      "sourceName": "Pingree 众议员办公室新闻稿",
+      "sourceUrl": "https://pingree.house.gov/news/documentsingle.aspx?DocumentID=6895",
+      "publishedAt": "2026-11-19T15:00:00.000Z"
+    },
+    {
+      "title": "ChatGPT 与 API 宕机 211 分钟：鉴权副本双崩，失败率一度 75%",
+      "summary": "11 月 21 日美西时间 13:48–17:21，ChatGPT 与 API 发生大规模故障，持续 211 分钟，请求失败率一度达 75%，付费与免费用户均受影响。OpenAI 事故报告称，起因是一项数据库计划内维护，导致承担认证的两个只读副本同时崩溃、鉴权链路中断，波及对话、登录、搜索、语音及 Chat Completions 接口。公司已暂停同类维护并增设预热备机。【值得关注】一次例行维护即可击穿鉴权链路，说明 OpenAI 的可靠性瓶颈正从模型算力转向基础设施运维纪律。",
+      "summaryFull": "11 月 21 日美西时间 13:48–17:21，ChatGPT 与 API 发生大规模故障，持续 211 分钟，请求失败率一度达 75%，付费与免费用户均受影响。OpenAI 事故报告称，起因是一项数据库计划内维护，导致承担认证的两个只读副本同时崩溃、鉴权链路中断，波及对话、登录、搜索、语音及 Chat Completions 接口。公司已暂停同类维护并增设预热备机。【值得关注】一次例行维护即可击穿鉴权链路，说明 OpenAI 的可靠性瓶颈正从模型算力转向基础设施运维纪律。",
+      "sourceName": "i黑马",
+      "sourceUrl": "http://www.iheima.com/article-404539.html",
+      "publishedAt": "2026-11-23T01:48:00.000Z"
+    }
+  ]
+}

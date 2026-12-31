@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/21 Ultra 一条只读提示触发 6 路并行子代理：314 次调用耗 60.06M 缓存读，5 小时额归零",
+    "summary": "Google AI Developers Forum 12 月 21 日帖：Ultra 用户称，Antigravity v2.42.0 下一条只读提示让 Orchestrator 留在 gemini-4-carbon-high，静默并发 6 个 inherit 子代理。日志显示 314 次调用、缓存读 60.06M，5 小时额度从余 60–70% 降至 0%、周额余 48%，且未开额度超用。论坛回复者 Rebbanpalli_Naveen 称上述未请求的并发耗额并非预期，但属社区支持口径、非官方公告。【值得关注】指向 Orchestrator 只读任务默认继承高成本模型且无确认并发；应保留 transcript 账本并要求核查。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216658",
+    "publishedAt": "2026-12-21T14:24:41.531Z",
+    "summaryFull": "Google AI Developers Forum 12 月 21 日帖：Ultra 用户称，Antigravity v2.42.0 下一条只读提示让 Orchestrator 留在 gemini-4-carbon-high，静默并发 6 个 inherit 子代理。日志显示 314 次调用、缓存读 60.06M，5 小时额度从余 60–70% 降至 0%、周额余 48%，且未开额度超用。论坛回复者 Rebbanpalli_Naveen 称上述未请求的并发耗额并非预期，但属社区支持口径、非官方公告。【值得关注】指向 Orchestrator 只读任务默认继承高成本模型且无确认并发；应保留 transcript 账本并要求核查。"
+  },
+  {
+    "title": "12/21 Ultra 称 AI Studio 42/53 请求失败仍触 150 次日限，版主承认超时未解",
+    "summary": "Google AI Developers Forum 12 月 21 日版主回复：Google AI Ultra 用户报称，12 月 20 日其 AI Studio 本地日志共 53 次请求，仅 8 次成功、42 次失败、3 次取消，成功率 16%，却仍收到 429 称每日 150 次额度耗尽，官网也生成失败；其质疑失败请求是否计入日限并要求补偿。版主 Sai_Deepika_K 致歉称，已知 Google One 订阅者超时与错误升高，已推多项缓解但尚未完全解决，正推进完整方案；未回应失败请求计费或补偿。【值得关注】版主确认故障未清但未确认失败请求是否扣日额；在口径明确前，重试仍可能加速日额耗尽，应保留请求日志并要求核对。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216288",
+    "publishedAt": "2026-12-21T14:46:09.880Z",
+    "summaryFull": "Google AI Developers Forum 12 月 21 日版主回复：Google AI Ultra 用户报称，12 月 20 日其 AI Studio 本地日志共 53 次请求，仅 8 次成功、42 次失败、3 次取消，成功率 16%，却仍收到 429 称每日 150 次额度耗尽，官网也生成失败；其质疑失败请求是否计入日限并要求补偿。版主 Sai_Deepika_K 致歉称，已知 Google One 订阅者超时与错误升高，已推多项缓解但尚未完全解决，正推进完整方案；未回应失败请求计费或补偿。【值得关注】版主确认故障未清但未确认失败请求是否扣日额；在口径明确前，重试仍可能加速日额耗尽，应保留请求日志并要求核对。"
+  },
+  {
+    "title": "12/21 论坛支持称不提供一次性额度重置：到期前无法手动恢复",
+    "summary": "Google AI Developers Forum 12 月 21 日回复：就用户 12 月 19 日称单一项目后触限、重置倒计时约 22 小时并请求一次性善意重置，论坛回复者 Ritesh_Dhawade 以社区支持口径称不提供一次性善意额度重置，重置计时器到期前也无法手动恢复；Antigravity 额度随代理实际工作量缩放，长对话与大上下文消耗更快，建议 /compact、新开会话、用 @ 提及替代粘贴大日志并停用闲置 MCP 服务器。【值得关注】这是论坛社区支持口径而非 Google 官方公告；若被广泛沿用，意味着提前回血或补偿的预期基本落空，重载用户应优先压缩上下文、拆分会话，并保存零使用掉额的反馈凭证。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216090",
+    "publishedAt": "2026-12-21T15:09:12.841Z",
+    "summaryFull": "Google AI Developers Forum 12 月 21 日回复：就用户 12 月 19 日称单一项目后触限、重置倒计时约 22 小时并请求一次性善意重置，论坛回复者 Ritesh_Dhawade 以社区支持口径称不提供一次性善意额度重置，重置计时器到期前也无法手动恢复；Antigravity 额度随代理实际工作量缩放，长对话与大上下文消耗更快，建议 /compact、新开会话、用 @ 提及替代粘贴大日志并停用闲置 MCP 服务器。【值得关注】这是论坛社区支持口径而非 Google 官方公告；若被广泛沿用，意味着提前回血或补偿的预期基本落空，重载用户应优先压缩上下文、拆分会话，并保存零使用掉额的反馈凭证。"
+  },
+  {
+    "title": "12/22 Pro 称重置后零使用：Gemini 周额仅余 2%、5 小时归零，Claude/GPT 仍 100%",
+    "summary": "Google AI Developers Forum 12 月 21 日帖：Pro 用户称数日未用 Antigravity，最后代理活动约 4 天前；周额于 12 月 20 日约 20:00（UTC）重置后，21 日约 16:00（UTC）打开 IDE，未发任何提示词，Gemini 周额仅余 2%、5 小时额度为 0%。同账号 Claude 与 GPT 池周额与 5 小时额度均余 100%；配置 Windows、Antigravity IDE 2.10.0、Neon High、超用关闭，并附截图。【值得关注】若属实，这是重置后零使用的 Gemini 专属扣减，指向计量或权益同步异常；应带 UTC 时间线、截图与反馈日志要求核查恢复。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216754",
+    "publishedAt": "2026-12-21T16:18:57.194Z",
+    "summaryFull": "Google AI Developers Forum 12 月 21 日帖：Pro 用户称数日未用 Antigravity，最后代理活动约 4 天前；周额于 12 月 20 日约 20:00（UTC）重置后，21 日约 16:00（UTC）打开 IDE，未发任何提示词，Gemini 周额仅余 2%、5 小时额度为 0%。同账号 Claude 与 GPT 池周额与 5 小时额度均余 100%；配置 Windows、Antigravity IDE 2.10.0、Neon High、超用关闭，并附截图。【值得关注】若属实，这是重置后零使用的 Gemini 专属扣减，指向计量或权益同步异常；应带 UTC 时间线、截图与反馈日志要求核查恢复。"
+  },
+  {
+    "title": "12/22 Ultra 20x 30 TB 突降免费 Starter 档：loadCodeAssist 15 分钟内改判 free-tier",
+    "summary": "Google AI Developers Forum 12 月 21 日帖：美国用户称，付费 Ultra 20x（30 TB）正常用 9 天后，21 日突被降为免费 Starter 档，One 与 Gemini 网页仍有效至 2027 年 1 月 9 日。其 CLI v1.6.1 的 loadCodeAssist 记录：16:05:20 UTC 仍为 g1-ultra-tier、23 个模型，16:20:20 UTC 只剩 8 个模型；重登 OAuth 仍为 free-tier，并附不合资格 FAQ 链接。【值得关注】若属实，问题不在订阅失效，而是后端把付费账户判为免费档；应保存 trace 与账单截图经反馈核对权益，而非反复重登。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216789",
+    "publishedAt": "2026-12-21T19:17:46.884Z",
+    "summaryFull": "Google AI Developers Forum 12 月 21 日帖：美国用户称，付费 Ultra 20x（30 TB）正常用 9 天后，21 日突被降为免费 Starter 档，One 与 Gemini 网页仍有效至 2027 年 1 月 9 日。其 CLI v1.6.1 的 loadCodeAssist 记录：16:05:20 UTC 仍为 g1-ultra-tier、23 个模型，16:20:20 UTC 只剩 8 个模型；重登 OAuth 仍为 free-tier，并附不合资格 FAQ 链接。【值得关注】若属实，问题不在订阅失效，而是后端把付费账户判为免费档；应保存 trace 与账单截图经反馈核对权益，而非反复重登。"
+  }
+]

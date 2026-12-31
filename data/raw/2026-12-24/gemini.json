@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Gemini Helium 推出网络安全版：向 Fairwind 计划获批账户开放",
+    "summary": "谷歌博客12月23日更新称，Gemini Helium 推出网络安全版，向 Fairwind 获批账户开放，面向授权防御的高流量任务与并行子代理，与 Gemini Neon、Gemini Titanium 形成梯队。官方称其 CWE-bench v2 补丁生成达70.5% Pass@1，高于 Hydrogen 68.1%，接近 Neon 70.7%而成本近半；WebExploitBench v1.2 召回率47.2%，高于 Hydrogen 35.6%。即日起在 Gemini for business 经 API 提供。【值得关注】以高性价比模型承接批量补丁与渗透测试，是 Helium 向垂直安全落地的关键，但成效仍依赖官方基准。",
+    "summaryFull": "谷歌博客12月23日更新称，Gemini Helium 推出网络安全版，向 Fairwind 获批账户开放，面向授权防御的高流量任务与并行子代理，与 Gemini Neon、Gemini Titanium 形成梯队。官方称其 CWE-bench v2 补丁生成达70.5% Pass@1，高于 Hydrogen 68.1%，接近 Neon 70.7%而成本近半；WebExploitBench v1.2 召回率47.2%，高于 Hydrogen 35.6%。即日起在 Gemini for business 经 API 提供。【值得关注】以高性价比模型承接批量补丁与渗透测试，是 Helium 向垂直安全落地的关键，但成效仍依赖官方基准。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "publishedAt": "2026-12-23T17:05:10.000Z"
+  },
+  {
+    "title": "Gemini 接入 Google Messages：可检索并摘要历史短信",
+    "summary": "Android Authority 12月23日报道，Gemini 上线「Google Messages」连接器测试版，可检索并摘要旧短信，把餐厅预订、旅行计划等作为上下文，并与 YouTube、Maps、Gmail、Calendar 等应用数据结合，仍可撰写和发送短信。目前仅限美国 Android 版 Gemini 应用及英语，需解锁 Android 17+ 旗舰机、内存超2GB、开启历史记录、Google Messages 为默认短信应用；迁移后无法切回旧版，首次同步或需数小时。【值得关注】短信从代写升级为可检索的个人上下文库，显示 Gemini 竞争愈发依赖跨应用数据整合，但机型门槛与不可逆迁移可能限制普及。",
+    "summaryFull": "Android Authority 12月23日报道，Gemini 上线「Google Messages」连接器测试版，可检索并摘要旧短信，把餐厅预订、旅行计划等作为上下文，并与 YouTube、Maps、Gmail、Calendar 等应用数据结合，仍可撰写和发送短信。目前仅限美国 Android 版 Gemini 应用及英语，需解锁 Android 17+ 旗舰机、内存超2GB、开启历史记录、Google Messages 为默认短信应用；迁移后无法切回旧版，首次同步或需数小时。【值得关注】短信从代写升级为可检索的个人上下文库，显示 Gemini 竞争愈发依赖跨应用数据整合，但机型门槛与不可逆迁移可能限制普及。",
+    "sourceName": "Android Authority",
+    "sourceUrl": "https://www.androidauthority.com/google-messages-gemini-connector-search-summarize-3749582/",
+    "publishedAt": "2026-12-23T11:32:35.000Z"
+  },
+  {
+    "title": "Gemini 与 AI 模式在印度上线 Connected Apps：首批接入8款应用",
+    "summary": "Smartprix 12月23日报道，谷歌在印度为搜索 AI 模式与 Gemini 上线 Connected Apps，先支持英语，覆盖 Android 与 iOS。首批接入 bigbasket、Swiggy Instamart、Zepto、Canva、YouTube Music 等8款应用，涵盖杂货、家政、设计、音乐与冥想，Calm 暂仅限 AI 模式。用户在对话中输入 @ 或应用名调用，授权一次可跨两个入口通用；杂货下单基于通用商务协议，按实时卢比价格与库存建购物车，结算仍跳转原应用或网站，也可随时解绑。【值得关注】让第三方应用在对话内直接执行任务，是 Gemini 从问答走向行动的关键，但支付仍外跳、首批仅英语，留存待观察。",
+    "summaryFull": "Smartprix 12月23日报道，谷歌在印度为搜索 AI 模式与 Gemini 上线 Connected Apps，先支持英语，覆盖 Android 与 iOS。首批接入 bigbasket、Swiggy Instamart、Zepto、Canva、YouTube Music 等8款应用，涵盖杂货、家政、设计、音乐与冥想，Calm 暂仅限 AI 模式。用户在对话中输入 @ 或应用名调用，授权一次可跨两个入口通用；杂货下单基于通用商务协议，按实时卢比价格与库存建购物车，结算仍跳转原应用或网站，也可随时解绑。【值得关注】让第三方应用在对话内直接执行任务，是 Gemini 从问答走向行动的关键，但支付仍外跳、首批仅英语，留存待观察。",
+    "sourceName": "Smartprix",
+    "sourceUrl": "https://us.smartprix.com/bytes/google-adds-connected-apps-to-ai-mode-and-gemini-in-india/",
+    "publishedAt": "2026-12-23T13:59:33.000Z"
+  },
+  {
+    "title": "科威特大学部署 Gemini Enterprise：全校师生接入 AI 代理",
+    "summary": "Google Cloud 12月23日宣布，科威特大学与谷歌云合作推进学术与科研基础设施现代化，全校部署 Gemini Enterprise，为教师、职员和学生提供可推理、编排复杂流程并执行多步骤任务的 AI 代理，并保留人工在环保障；各院系可自建定制助手，减少行政负担。大学同时部署可扩展科研云取代资本密集的旧设施，提供高性能机器、Cloud GPU、BigQuery PB 级分析及前沿 Gemini 模型，并推动学生在课程作业中使用企业级 AI，对标其 GenAI 治理框架最高第4级。【值得关注】从行政提效到科研算力打包落地，是 Gemini Enterprise 以代理平台撬动高教转型的样本，但成效仍取决于治理与采用程度。",
+    "summaryFull": "Google Cloud 12月23日宣布，科威特大学与谷歌云合作推进学术与科研基础设施现代化，全校部署 Gemini Enterprise，为教师、职员和学生提供可推理、编排复杂流程并执行多步骤任务的 AI 代理，并保留人工在环保障；各院系可自建定制助手，减少行政负担。大学同时部署可扩展科研云取代资本密集的旧设施，提供高性能机器、Cloud GPU、BigQuery PB 级分析及前沿 Gemini 模型，并推动学生在课程作业中使用企业级 AI，对标其 GenAI 治理框架最高第4级。【值得关注】从行政提效到科研算力打包落地，是 Gemini Enterprise 以代理平台撬动高教转型的样本，但成效仍取决于治理与采用程度。",
+    "sourceName": "Google Cloud 新闻中心",
+    "sourceUrl": "https://www.googlecloudpresscorner.com/2026-12-23-Kuwait-University-Modernizes-Academic-and-Research-Infrastructure-with-Google-Cloud-and-Gemini-Enterprise",
+    "publishedAt": "2026-12-23T08:00:00.000Z"
+  }
+]

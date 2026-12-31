@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/30 谷歌明确 Ultra 第三方月度额度 1 月 1 日 08:00 UTC 重置，试点 1/9 结束",
+    "summary": "Google AI 开发者论坛 12 月 30 日消息：谷歌工作人员回复 Ultra 用户时明确，第三方应用中的 Google AI Ultra 月度额度按自然月重置，即每月 1 日太平洋时间 00:00（08:00 UTC），不按订阅账单日；最近一次重置为 2027 年 1 月 1 日 08:00 UTC，试点将于 1 月 9 日结束。谷歌向符合条件应用提供剩余额度与重置时间，但 Hermes Agent 是否及在哪里显示取决于 Hermes 自身。【值得关注】该口径厘清了 Ultra 第三方池何时恢复的争议，重度用户应把 1 月 1 日 08:00 UTC 视为恢复节点，并注意试点仅剩 9 天。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/ultra-third-party-allowance-in-hermes-agent-ran-out-after-one-day-with-no-way-to-see-usage/212614/8",
+    "publishedAt": "2026-12-30T05:36:49.762Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 30 日消息：谷歌工作人员回复 Ultra 用户时明确，第三方应用中的 Google AI Ultra 月度额度按自然月重置，即每月 1 日太平洋时间 00:00（08:00 UTC），不按订阅账单日；最近一次重置为 2027 年 1 月 1 日 08:00 UTC，试点将于 1 月 9 日结束。谷歌向符合条件应用提供剩余额度与重置时间，但 Hermes Agent 是否及在哪里显示取决于 Hermes 自身。【值得关注】该口径厘清了 Ultra 第三方池何时恢复的争议，重度用户应把 1 月 1 日 08:00 UTC 视为恢复节点，并注意试点仅剩 9 天。"
+  },
+  {
+    "title": "12/30 Ultra 20x 两天耗 400M tokens 周额掉 60%，官方称缓存输入计入",
+    "summary": "Google AI 开发者论坛 12 月 30 日帖：一名 Ultra 20x 用户称，12 月 28–30 日约 400M tokens（86% 缓存）用 Carbon（High）开多 Agent，周额两天掉约 60%，仅剩 24%（4 天 3 小时后刷新），5 小时额剩 81%。官方称输入、缓存输入、输出和思考 token 全部计入，长上下文与多 Agent 每增一个 worker 都会加调用；建议新任务开新会话、用 /compact、例行步骤和 worker 改用 Helium/Hydrogen。【值得关注】“缓存多就省额度”不成立，缓存输入同样计入，Carbon（High）+多 Agent 长会话才是周额见底主因。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/bug-google-ai-ultra-20x-abnormal-weekly-quota-drain-60-used-in-2-days/219646",
+    "publishedAt": "2026-12-30T03:28:22.728Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 30 日帖：一名 Ultra 20x 用户称，12 月 28–30 日约 400M tokens（86% 缓存）用 Carbon（High）开多 Agent，周额两天掉约 60%，仅剩 24%（4 天 3 小时后刷新），5 小时额剩 81%。官方称输入、缓存输入、输出和思考 token 全部计入，长上下文与多 Agent 每增一个 worker 都会加调用；建议新任务开新会话、用 /compact、例行步骤和 worker 改用 Helium/Hydrogen。【值得关注】“缓存多就省额度”不成立，缓存输入同样计入，Carbon（High）+多 Agent 长会话才是周额见底主因。"
+  },
+  {
+    "title": "12/30 AI Pro 安卓周额卡 48%、5 小时额 81%，12/28 重置未到账",
+    "summary": "Google AI 开发者论坛 12 月 30 日帖：一名 AI Pro 用户在安卓 Antigravity Mobile 反馈，12 月 28 日 21:11 UTC 宣布的假日重置未到账；12 月 30 日约 03:29 UTC 截图显示 Gemini 周额仍剩 48%（4 天 21 小时后刷新）、5 小时额剩 81%（2 小时 31 分后刷新），点 Usage 刷新按钮无变化。官方称重置弹窗只是公告、符合资格个人账号会自动发放，论坛无法手动重置，建议在桌面或 Web 端核对并提交应用内反馈日志。【值得关注】移动端读数与重置未同步再次出现，跨端对照同一账号的 Usage 读数有助于判断是权益到账问题还是单一客户端显示延迟。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/gemini-weekly-quota-stuck-at-48-after-dec-28-holiday-reset-google-ai-pro-android/219662",
+    "publishedAt": "2026-12-30T04:01:37.542Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 30 日帖：一名 AI Pro 用户在安卓 Antigravity Mobile 反馈，12 月 28 日 21:11 UTC 宣布的假日重置未到账；12 月 30 日约 03:29 UTC 截图显示 Gemini 周额仍剩 48%（4 天 21 小时后刷新）、5 小时额剩 81%（2 小时 31 分后刷新），点 Usage 刷新按钮无变化。官方称重置弹窗只是公告、符合资格个人账号会自动发放，论坛无法手动重置，建议在桌面或 Web 端核对并提交应用内反馈日志。【值得关注】移动端读数与重置未同步再次出现，跨端对照同一账号的 Usage 读数有助于判断是权益到账问题还是单一客户端显示延迟。"
+  },
+  {
+    "title": "12/30 AI Pro 单条提示词后 Gemini 5 小时额 0%、周额 70%，Claude/GPT 同掉零",
+    "summary": "Google AI 开发者论坛 12 月 30 日帖：一名 AI Pro 用户称 PC 运行约 32 分钟、只发了一条提示词，Gemini 5 小时额就掉到 0%（剩约 3 小时 53 分刷新），周额仍剩 70%；约 10 秒内 Claude 与 GPT 的周额和 5 小时额也从 100% 掉到 0%，重启应用与查网页端均为同一服务端状态。官方回复称论坛无法查看账户日志或恢复额度，建议在 Gemini 与 Claude 模型间切换时新开会话，避免携带大量跨模型上下文，并提交应用内诊断；账单退款需联系 Google One 支持。【值得关注】跨模型切换沿用长上下文可能让两套额度几秒内同时被扣，切模型前新开会话是当前最直接的止损动作。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/abnormal-antigravity-quota-drain-google-ai-pro-requesting-quota-audit-reset/219730",
+    "publishedAt": "2026-12-30T08:40:30.088Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 30 日帖：一名 AI Pro 用户称 PC 运行约 32 分钟、只发了一条提示词，Gemini 5 小时额就掉到 0%（剩约 3 小时 53 分刷新），周额仍剩 70%；约 10 秒内 Claude 与 GPT 的周额和 5 小时额也从 100% 掉到 0%，重启应用与查网页端均为同一服务端状态。官方回复称论坛无法查看账户日志或恢复额度，建议在 Gemini 与 Claude 模型间切换时新开会话，避免携带大量跨模型上下文，并提交应用内诊断；账单退款需联系 Google One 支持。【值得关注】跨模型切换沿用长上下文可能让两套额度几秒内同时被扣，切模型前新开会话是当前最直接的止损动作。"
+  },
+  {
+    "title": "12/30 Gemini Teams Premium 剩 66% 周额仍报限，agy 1.6.6 多用户同现",
+    "summary": "Google AI 开发者论坛 12 月 30 日帖：一名 Gemini Teams Premium 用户称，agy 1.6.6 只用 Neon 时 /usage 显示周额剩逾 66%、5 小时额剩逾 96%，管理控制台确认远未到限，但所有会话突然报“已达 Teams Premium 配额上限”，重启后约 1 分钟恢复又再次报错。另有用户称自 17:45 UTC 起同样中招，12 月 31 日 00:26 UTC 有人贴出 Error ID。【值得关注】企业版 Teams Premium 也出现额度显示与拦截判定不一致，已影响多账号；修复前 Teams 席位团队宜保留 /usage 与控制台截图及 Error ID 以便申诉。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/plenty-of-usage-left-in-gemini-team-premium-yet-fails-with-quota-limit/219846",
+    "publishedAt": "2026-12-30T17:34:24.027Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 30 日帖：一名 Gemini Teams Premium 用户称，agy 1.6.6 只用 Neon 时 /usage 显示周额剩逾 66%、5 小时额剩逾 96%，管理控制台确认远未到限，但所有会话突然报“已达 Teams Premium 配额上限”，重启后约 1 分钟恢复又再次报错。另有用户称自 17:45 UTC 起同样中招，12 月 31 日 00:26 UTC 有人贴出 Error ID。【值得关注】企业版 Teams Premium 也出现额度显示与拦截判定不一致，已影响多账号；修复前 Teams 席位团队宜保留 /usage 与控制台截图及 Error ID 以便申诉。"
+  }
+]

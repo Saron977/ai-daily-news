@@ -1,0 +1,34 @@
+[
+  {
+    "title": "GitHub Copilot Fusion 转正：编码指数 60 分，成本约为 Opus 5.5 一半",
+    "summary": "GitHub 在 Universe 2026 把 Copilot Fusion 转为正式可用：选 Fusion 后再挑 Standard、High、Max 三档强度，系统按单模型、级联、互评三种流程调度。GitHub 称在 Artificial Analysis 编码指数上 Fusion Max 得 60 分，与 Opus 5.5 Max 的 Claude Code 差不到 2 分，单任务 API 成本与 token 用量约为其一半，耗时少约 40%。按各模型标准价计费，付费计划限时七折；管理员可限定模型并设默认。【值得关注】竞争点从“哪个模型最强”转向“按任务路由多模型”，成本与延迟成硬指标，企业按模型白名单审批的方式也要改。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion",
+    "publishedAt": "2026-10-28T16:00:00.000Z",
+    "summaryFull": "GitHub 在 Universe 2026 把 Copilot Fusion 转为正式可用：选 Fusion 后再挑 Standard、High、Max 三档强度，系统按单模型、级联、互评三种流程调度。GitHub 称在 Artificial Analysis 编码指数上 Fusion Max 得 60 分，与 Opus 5.5 Max 的 Claude Code 差不到 2 分，单任务 API 成本与 token 用量约为其一半，耗时少约 40%。按各模型标准价计费，付费计划限时七折；管理员可限定模型并设默认。【值得关注】竞争点从“哪个模型最强”转向“按任务路由多模型”，成本与延迟成硬指标，企业按模型白名单审批的方式也要改。"
+  },
+  {
+    "title": "GitHub Enterprise 默认含 Copilot：无许可用户每月 10 美元",
+    "summary": "GitHub 调整企业版打包：与 GitHub 或微软客户团队签约的 Enterprise 客户，每位有许可用户默认获得 Copilot 访问权，不必再单独买席位。没有 Enterprise 许可的员工走 Copilot Standalone，每人每月 10 美元，功能与模型同 Copilot Enterprise，但不含每月 AI credits。用量从第一次请求起计入企业预算；预算耗尽不收回席位，代码补全与 next edit 建议照常，Chat、代码审查、云端 Copilot 需预算。【值得关注】Copilot 从按席位售卖转为平台内含加按量计费，企业比价口径变成真实 token 消耗，席位与内部计费账本都要重做。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot",
+    "publishedAt": "2026-10-28T15:50:00.000Z",
+    "summaryFull": "GitHub 调整企业版打包：与 GitHub 或微软客户团队签约的 Enterprise 客户，每位有许可用户默认获得 Copilot 访问权，不必再单独买席位。没有 Enterprise 许可的员工走 Copilot Standalone，每人每月 10 美元，功能与模型同 Copilot Enterprise，但不含每月 AI credits。用量从第一次请求起计入企业预算；预算耗尽不收回席位，代码补全与 next edit 建议照常，Chat、代码审查、云端 Copilot 需预算。【值得关注】Copilot 从按席位售卖转为平台内含加按量计费，企业比价口径变成真实 token 消耗，席位与内部计费账本都要重做。"
+  },
+  {
+    "title": "Qwen Code 0.26.3：Workflow 模式可持久化，压缩前先瘦身工具结果",
+    "summary": "Qwen Code 发布 v0.26.3：新增可持久化的 Workflow 模式，可通过 --workflow-mode on、/workflows mode on、SDK 或 ACP 开启；压缩上下文前先把工具结果收缩到剩余窗口；qwen-latest-series- 或 qwen4 别名可识别 100 万 token 上下文；修复 XML 工具调用在参数引用其他标记时的解析。/autofix-pr start 在分支有未推送提交或未提交改动时停止，避免覆盖未见改动，官方称无破坏性变更。【值得关注】上下文管理与工具结果瘦身正成为开源 CLI 竞争点，长会话可用性比单轮跑分更影响日常。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.26.3",
+    "publishedAt": "2026-10-28T14:36:14.000Z",
+    "summaryFull": "Qwen Code 发布 v0.26.3：新增可持久化的 Workflow 模式，可通过 --workflow-mode on、/workflows mode on、SDK 或 ACP 开启；压缩上下文前先把工具结果收缩到剩余窗口；qwen-latest-series- 或 qwen4 别名可识别 100 万 token 上下文；修复 XML 工具调用在参数引用其他标记时的解析。/autofix-pr start 在分支有未推送提交或未提交改动时停止，避免覆盖未见改动，官方称无破坏性变更。【值得关注】上下文管理与工具结果瘦身正成为开源 CLI 竞争点，长会话可用性比单轮跑分更影响日常。"
+  },
+  {
+    "title": "Codex CLI 0.165：内置 Vertex AI 供应商，记忆默认升到 v2",
+    "summary": "OpenAI Codex CLI 发布 0.165.0：内置 Google Cloud Vertex AI 供应商，用 model_provider = \"gcp\" 配置；模型目录加入 GPT-6.1 Terra；新配置默认启用 memory v2，支持导入其他 agent 的记忆；对话中可调 reasoning effort。会话选择器新增仓库过滤，命令中心按目录分组。修复上堵住 marketplace URL 校验缺口，避免 Git 连到与允许模式不同的主机，模型不存在时不再重试。【值得关注】Codex 把多云供应商与跨 agent 记忆做成默认能力，企业模型采购与数据边界更灵活，也便于用同一套 CLI 统一管理。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.165.0",
+    "publishedAt": "2026-10-27T20:09:38.000Z",
+    "summaryFull": "OpenAI Codex CLI 发布 0.165.0：内置 Google Cloud Vertex AI 供应商，用 model_provider = \"gcp\" 配置；模型目录加入 GPT-6.1 Terra；新配置默认启用 memory v2，支持导入其他 agent 的记忆；对话中可调 reasoning effort。会话选择器新增仓库过滤，命令中心按目录分组。修复上堵住 marketplace URL 校验缺口，避免 Git 连到与允许模式不同的主机，模型不存在时不再重试。【值得关注】Codex 把多云供应商与跨 agent 记忆做成默认能力，企业模型采购与数据边界更灵活，也便于用同一套 CLI 统一管理。"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 开源 FlashProve：给模型办密码学「身份证」，单卡 H100 每秒出证 100+ token",
+      "summary": "Anthropic 前沿红队发布开源原型 FlashProve：用 zkSNARK 为「这条回复由哪款模型生成」出具密码学证明，可识破路由服务偷换便宜模型或篡改 token 流，且证明不泄露权重。400B MoE（Llama 4 Maverick、4bit）实测，单张 H100 证明速度超 100 token/s、每 1024 token 证明约 19MB，GPU 耗时约为 vLLM 推理的 70–95 倍；代码与 Lean 证明以 Apache 2.0 开源，官方称暂无部署计划。【值得关注】它把「模型身份」变成可审计事实，为评测与监管提供抓手，但 70–95 倍的证明开销决定其短期只能用于审计与高价值场景，难成日常默认项。",
+      "summaryFull": "Anthropic 前沿红队发布开源原型 FlashProve：用 zkSNARK 为「这条回复由哪款模型生成」出具密码学证明，可识破路由服务偷换便宜模型或篡改 token 流，且证明不泄露权重。400B MoE（Llama 4 Maverick、4bit）实测，单张 H100 证明速度超 100 token/s、每 1024 token 证明约 19MB，GPU 耗时约为 vLLM 推理的 70–95 倍；代码与 Lean 证明以 Apache 2.0 开源，官方称暂无部署计划。【值得关注】它把「模型身份」变成可审计事实，为评测与监管提供抓手，但 70–95 倍的证明开销决定其短期只能用于审计与高价值场景，难成日常默认项。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
+      "publishedAt": "2026-11-03T22:41:00.000Z"
+    },
+    {
+      "title": "Anthropic 向 IPO 投资者推介芯片能力：15 人团队用 Claude 设计定制芯片",
+      "summary": "据 The Information，Anthropic 在 IPO 前投资者会面中把「AI 辅助半导体工程」列为核心优势：新组建 15 人硬件团队正用 Claude 加速定制芯片开发，称相较英伟达、AMD 的传统流程可显著缩短设计周期；公司还在接触 EDA 厂商，寻求专有设计数据集。风险有二：AI 设计工具若商业化或冲击 EDA 市场；自研芯片也可能让 Anthropic 与累计投入约 900 亿美元的亚马逊、英伟达等云与芯片供应商关系复杂化。此次估值或近 1.5 万亿美元。【值得关注】这是 IPO 叙事从「算力买家」转向「自研芯片」的信号，短期难改对英伟达、谷歌的依赖，但足以让 EDA 与定制芯片产业链重新定价。",
+      "summaryFull": "据 The Information，Anthropic 在 IPO 前投资者会面中把「AI 辅助半导体工程」列为核心优势：新组建 15 人硬件团队正用 Claude 加速定制芯片开发，称相较英伟达、AMD 的传统流程可显著缩短设计周期；公司还在接触 EDA 厂商，寻求专有设计数据集。风险有二：AI 设计工具若商业化或冲击 EDA 市场；自研芯片也可能让 Anthropic 与累计投入约 900 亿美元的亚马逊、英伟达等云与芯片供应商关系复杂化。此次估值或近 1.5 万亿美元。【值得关注】这是 IPO 叙事从「算力买家」转向「自研芯片」的信号，短期难改对英伟达、谷歌的依赖，但足以让 EDA 与定制芯片产业链重新定价。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2524317",
+      "publishedAt": "2026-11-03T16:45:00.000Z"
+    },
+    {
+      "title": "Claude Code 与 Cowork 产品负责人 Cat Wu 离职，距 Anthropic IPO 仅数周",
+      "summary": "Business Insider 11 月 3 日报道，Anthropic 已确认 Claude Code 产品负责人 Cat Wu 离职：上周五离开、11 月 3 日下午在 X 发文告别；2024 年 8 月加入，先做研究向产品经理，与 Boris Cherny 把 Claude Code 做成核心产品，并负责 Cowork。另一名 Claude Code 成员 Thariq Shihipar 上月也已离开。距本月稍晚的 IPO 仅数周，Anthropic 未说明原因。【值得关注】Claude Code 是 Anthropic 收入与估值叙事的支柱，两位核心产品成员接连出走，市场会追问产品路线与团队稳定性。",
+      "summaryFull": "Business Insider 11 月 3 日报道，Anthropic 已确认 Claude Code 产品负责人 Cat Wu 离职：上周五离开、11 月 3 日下午在 X 发文告别；2024 年 8 月加入，先做研究向产品经理，与 Boris Cherny 把 Claude Code 做成核心产品，并负责 Cowork。另一名 Claude Code 成员 Thariq Shihipar 上月也已离开。距本月稍晚的 IPO 仅数周，Anthropic 未说明原因。【值得关注】Claude Code 是 Anthropic 收入与估值叙事的支柱，两位核心产品成员接连出走，市场会追问产品路线与团队稳定性。",
+      "sourceName": "Business Insider",
+      "sourceUrl": "https://www.businessinsider.com/claude-code-leader-cat-wu-exits-anthropic-before-big-ipo-2026-11",
+      "publishedAt": "2026-11-03T23:55:00.000Z"
+    },
+    {
+      "title": "Anthropic 年底算力超 3.5 吉瓦、明年翻倍至 7 吉瓦：谷歌承诺 1213 亿美元居首",
+      "summary": "《纽约时报》11 月 3 日援引知情人士称，Anthropic 预计今年底算力规模超过 3.5 吉瓦，明年翻倍至 7 吉瓦，相当于芝加哥全部家庭用电量。更新后的招股书显示，公司至 2045 年算力与芯片承诺达 8954 亿美元，其中近 700 亿在未来 12 个月生效；拆分看，谷歌 1213 亿、SpaceX 1205 亿、亚马逊 1100 亿、微软 449 亿美元。除巨头外，Anthropic 还向 Fluidstack、Lambda、Nscale 等 neocloud 采购，并自建团队采购冷却设备。【值得关注】电力与机柜正取代模型能力成为扩张瓶颈，承诺额高度集中于少数供应商，也让其 IPO 后的现金流与议价风险更受审视。",
+      "summaryFull": "《纽约时报》11 月 3 日援引知情人士称，Anthropic 预计今年底算力规模超过 3.5 吉瓦，明年翻倍至 7 吉瓦，相当于芝加哥全部家庭用电量。更新后的招股书显示，公司至 2045 年算力与芯片承诺达 8954 亿美元，其中近 700 亿在未来 12 个月生效；拆分看，谷歌 1213 亿、SpaceX 1205 亿、亚马逊 1100 亿、微软 449 亿美元。除巨头外，Anthropic 还向 Fluidstack、Lambda、Nscale 等 neocloud 采购，并自建团队采购冷却设备。【值得关注】电力与机柜正取代模型能力成为扩张瓶颈，承诺额高度集中于少数供应商，也让其 IPO 后的现金流与议价风险更受审视。",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/anthropic-targets-doubling-computing-capacity-133220675.html",
+      "publishedAt": "2026-11-03T13:32:00.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI GPT-6.2 Astra 疑灰度测试：Codex 用量页现独立标识，单账户占 19.8%",
+      "summary": "11 月 3 日，大量 Codex 用户反馈使用量统计页出现未公开标识「gpt-6.2-astra」，其中一个账户的调用占比达 19.8%，相关记录主要集中在 10 月 31 日。OpenAI 的 API 模型目录、更新日志与公开公告均未列出该型号，也未公布发布时间，TestingCatalog 判断为灰度或 A/B 测试。作为参照，GPT-6 Astra 于 9 月 3 日发布，Terminal-Bench 4.0 得分 57.9%。【值得关注】若灰度属实，GPT-6.2 有望在 11 月内转正，但部分用户已反馈 GPT-6 Astra 额度消耗变快，推理成本仍是订阅体系的硬约束，需等官方定价与上下文规格。",
+      "summaryFull": "11 月 3 日，大量 Codex 用户反馈使用量统计页出现未公开标识「gpt-6.2-astra」，其中一个账户的调用占比达 19.8%，相关记录主要集中在 10 月 31 日。OpenAI 的 API 模型目录、更新日志与公开公告均未列出该型号，也未公布发布时间，TestingCatalog 判断为灰度或 A/B 测试。作为参照，GPT-6 Astra 于 9 月 3 日发布，Terminal-Bench 4.0 得分 57.9%。【值得关注】若灰度属实，GPT-6.2 有望在 11 月内转正，但部分用户已反馈 GPT-6 Astra 额度消耗变快，推理成本仍是订阅体系的硬约束，需等官方定价与上下文规格。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/021/352.htm",
+      "publishedAt": "2026-11-03T02:32:47.000Z"
+    },
+    {
+      "title": "OpenAI 称 ChatGPT 搜索查询量达谷歌 20%，远超必应当年 3% 份额",
+      "summary": "OpenAI ChatGPT 消费者产品负责人 Adam Fry 在 11 月 2 日的媒体活动上称，ChatGPT 承接的搜索类查询量已相当于谷歌的 20%；口径是用户输入查询并触发联网搜索，不含定义术语或操作说明，但他未说明谷歌数据的来源。The Verge 以纳德拉 2023 年反垄断庭审时「必应约 3% 份额」作对比，并指出 OpenAI 搜索仍大量依赖必应。Fry 称广告未对产品造成负面影响，OpenAI 或在明年初启动 IPO。【值得关注】20% 是 OpenAI 自定口径，查询量不等于广告收入；若趋势延续，谷歌以搜索为入口的广告模式将首次面对规模化替代，也会成为 OpenAI IPO 叙事的关键支撑。",
+      "summaryFull": "OpenAI ChatGPT 消费者产品负责人 Adam Fry 在 11 月 2 日的媒体活动上称，ChatGPT 承接的搜索类查询量已相当于谷歌的 20%；口径是用户输入查询并触发联网搜索，不含定义术语或操作说明，但他未说明谷歌数据的来源。The Verge 以纳德拉 2023 年反垄断庭审时「必应约 3% 份额」作对比，并指出 OpenAI 搜索仍大量依赖必应。Fry 称广告未对产品造成负面影响，OpenAI 或在明年初启动 IPO。【值得关注】20% 是 OpenAI 自定口径，查询量不等于广告收入；若趋势延续，谷歌以搜索为入口的广告模式将首次面对规模化替代，也会成为 OpenAI IPO 叙事的关键支撑。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search",
+      "publishedAt": "2026-11-03T18:30:00.000Z"
+    },
+    {
+      "title": "路透：OpenAI 员工多年前已警告安全漏洞，5 名知情人士称代码权限过宽",
+      "summary": "路透社 11 月 3 日援引 5 名知情人士称，早在 2022 年底 ChatGPT 发布前，OpenAI 员工就向高管和董事会反映安全管理松懈，认为管理层更在意追赶谷歌、Anthropic；任何有代码权限的员工都能查看大量项目底层细节，研究文档曾散落在 GitHub 与 Slack。10 月高管会议室被装录音设备、35 岁沙特籍工程师 Alfozan 被捕后，多名前员工称「并不意外」。路透社报道称，高级主管 Thibault Sottiaux 已牵头整改，8 月将约四分之一生产工程师调往安全基础设施。【值得关注】整改与 IPO 节奏存在张力，若访问控制和内部工具审查补不齐，这类内部人风险会直接冲击估值叙事。",
+      "summaryFull": "路透社 11 月 3 日援引 5 名知情人士称，早在 2022 年底 ChatGPT 发布前，OpenAI 员工就向高管和董事会反映安全管理松懈，认为管理层更在意追赶谷歌、Anthropic；任何有代码权限的员工都能查看大量项目底层细节，研究文档曾散落在 GitHub 与 Slack。10 月高管会议室被装录音设备、35 岁沙特籍工程师 Alfozan 被捕后，多名前员工称「并不意外」。路透社报道称，高级主管 Thibault Sottiaux 已牵头整改，8 月将约四分之一生产工程师调往安全基础设施。【值得关注】整改与 IPO 节奏存在张力，若访问控制和内部工具审查补不齐，这类内部人风险会直接冲击估值叙事。",
+      "sourceName": "金融界",
+      "sourceUrl": "https://finance.jrj.com.cn/2026/11/04080759002489.shtml",
+      "publishedAt": "2026-11-04T00:07:12.000Z"
+    },
+    {
+      "title": "OpenAI 聘 Uber 总裁 Hazelbaker 任首席企业事务官：空缺 10 个月、12 月到任",
+      "summary": "OpenAI 于 11 月 3 日宣布，聘请 Uber 总裁兼首席企业事务官 Jill Hazelbaker 出任首席企业事务官，负责全球传播事务，直接向联合创始人兼总裁 Greg Brockman 汇报，12 月初到任。该职位在前任 Hannah Wong 离任后空缺约 10 个月，Hazelbaker 在 Uber 任职 11 年，此前在 Snap 与谷歌担任高管，将常驻东海岸并定期前往旧金山。【值得关注】在监管压力与 IPO 推进的关键窗口补齐对外事务一把手，说明 OpenAI 正把「赢得公众信任」当成与算力、模型并列的基础设施来投入，公关与政策博弈将更前置。",
+      "summaryFull": "OpenAI 于 11 月 3 日宣布，聘请 Uber 总裁兼首席企业事务官 Jill Hazelbaker 出任首席企业事务官，负责全球传播事务，直接向联合创始人兼总裁 Greg Brockman 汇报，12 月初到任。该职位在前任 Hannah Wong 离任后空缺约 10 个月，Hazelbaker 在 Uber 任职 11 年，此前在 Snap 与谷歌担任高管，将常驻东海岸并定期前往旧金山。【值得关注】在监管压力与 IPO 推进的关键窗口补齐对外事务一把手，说明 OpenAI 正把「赢得公众信任」当成与算力、模型并列的基础设施来投入，公关与政策博弈将更前置。",
+      "sourceName": "Fortune",
+      "sourceUrl": "https://fortune.com/2026/11/03/openai-hires-uber-jill-hazelbaker-to-to-lead-communications/",
+      "publishedAt": "2026-11-03T22:28:00.000Z"
+    }
+  ]
+}

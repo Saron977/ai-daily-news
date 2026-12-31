@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Gemini agent 面向企业全球开放：minis 进预览，可同时启用 Claude 与 OpenAI 模型",
+    "summary": "12 月 9 日谷歌 CEO 皮查伊宣布，企业版 Gemini agent 全球开放 Web 与移动端：可在 Gmail、Sheets 里多步执行，连通 Jira、Microsoft 365、Slack，个人与团队迷你代理 minis 进入预览；管理员还可启用 Claude Opus 5.5、Sonnet 5.5，OpenAI 模型下周预览接入。谷歌称近 90% 财富 100 强在用 Gemini，知识工作席位超 1 亿，Antigravity 日活增超 60%，内部四周代码提交增 35%、回滚降 30%。【值得关注】代理竞争已从跑分转向能否在既有工具链交付结果，谷歌把 Claude、GPT 放进自家平台，是用开放换生态在位。",
+    "summaryFull": "12 月 9 日谷歌 CEO 皮查伊宣布，企业版 Gemini agent 全球开放 Web 与移动端：可在 Gmail、Sheets 里多步执行，连通 Jira、Microsoft 365、Slack，个人与团队迷你代理 minis 进入预览；管理员还可启用 Claude Opus 5.5、Sonnet 5.5，OpenAI 模型下周预览接入。谷歌称近 90% 财富 100 强在用 Gemini，知识工作席位超 1 亿，Antigravity 日活增超 60%，内部四周代码提交增 35%、回滚降 30%。【值得关注】代理竞争已从跑分转向能否在既有工具链交付结果，谷歌把 Claude、GPT 放进自家平台，是用开放换生态在位。",
+    "sourceName": "Google 博客",
+    "sourceUrl": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "publishedAt": "2026-12-09T14:30:00.000Z"
+  },
+  {
+    "title": "Gemini 平台更新：语义治理策略 GA，后台任务延迟调度最多省 50%",
+    "summary": "12 月 9 日谷歌云博客公布 Gemini 企业平台能力：语义治理策略按意图而非关键词设护栏，Verify AI 单次调用检测 AI 生成图并读 C2PA 凭证，Agent Registry 的 Skills 与 Agent Anomaly Detection 本周转 GA；非紧急后台任务可用 Deferred Scheduling 走低谷算力，最多省 50%；Agent Sandbox 转 GA，支持自带容器、computer use、Snapshot API；代理式视频处理只抽看相关片段，视频输入 token 最多降 90%。【值得关注】平台层开始拼治理与单位成本而非参数规模，这决定代理能否真正上生产。",
+    "summaryFull": "12 月 9 日谷歌云博客公布 Gemini 企业平台能力：语义治理策略按意图而非关键词设护栏，Verify AI 单次调用检测 AI 生成图并读 C2PA 凭证，Agent Registry 的 Skills 与 Agent Anomaly Detection 本周转 GA；非紧急后台任务可用 Deferred Scheduling 走低谷算力，最多省 50%；Agent Sandbox 转 GA，支持自带容器、computer use、Snapshot API；代理式视频处理只抽看相关片段，视频输入 token 最多降 90%。【值得关注】平台层开始拼治理与单位成本而非参数规模，这决定代理能否真正上生产。",
+    "sourceName": "Google Cloud 博客",
+    "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month",
+    "publishedAt": "2026-12-09T14:30:00.000Z"
+  },
+  {
+    "title": "Gemini Notebook 接入 Gemini 4：总幻觉降 93%，复杂查询快 33%",
+    "summary": "12 月 9 日谷歌发布 Gemini Notebook 升级，接入 Gemini 4 推理模型：NotebookBench 上 Gemini 4 回答被偏好近 9/10，总幻觉下降 93%，引用准确率提升、引用频次增 21%；回答完成快 13%，复杂查询快 33% 以上，可同时处理最多 600 个来源，写代码做计算约可靠两倍，用户标记「无用」的回答降 33%。新增开关可对所有人完全关闭联网搜索，后续再用 Decisions API 把首答提速最多 40%。【值得关注】研究型助理的卖点正从能读多长变成少编、快答、可只信你给的资料，引用与幻觉指标被逼上台面。",
+    "summaryFull": "12 月 9 日谷歌发布 Gemini Notebook 升级，接入 Gemini 4 推理模型：NotebookBench 上 Gemini 4 回答被偏好近 9/10，总幻觉下降 93%，引用准确率提升、引用频次增 21%；回答完成快 13%，复杂查询快 33% 以上，可同时处理最多 600 个来源，写代码做计算约可靠两倍，用户标记「无用」的回答降 33%。新增开关可对所有人完全关闭联网搜索，后续再用 Decisions API 把首答提速最多 40%。【值得关注】研究型助理的卖点正从能读多长变成少编、快答、可只信你给的资料，引用与幻觉指标被逼上台面。",
+    "sourceName": "Google 博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "publishedAt": "2026-12-09T23:00:00.000Z"
+  },
+  {
+    "title": "AI Ultra 试点：Gemini 4 接入 Amp、Vercel fx、OpenCode 等第三方编码 agent",
+    "summary": "12 月 9 日谷歌启动为期 30 天、至 2027 年 1 月 9 日的试点：Google AI Ultra 个人订阅者可用独立月额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi 中直接调用 Gemini 4 的 Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，且不影响 Antigravity、Gemini App、AI Studio 既有额度；连接仅授予推理权限，家庭共享、Pro 与企业版不适用。【值得关注】把 Ultra 做成跨工具订阅凭证，是谷歌抢开发者桌面的新打法，等于把在哪写代码与用谁的额度解耦。",
+    "summaryFull": "12 月 9 日谷歌启动为期 30 天、至 2027 年 1 月 9 日的试点：Google AI Ultra 个人订阅者可用独立月额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode、Pi 中直接调用 Gemini 4 的 Neon、Carbon、Hydrogen 与 Gemini 3.5 Flash-Lite，且不影响 Antigravity、Gemini App、AI Studio 既有额度；连接仅授予推理权限，家庭共享、Pro 与企业版不适用。【值得关注】把 Ultra 做成跨工具订阅凭证，是谷歌抢开发者桌面的新打法，等于把在哪写代码与用谁的额度解耦。",
+    "sourceName": "Google 博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "publishedAt": "2026-12-09T22:30:00.000Z"
+  }
+]

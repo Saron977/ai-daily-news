@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Recursive 开源 Flint：40B MoE 仅激活 2.5B，M4 Pro 每秒 131 token",
+    "summary": "Recursive 10 月 21 日发布首个模型 Flint：40B 总参数、每 token 只激活 2.5B 的 MoE 编码模型，Apache 2.0 权重免费放在 Hugging Face，可离线跑在笔记本上。官方称其 SWE-Bench Verified 胜过所有 500 亿参数以下模型，M4 Pro 上约 131 tokens/秒、RTX Spark 上超 150 tokens/秒；模型栈由内部 Eureka Machine 系统参与，团队不到四个月建成。【值得关注】开源小模型首次把本地编码 agent 做到能干活的水位，对代码不出内网、不愿按 token 付费的团队是现实选项，但短期仍依赖任务拆解，是补位而非替代。",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/",
+    "publishedAt": "2026-10-21T20:27:00.000Z",
+    "summaryFull": "Recursive 10 月 21 日发布首个模型 Flint：40B 总参数、每 token 只激活 2.5B 的 MoE 编码模型，Apache 2.0 权重免费放在 Hugging Face，可离线跑在笔记本上。官方称其 SWE-Bench Verified 胜过所有 500 亿参数以下模型，M4 Pro 上约 131 tokens/秒、RTX Spark 上超 150 tokens/秒；模型栈由内部 Eureka Machine 系统参与，团队不到四个月建成。【值得关注】开源小模型首次把本地编码 agent 做到能干活的水位，对代码不出内网、不愿按 token 付费的团队是现实选项，但短期仍依赖任务拆解，是补位而非替代。"
+  },
+  {
+    "title": "Blacksmith 估值 10 亿美元：C 轮 6600 万美元，周跑 9000 万次 CI 校验",
+    "summary": "Blacksmith 以 10 亿美元估值完成 6600 万美元 C 轮，红杉资本领投；两个月前 4500 万美元 B 轮估值还是 5.5 亿美元，累计融资约 1.245 亿美元。它做代码合并前的 CI 构建与测试，自购数万台机器布在各地数据中心。客户从 8 月约 5000 家增至逾 1 万家，周校验量从年初 500 万次涨到 9000 万次，ARR 增长 17 倍、达数千万美元级。CEO Aditya Jayaprakash 称瓶颈已从写代码转到验证代码，Anthropic 曾称其验证负载半年增 25 倍。【值得关注】编码 agent 把付费重心推向 CI 与验证层，这类卖铲子的公司会先于应用层看到 agent 带来的真实增量。",
+    "sourceName": "Fortune",
+    "sourceUrl": "https://fortune.com/2026/10/21/exclusive-ai-code-testing-startup-blacksmith-hits-1-billion-valuation-as-ai-written-code-surges/",
+    "publishedAt": "2026-10-21T11:00:00.000Z",
+    "summaryFull": "Blacksmith 以 10 亿美元估值完成 6600 万美元 C 轮，红杉资本领投；两个月前 4500 万美元 B 轮估值还是 5.5 亿美元，累计融资约 1.245 亿美元。它做代码合并前的 CI 构建与测试，自购数万台机器布在各地数据中心。客户从 8 月约 5000 家增至逾 1 万家，周校验量从年初 500 万次涨到 9000 万次，ARR 增长 17 倍、达数千万美元级。CEO Aditya Jayaprakash 称瓶颈已从写代码转到验证代码，Anthropic 曾称其验证负载半年增 25 倍。【值得关注】编码 agent 把付费重心推向 CI 与验证层，这类卖铲子的公司会先于应用层看到 agent 带来的真实增量。"
+  },
+  {
+    "title": "Glean 把 agent 写成代码：Claude Code/Cursor/Codex 内编辑 spec.yaml 即可发布",
+    "summary": "Glean 10 月 21 日把 headless agent building 正式开放：在 Claude Code、Cursor、Codex 里用 Glean 插件，就能把 agent 写成工作区里的 spec.yaml 与 instructions.md，用真实输入试跑与评测。改动走 Git 分支与 PR 评审、可回滚，完成后发布到 Glean 受管运行时，沿用知识图谱、275 个以上企业数据源的权限与审计日志；目前只支持 Auto 模式。【值得关注】编码 agent 正从写代码扩成企业 agent 的编辑器，治理与权限留在 Glean 侧，等于给 Claude Code/Cursor/Codex 开了条进企业后台的合规通路。",
+    "sourceName": "Unite.AI",
+    "sourceUrl": "https://www.unite.ai/glean-adds-headless-agent-building-for-claude-code-cursor-and-codex/",
+    "publishedAt": "2026-10-21T14:57:11.000Z",
+    "summaryFull": "Glean 10 月 21 日把 headless agent building 正式开放：在 Claude Code、Cursor、Codex 里用 Glean 插件，就能把 agent 写成工作区里的 spec.yaml 与 instructions.md，用真实输入试跑与评测。改动走 Git 分支与 PR 评审、可回滚，完成后发布到 Glean 受管运行时，沿用知识图谱、275 个以上企业数据源的权限与审计日志；目前只支持 Auto 模式。【值得关注】编码 agent 正从写代码扩成企业 agent 的编辑器，治理与权限留在 Glean 侧，等于给 Claude Code/Cursor/Codex 开了条进企业后台的合规通路。"
+  },
+  {
+    "title": "Copilot CLI 1.0.102：子代理沿用自定义与 MCP 工具授权，不再重复弹窗",
+    "summary": "GitHub 10 月 21 日发布 Copilot CLI 1.0.102。-p 与管道输入模式开始遵循组织托管的 Auto 模型选择；子代理沿用自定义工具与 MCP 工具授权，不再重复弹权限窗；插件市场支持 git-subdir 来源与更长描述；Fish 补全支持带选项别名的 alias；沙箱内长命令超过 10 秒仍稳定运行；被服务商过载截断的回复改为带退避重试并显示 request ID；沙箱网络继承宿主代理时遵循 NO_PROXY 与 ALL_PROXY。【值得关注】改动集中在托管策略能否压到 -p 与脚本场景、以及多代理下的授权继承，正是企业把 Copilot CLI 塞进 CI 流水线时最常卡住的两处。",
+    "sourceName": "GitHub",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.102",
+    "publishedAt": "2026-10-21T18:05:00.000Z",
+    "summaryFull": "GitHub 10 月 21 日发布 Copilot CLI 1.0.102。-p 与管道输入模式开始遵循组织托管的 Auto 模型选择；子代理沿用自定义工具与 MCP 工具授权，不再重复弹权限窗；插件市场支持 git-subdir 来源与更长描述；Fish 补全支持带选项别名的 alias；沙箱内长命令超过 10 秒仍稳定运行；被服务商过载截断的回复改为带退避重试并显示 request ID；沙箱网络继承宿主代理时遵循 NO_PROXY 与 ALL_PROXY。【值得关注】改动集中在托管策略能否压到 -p 与脚本场景、以及多代理下的授权继承，正是企业把 Copilot CLI 塞进 CI 流水线时最常卡住的两处。"
+  }
+]

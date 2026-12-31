@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/14 谷歌官方确认 AI Pro 配额多个 bug 已修复推送：未列明细",
+    "summary": "Google AI Developers Forum 12 月 14 日帖：在「升级 Google AI Pro 后 AI Studio Build 仍提示当日额度用尽」的反馈下，官方账号 Jon Matthews 回复称，Google AI Pro 账户确实存在数个配额相关 bug，修复已推送并致歉；官方未列明具体 bug、受影响范围或补偿，原发帖人称 11 月 28 日花 19.99 美元/月升级后仍要等到次日才恢复 Build 用量。【值得关注】这是官方正面承认近期 AI Pro 配额异常并称已修复，但未点名 Antigravity 周额度燃烧、倒计时错位等投诉，用户短期内仍只能靠日志与截图自证。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/206418/5",
+    "publishedAt": "2026-12-14T15:56:03.148Z",
+    "summaryFull": "Google AI Developers Forum 12 月 14 日帖：在「升级 Google AI Pro 后 AI Studio Build 仍提示当日额度用尽」的反馈下，官方账号 Jon Matthews 回复称，Google AI Pro 账户确实存在数个配额相关 bug，修复已推送并致歉；官方未列明具体 bug、受影响范围或补偿，原发帖人称 11 月 28 日花 19.99 美元/月升级后仍要等到次日才恢复 Build 用量。【值得关注】这是官方正面承认近期 AI Pro 配额异常并称已修复，但未点名 Antigravity 周额度燃烧、倒计时错位等投诉，用户短期内仍只能靠日志与截图自证。"
+  },
+  {
+    "title": "12/15 Antigravity 2.40.0 缓存失效实测：31 分钟 444 万未命中 token 属重复预填充",
+    "summary": "Google AI Developers Forum 12 月 15 日帖：用户 louspringer-e 核查 Antigravity 2.40.0 本地日志后发现，单个 31 分钟窗口内 699 万未命中输入 token 中约 444 万（64%）是缓存读取为 0 的重复预填充，而非新工作；触发点包括 Orchestrator 与 Executor 分用不同模型、自动压缩拖到约 49.3 万–50.4 万 token、中途切模型及系统唤醒注入。改用单一模型直聊后缓存命中率保持 92%–96%。【值得关注】若主因是客户端缓存失效而非限额缩水，避免拆模型、尽早压缩、不冷恢复超长线程是最直接的止损，但谷歌尚未确认该归因。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/206677/67",
+    "publishedAt": "2026-12-14T22:26:40.258Z",
+    "summaryFull": "Google AI Developers Forum 12 月 15 日帖：用户 louspringer-e 核查 Antigravity 2.40.0 本地日志后发现，单个 31 分钟窗口内 699 万未命中输入 token 中约 444 万（64%）是缓存读取为 0 的重复预填充，而非新工作；触发点包括 Orchestrator 与 Executor 分用不同模型、自动压缩拖到约 49.3 万–50.4 万 token、中途切模型及系统唤醒注入。改用单一模型直聊后缓存命中率保持 92%–96%。【值得关注】若主因是客户端缓存失效而非限额缩水，避免拆模型、尽早压缩、不冷恢复超长线程是最直接的止损，但谷歌尚未确认该归因。"
+  },
+  {
+    "title": "12/14 Pro 274 步耗尽 75% 周额度：93.16% 缓存命中仍被指按全价计费",
+    "summary": "Google AI Developers Forum 12 月 14 日帖：AI Pro 用户 deuxmille 根据本地日志称，13:15–18:15（UTC+8）用 Gemini 4 Hydrogen/Neon（XHigh）跑 274 次推理，未命中输入 6.07M token、缓存输入 82.69M token（命中率 93.16%）、输出 0.42M token，周额度从约 75% 掉到 0%、5 小时窗口耗尽，估算被放大 10–20 倍；其质疑后端把缓存 token 按全价计入额度，要求审计并返还。【值得关注】若高缓存命中仍按全价扣额度，问题就在服务端计量权重而非客户端重发上下文，与「缓存失效」分析指向不同环节。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/210748/7",
+    "publishedAt": "2026-12-14T13:26:28.856Z",
+    "summaryFull": "Google AI Developers Forum 12 月 14 日帖：AI Pro 用户 deuxmille 根据本地日志称，13:15–18:15（UTC+8）用 Gemini 4 Hydrogen/Neon（XHigh）跑 274 次推理，未命中输入 6.07M token、缓存输入 82.69M token（命中率 93.16%）、输出 0.42M token，周额度从约 75% 掉到 0%、5 小时窗口耗尽，估算被放大 10–20 倍；其质疑后端把缓存 token 按全价计入额度，要求审计并返还。【值得关注】若高缓存命中仍按全价扣额度，问题就在服务端计量权重而非客户端重发上下文，与「缓存失效」分析指向不同环节。"
+  },
+  {
+    "title": "12/14 12/13 新购 AI Pro 仍被锁：Antigravity 显示 Pro 徽章却报额度至 12/20",
+    "summary": "Google AI Developers Forum 12 月 14 日帖：用户 twob 称 12 月 13 日买 Google AI Pro 后，Antigravity 已显示 Pro 徽章，但调用 Gemini 4 Hydrogen High 仍报「额度已满」，基础额度要到 12 月 20 日 21:17:07 才刷新；其重新登录、清缓存并等待超过 8 小时同步仍无效。论坛用户建议撤销并重授权 OAuth、等约 15 分钟，核对 Google One 为直接付费非试用订阅及地区/年龄验证，再提交诊断与订单凭证。【值得关注】扣款和徽章点亮都不代表额度已下发，新购用户需把首次可用额度与订单凭证一起核验，别为未生效额度空等一周。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/213441",
+    "publishedAt": "2026-12-14T03:04:10.326Z",
+    "summaryFull": "Google AI Developers Forum 12 月 14 日帖：用户 twob 称 12 月 13 日买 Google AI Pro 后，Antigravity 已显示 Pro 徽章，但调用 Gemini 4 Hydrogen High 仍报「额度已满」，基础额度要到 12 月 20 日 21:17:07 才刷新；其重新登录、清缓存并等待超过 8 小时同步仍无效。论坛用户建议撤销并重授权 OAuth、等约 15 分钟，核对 Google One 为直接付费非试用订阅及地区/年龄验证，再提交诊断与订单凭证。【值得关注】扣款和徽章点亮都不代表额度已下发，新购用户需把首次可用额度与订单凭证一起核验，别为未生效额度空等一周。"
+  },
+  {
+    "title": "12/15 gemini-3.6-flash 搜索接地持续 429：仪表盘显示配额用量为 0",
+    "summary": "Google AI Developers Forum 12 月 15 日帖：用户 Ashley Marshall 称用 Gemini API 的 gemini-3.6-flash 时，只要带搜索接地工具就返回 429 配额耗尽，连单条请求也如此，而 AI Studio/Cloud Console 的日/分钟请求与 token 仪表盘在失败时均显示 0/limit；同一模型不带接地工具则不报 429。其称 9 月 4 日与 11 月 23 日两次复现，内部工单 #75106384 仍开放。【值得关注】仪表盘零用量却持续 429，限流可能来自未展示的接地专属配额或项目状态；等工单时只能先拆分接地调用并留存原始报错。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/214026",
+    "publishedAt": "2026-12-14T18:58:12.101Z",
+    "summaryFull": "Google AI Developers Forum 12 月 15 日帖：用户 Ashley Marshall 称用 Gemini API 的 gemini-3.6-flash 时，只要带搜索接地工具就返回 429 配额耗尽，连单条请求也如此，而 AI Studio/Cloud Console 的日/分钟请求与 token 仪表盘在失败时均显示 0/limit；同一模型不带接地工具则不报 429。其称 9 月 4 日与 11 月 23 日两次复现，内部工单 #75106384 仍开放。【值得关注】仪表盘零用量却持续 429，限流可能来自未展示的接地专属配额或项目状态；等工单时只能先拆分接地调用并留存原始报错。"
+  }
+]

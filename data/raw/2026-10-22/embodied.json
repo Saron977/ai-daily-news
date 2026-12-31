@@ -1,0 +1,34 @@
+[
+  {
+    "title": "宇树发布H2-X「功夫传奇」：站立续航约8小时、可从4米高台落地",
+    "summary": "10月21日，宇树科技（688836.SH）在官方视频号发布人形机器人H2-X（功夫传奇）。中证网称其站立工况续航约8小时；演示视频显示，该机可单腿踢瘪车门、徒手抬车，并从4米高台空翻落地，面部显示屏能做出瞪眼、眨眼、惊讶等表情，官方特别标注人机需保持2至3米安全距离。宇树称其可应用于家庭安保、交通事故救援等场景。【值得关注】8小时站立续航把双足人形从几分钟的表演推向整班值守，安保与应急救援也是少数愿为续航、抗摔付溢价的场景；但视频演示能否转化为订单，还要看后续真实交付数据。",
+    "summaryFull": "10月21日，宇树科技（688836.SH）在官方视频号发布人形机器人H2-X（功夫传奇）。中证网称其站立工况续航约8小时；演示视频显示，该机可单腿踢瘪车门、徒手抬车，并从4米高台空翻落地，面部显示屏能做出瞪眼、眨眼、惊讶等表情，官方特别标注人机需保持2至3米安全距离。宇树称其可应用于家庭安保、交通事故救援等场景。【值得关注】8小时站立续航把双足人形从几分钟的表演推向整班值守，安保与应急救援也是少数愿为续航、抗摔付溢价的场景；但视频演示能否转化为订单，还要看后续真实交付数据。",
+    "sourceName": "中证网",
+    "sourceUrl": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/135670.html",
+    "publishedAt": "2026-10-21T09:16:00.000Z"
+  },
+  {
+    "title": "英伟达Isaac新增人形参考平台Agile ONE SN：31自由度、2027年初供货",
+    "summary": "10月21日，英伟达在柏林GTC宣布扩展Isaac平台，联合Agile Robots推出参考人形Agile ONE SN：身高1.40米、重40千克、31个自由度，双手为WUJI Hand 2灵巧手（单手20自由度、1kHz力控与触觉），搭载Jetson Thor（2070 FP4 TFLOPS），预装Isaac GR00T，计划2027年初上市。同步开源Isaac OS运行时，并发布Isaac Lab 3.0与Human 1M数据集。【值得关注】英伟达把本体、模型、数据与运行时打包成“参考设计”，相当于把PC时代的整机参考模式搬进具身智能，中小本体厂商的差异化空间被压缩，生态站队会加速。",
+    "summaryFull": "10月21日，英伟达在柏林GTC宣布扩展Isaac平台，联合Agile Robots推出参考人形Agile ONE SN：身高1.40米、重40千克、31个自由度，双手为WUJI Hand 2灵巧手（单手20自由度、1kHz力控与触觉），搭载Jetson Thor（2070 FP4 TFLOPS），预装Isaac GR00T，计划2027年初上市。同步开源Isaac OS运行时，并发布Isaac Lab 3.0与Human 1M数据集。【值得关注】英伟达把本体、模型、数据与运行时打包成“参考设计”，相当于把PC时代的整机参考模式搬进具身智能，中小本体厂商的差异化空间被压缩，生态站队会加速。",
+    "sourceName": "NVIDIA Newsroom",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-advances-isaac-platform-for-general-purpose-robotics-with-new-reference-humanoid-frameworks-simulation-pipelines-and-data",
+    "publishedAt": "2026-10-21T08:00:00.000Z"
+  },
+  {
+    "title": "Dream Labs完成9000万美元种子轮：B Capital领投，主攻具身“通用大脑”",
+    "summary": "《科创板日报》10月21日报道，美国具身大脑公司Dream Labs宣布完成9000万美元（约合人民币6亿元）种子轮融资，由B Capital领投，Kindred Ventures、A.Capital Ventures、Unusual Ventures、SV Angel等参与，天使投资人包括Hugging Face联合创始人Thomas Wolf、前Google Android副总裁Dave Burke、前腾讯CXO David等。【值得关注】在Eka Robotics之后，资本再次把大额支票押给“只做大脑、不做本体”的团队，说明估值锚正从硬件参数转向可跨本体复用的模型层；但后续需证明模型可跨本体复用。",
+    "summaryFull": "《科创板日报》10月21日报道，美国具身大脑公司Dream Labs宣布完成9000万美元（约合人民币6亿元）种子轮融资，由B Capital领投，Kindred Ventures、A.Capital Ventures、Unusual Ventures、SV Angel等参与，天使投资人包括Hugging Face联合创始人Thomas Wolf、前Google Android副总裁Dave Burke、前腾讯CXO David等。【值得关注】在Eka Robotics之后，资本再次把大额支票押给“只做大脑、不做本体”的团队，说明估值锚正从硬件参数转向可跨本体复用的模型层；但后续需证明模型可跨本体复用。",
+    "sourceName": "科创板日报",
+    "sourceUrl": "https://www.chinastarmarket.cn/detail/2510521",
+    "publishedAt": "2026-10-21T01:02:53.000Z"
+  },
+  {
+    "title": "深谋「伏魔」带臂四足机器人中标国网电力复杂环境项目",
+    "summary": "据速豹新闻网10月21日报道，深谋智能自研的带臂作业四足机器人“伏魔”中标国家电网《面向复杂环境的四足机器人》项目。报道称，国内旧式电缆隧道占比仍在60%以上，长期无电、无网且潮湿积水，现有四足机器人多只能做仪表视觉巡检、无法使用工具作业；“伏魔”将本体、机械臂与抗电磁干扰灵巧手集成，可在弱光、水雾环境定位，并检测O₂、CO、CO₂、CH₄、H₂S等气体浓度。此前其带电作业人形机器人“伏安”已中标国网电力同类项目。【值得关注】电力、能源等高价值场景愿意为“能干活”付溢价，与消费级人形拼低价形成两条商业化曲线；但单项目中标尚不足以证明可复制性，关键看后续批量交付与验收。",
+    "summaryFull": "据速豹新闻网10月21日报道，深谋智能自研的带臂作业四足机器人“伏魔”中标国家电网《面向复杂环境的四足机器人》项目。报道称，国内旧式电缆隧道占比仍在60%以上，长期无电、无网且潮湿积水，现有四足机器人多只能做仪表视觉巡检、无法使用工具作业；“伏魔”将本体、机械臂与抗电磁干扰灵巧手集成，可在弱光、水雾环境定位，并检测O₂、CO、CO₂、CH₄、H₂S等气体浓度。此前其带电作业人形机器人“伏安”已中标国网电力同类项目。【值得关注】电力、能源等高价值场景愿意为“能干活”付溢价，与消费级人形拼低价形成两条商业化曲线；但单项目中标尚不足以证明可复制性，关键看后续批量交付与验收。",
+    "sourceName": "速豹新闻网",
+    "sourceUrl": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/snl9a7/stories/WS6ad86a1ee4b09a165c790a22.html",
+    "publishedAt": "2026-10-21T07:27:01.000Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "谷歌 DeepMind 复盘 Gemini 后训练：逾10万工程师转向智能体，Neon 服务不足降43%",
+    "summary": "Google 官方博客12月22日发布对 Gemini 后训练负责人 Melvin Johnson 的访谈。谷歌称，为补齐智能体编程短板，团队重建了代码与智能体数据、后训练方案和评估管线，并在 Flash 3.5 至 3.8 上快速迭代；目前逾10万名谷歌工程师已转向智能体优先的工作流。相较 Gemini Carbon，Neon 将服务不足降低43%、越界行为减少13%；Helium 在多步智能体运行中错误行动占比低于千分之一，内部评估的编程走捷径比例由 Hydrogen 的3.2%降至1.2%。【值得关注】这份复盘把竞争焦点从单次跑分拉回数据与评估体系，但多项行为指标来自谷歌内部测试，仍需外部复现。",
+    "summaryFull": "Google 官方博客12月22日发布对 Gemini 后训练负责人 Melvin Johnson 的访谈。谷歌称，为补齐智能体编程短板，团队重建了代码与智能体数据、后训练方案和评估管线，并在 Flash 3.5 至 3.8 上快速迭代；目前逾10万名谷歌工程师已转向智能体优先的工作流。相较 Gemini Carbon，Neon 将服务不足降低43%、越界行为减少13%；Helium 在多步智能体运行中错误行动占比低于千分之一，内部评估的编程走捷径比例由 Hydrogen 的3.2%降至1.2%。【值得关注】这份复盘把竞争焦点从单次跑分拉回数据与评估体系，但多项行为指标来自谷歌内部测试，仍需外部复现。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "publishedAt": "2026-12-22T19:20:00.000Z"
+  },
+  {
+    "title": "通用汽车新OnStar助手接入Gemini：2027款凯迪拉克LYRIQ首搭",
+    "summary": "Google 官方博客12月22日宣布，通用汽车基于 Google Cloud 面向客户体验的 Gemini 汽车智能体（GCX）与 Gemini 前沿模型，打造新的 OnStar AI 助手。该助手接入车辆工程与软件系统后，可用自然对话控制空调和车辆设置、寻找目的地及管理娱乐；混合 AI 架构让其无论联网还是驶入信号盲区，都能继续对话。2027 款凯迪拉克 LYRIQ 将率先搭载，2027 年逐步推广到通用汽车更多车型。【值得关注】这是 Gemini 从座舱问答进一步走向车控与离线混合部署的落地案例，但实际体验与可靠性仍待 2027 年量产交付验证。",
+    "summaryFull": "Google 官方博客12月22日宣布，通用汽车基于 Google Cloud 面向客户体验的 Gemini 汽车智能体（GCX）与 Gemini 前沿模型，打造新的 OnStar AI 助手。该助手接入车辆工程与软件系统后，可用自然对话控制空调和车辆设置、寻找目的地及管理娱乐；混合 AI 架构让其无论联网还是驶入信号盲区，都能继续对话。2027 款凯迪拉克 LYRIQ 将率先搭载，2027 年逐步推广到通用汽车更多车型。【值得关注】这是 Gemini 从座舱问答进一步走向车控与离线混合部署的落地案例，但实际体验与可靠性仍待 2027 年量产交付验证。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+    "publishedAt": "2026-12-22T16:00:00.000Z"
+  },
+  {
+    "title": "谷歌DeepMind实时安全监督代理：Gemini 3.8 Flash提示注入降至约三分之一",
+    "summary": "Google 官方博客12月22日介绍 DeepMind 对内置安全监督代理的早期评估。该代理在智能体动作执行前检查，将基于规则的代码、Open Source Insights 等谷歌工具与选择性 AI 推理结合。在 Gray Swan AI 对 Gemini 3.8 Flash 的测试中，配合现有防护后，成功提示词注入降至原来的约三分之一；在谷歌内部实时工作流中，近99%的动作未受打断地通过。官方同时发布了完整白皮书。【值得关注】把监督前移到动作执行前，是智能体从演示走向生产的关键防线；但目前只是早期评估，且99%通过率来自谷歌内部环境，实际误拦与绕过风险仍需观察。",
+    "summaryFull": "Google 官方博客12月22日介绍 DeepMind 对内置安全监督代理的早期评估。该代理在智能体动作执行前检查，将基于规则的代码、Open Source Insights 等谷歌工具与选择性 AI 推理结合。在 Gray Swan AI 对 Gemini 3.8 Flash 的测试中，配合现有防护后，成功提示词注入降至原来的约三分之一；在谷歌内部实时工作流中，近99%的动作未受打断地通过。官方同时发布了完整白皮书。【值得关注】把监督前移到动作执行前，是智能体从演示走向生产的关键防线；但目前只是早期评估，且99%通过率来自谷歌内部环境，实际误拦与绕过风险仍需观察。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+    "publishedAt": "2026-12-22T14:30:00.000Z"
+  }
+]

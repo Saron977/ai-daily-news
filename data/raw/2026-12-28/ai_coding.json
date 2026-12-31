@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Code 之父访谈：自家代码 100% 由 AI 写，Harness 至少 80% 魔力在基模",
+    "summary": "12月27日，量子位编译 Claude Code 负责人 Boris Cherny 与 Claude 平台工程负责人 Katelyn Lesse 的访谈：Claude Code 代码近一年已 100% 由 AI 编写，AI 编程至少 80% 魔力来自基模而非 Harness；Opus 5 删约 80% 系统提示词、Opus 5.5 再砍剩余 20%～50%，并弃用 RAG 改用纯文本加 grep。多 Agent 无群体涌现，核心服务迁至 Rust 后 CPU 降 70%、内存降 80%、延迟降 20%。【值得关注】头部编码 Agent 团队正做减法，但结论来自 Anthropic 自报体验，缺可复现基准，外部团队不宜照搬。",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/519770.html",
+    "publishedAt": "2026-12-27T02:20:08.000Z",
+    "summaryFull": "12月27日，量子位编译 Claude Code 负责人 Boris Cherny 与 Claude 平台工程负责人 Katelyn Lesse 的访谈：Claude Code 代码近一年已 100% 由 AI 编写，AI 编程至少 80% 魔力来自基模而非 Harness；Opus 5 删约 80% 系统提示词、Opus 5.5 再砍剩余 20%～50%，并弃用 RAG 改用纯文本加 grep。多 Agent 无群体涌现，核心服务迁至 Rust 后 CPU 降 70%、内存降 80%、延迟降 20%。【值得关注】头部编码 Agent 团队正做减法，但结论来自 Anthropic 自报体验，缺可复现基准，外部团队不宜照搬。"
+  },
+  {
+    "title": "Perplexity 限免 DeepSeek V4.1 Flash 等两款模型编排 Token 至 2027-01-31",
+    "summary": "12月27日，Perplexity 宣布对付费订阅用户在桌面端与 CLI 中免收 DeepSeek V4.1 Flash 和 Amazon Ergo 1.0 作为编排模型时的 Token 费用，优惠至 2027 年 1 月 31 日；应用内用模型选择器、CLI 用 /model 切换。另有节日赠送 100,000 积分（估值 1000 美元）至 1 月 2 日。Anthropic 自 12 月 21 日至 2027 年 1 月 3 日对符合条件订阅额度按半价计。【值得关注】限免只覆盖两款开源权重模型任编排器的消耗，其他模型、单独计费资源与 API 仍照常收费；它降低长会话试错成本，但临时定价不代表长期运营成本。",
+    "sourceName": "TMC Insight",
+    "sourceUrl": "https://insight.tmcnet.com/insight/ai-coding-gets-a-price-break-as-perplexity-follows-claude-e83513",
+    "publishedAt": "2026-12-27T18:00:00.000Z",
+    "summaryFull": "12月27日，Perplexity 宣布对付费订阅用户在桌面端与 CLI 中免收 DeepSeek V4.1 Flash 和 Amazon Ergo 1.0 作为编排模型时的 Token 费用，优惠至 2027 年 1 月 31 日；应用内用模型选择器、CLI 用 /model 切换。另有节日赠送 100,000 积分（估值 1000 美元）至 1 月 2 日。Anthropic 自 12 月 21 日至 2027 年 1 月 3 日对符合条件订阅额度按半价计。【值得关注】限免只覆盖两款开源权重模型任编排器的消耗，其他模型、单独计费资源与 API 仍照常收费；它降低长会话试错成本，但临时定价不代表长期运营成本。"
+  },
+  {
+    "title": "微软 OneDrive/SharePoint 团队引入 AI 智能体编码，同队曾 5 周重写 Photos 提交 1021 次",
+    "summary": "12月27日，IT时代网援引微软应用与智能体业务执行副总裁 Jeff Teper 在 X 的发文称，OneDrive 与 SharePoint 团队今年已转向「人机协作」开发模式，由 AI 智能体参与编码，以提升安全性、可靠性与运行速度。Teper 未披露智能体编写的代码占比，但确认这两支团队正是此前用 AI 重写照片应用（Photos）的同一支队伍——该应用 5 周内从零重写并提交 1021 次代码。【值得关注】核心生产力产品团队从工具辅助走向工程流程重组，但缺少代码占比、缺陷率与可回滚指标，现阶段更像方向性确认而非可量化成效。",
+    "sourceName": "IT时代网",
+    "sourceUrl": "https://www.itsdw.cn/news/65533.html",
+    "publishedAt": "2026-12-27T06:59:33.000Z",
+    "summaryFull": "12月27日，IT时代网援引微软应用与智能体业务执行副总裁 Jeff Teper 在 X 的发文称，OneDrive 与 SharePoint 团队今年已转向「人机协作」开发模式，由 AI 智能体参与编码，以提升安全性、可靠性与运行速度。Teper 未披露智能体编写的代码占比，但确认这两支团队正是此前用 AI 重写照片应用（Photos）的同一支队伍——该应用 5 周内从零重写并提交 1021 次代码。【值得关注】核心生产力产品团队从工具辅助走向工程流程重组，但缺少代码占比、缺陷率与可回滚指标，现阶段更像方向性确认而非可量化成效。"
+  },
+  {
+    "title": "马斯克：Grok Bot 可调用 Grok Build，管理构建到托管并并行调度多模型编程智能体",
+    "summary": "12月28日，马斯克发文表示 Grok Bot 可以使用 Grok Build。他引用的 Adeo Ressi 帖文称，Grok Bot 可通过 Grok Build 管理从构建到托管的完整流程，包括调用使用不同模型的并行编程智能体。【值得关注】若落地，这意味着编码 Agent 从 IDE/终端插件变成 Bot 可直接调用的执行层，并把多模型并行编排纳入部署运维；但当前仅有马斯克转述，未公布模型清单、配额、价格与可用范围，开发者仍需等待官方文档。",
+    "sourceName": "财闻",
+    "sourceUrl": "https://www.163.com/dy/article/LF7IEAFS0550WHYR.html",
+    "publishedAt": "2026-12-27T23:40:58.000Z",
+    "summaryFull": "12月28日，马斯克发文表示 Grok Bot 可以使用 Grok Build。他引用的 Adeo Ressi 帖文称，Grok Bot 可通过 Grok Build 管理从构建到托管的完整流程，包括调用使用不同模型的并行编程智能体。【值得关注】若落地，这意味着编码 Agent 从 IDE/终端插件变成 Bot 可直接调用的执行层，并把多模型并行编排纳入部署运维；但当前仅有马斯克转述，未公布模型清单、配额、价格与可用范围，开发者仍需等待官方文档。"
+  }
+]

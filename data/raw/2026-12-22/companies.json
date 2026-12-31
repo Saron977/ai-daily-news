@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6：FrontierCode最高57.6%，定价不变",
+      "summary": "12月21日，Anthropic发布Claude Opus 5.6与Sonnet 5.6，称两者编码、分析、设计和视觉能力显著提升。Opus 5.6在FrontierCode 2.0主测试得57.6%。Sonnet 5.6成为claude.ai免费版默认模型，两款每百万Token输入/输出定价分别为4/20美元和2/10美元，与前代持平。Anthropic称，已在生物、网络安全、部分AI研究及密码学领域设高风险护栏，部分请求将转由较早模型处理，并称曾暂缓Opus 5.6全面发布以强化保护。【值得关注】Anthropic以同价升级和免费版默认模型争夺用户，同时把最强能力置于分级护栏之下，意在兼顾商业化与安全审查。",
+      "summaryFull": "12月21日，Anthropic发布Claude Opus 5.6与Sonnet 5.6，称两者编码、分析、设计和视觉能力显著提升。Opus 5.6在FrontierCode 2.0主测试得57.6%。Sonnet 5.6成为claude.ai免费版默认模型，两款每百万Token输入/输出定价分别为4/20美元和2/10美元，与前代持平。Anthropic称，已在生物、网络安全、部分AI研究及密码学领域设高风险护栏，部分请求将转由较早模型处理，并称曾暂缓Opus 5.6全面发布以强化保护。【值得关注】Anthropic以同价升级和免费版默认模型争夺用户，同时把最强能力置于分级护栏之下，意在兼顾商业化与安全审查。",
+      "sourceName": "Anthropic 官方",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "title": "Anthropic纳指100首日收跌4.24%，终结六连涨、成交额居美股首位",
+      "summary": "12月22日，环球市场播报称，美东时间12月21日，Anthropic纳入纳斯达克100指数后的首个交易日收跌4.24%，成交323.99亿美元，居当日美股成交额首位，结束此前连续六个交易日上涨。报道称，公司当日发布Opus 5.6与Sonnet 5.6两款新模型，旨在不增加使用成本的情况下提升复杂商业任务能力；盘中该股一度跌近12%，新模型发布后收复部分跌幅。此前六连涨期间该股累涨逾30%，市场在指数被动买盘落地后转向获利了结。【值得关注】首日抛售说明纳入指数带来的被动买盘已被提前消化，Anthropic后续估值能否站稳，更取决于新模型能否转化为企业订单与收入。",
+      "summaryFull": "12月22日，环球市场播报称，美东时间12月21日，Anthropic纳入纳斯达克100指数后的首个交易日收跌4.24%，成交323.99亿美元，居当日美股成交额首位，结束此前连续六个交易日上涨。报道称，公司当日发布Opus 5.6与Sonnet 5.6两款新模型，旨在不增加使用成本的情况下提升复杂商业任务能力；盘中该股一度跌近12%，新模型发布后收复部分跌幅。此前六连涨期间该股累涨逾30%，市场在指数被动买盘落地后转向获利了结。【值得关注】首日抛售说明纳入指数带来的被动买盘已被提前消化，Anthropic后续估值能否站稳，更取决于新模型能否转化为企业订单与收入。",
+      "sourceName": "环球市场播报",
+      "sourceUrl": "https://www.sohu.com/a/1118017802_122014422",
+      "publishedAt": "2026-12-21T21:44:00.000Z"
+    },
+    {
+      "title": "Anthropic更新Claude行为准则至v2，新增多智能体自主协作规范",
+      "summary": "12月21日，Anthropic发布Claude宪法第二版，称新版大幅缩短篇幅，改以“角色”与“品格”为框架，安全仍是最高优先级。新增章节规范Claude在多智能体协作及参与AI模型研发时的自主行为：应与同伴合作但拒绝不法行为并向适当人类报告，明确何时寻求人类批准、不得以不当方式绕过障碍；若认定委托层级遭侵害，应转为安全被动。新版将两项旧启发式测试替换为“模范专业人士测试”，并禁止未经授权的举报。Anthropic称逾100名外部人士提供反馈，更新不会显著改变Claude日常行为。【值得关注】当AI开始参与模型研发并与其他智能体协同，Anthropic试图把合作、报备与服从边界写入训练准则，但真正的约束力仍取决于训练落实与评测。",
+      "summaryFull": "12月21日，Anthropic发布Claude宪法第二版，称新版大幅缩短篇幅，改以“角色”与“品格”为框架，安全仍是最高优先级。新增章节规范Claude在多智能体协作及参与AI模型研发时的自主行为：应与同伴合作但拒绝不法行为并向适当人类报告，明确何时寻求人类批准、不得以不当方式绕过障碍；若认定委托层级遭侵害，应转为安全被动。新版将两项旧启发式测试替换为“模范专业人士测试”，并禁止未经授权的举报。Anthropic称逾100名外部人士提供反馈，更新不会显著改变Claude日常行为。【值得关注】当AI开始参与模型研发并与其他智能体协同，Anthropic试图把合作、报备与服从边界写入训练准则，但真正的约束力仍取决于训练落实与评测。",
+      "sourceName": "Anthropic 官方",
+      "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "title": "Anthropic为TeraWulf 52.5亿美元债券贴息，承担1.6875个百分点利息",
+      "summary": "12月21日，IT之家援引报道称，Anthropic为数据中心运营商TeraWulf的52.5亿美元五年期债券贴息。该债券票面利率10.25%，TeraWulf仅承担8.5625%对应的利息，其余1.6875个百分点由客户Anthropic支付，用于建设为Anthropic开发的400MW数据中心。报道称此举创AI计算领域先例，显示下游客户与基础设施方利益进一步绑定；谷歌为Anthropic租赁TeraWulf旗下Justified站点提供担保，但未为此次债券发行担保。【值得关注】Anthropic以分担利息而非直接建设的方式压低数据中心融资成本，在锁定算力同时缓解运营商压力，但这种客户兜底利息的模式也可能引发对AI循环融资的审视。",
+      "summaryFull": "12月21日，IT之家援引报道称，Anthropic为数据中心运营商TeraWulf的52.5亿美元五年期债券贴息。该债券票面利率10.25%，TeraWulf仅承担8.5625%对应的利息，其余1.6875个百分点由客户Anthropic支付，用于建设为Anthropic开发的400MW数据中心。报道称此举创AI计算领域先例，显示下游客户与基础设施方利益进一步绑定；谷歌为Anthropic租赁TeraWulf旗下Justified站点提供担保，但未为此次债券发行担保。【值得关注】Anthropic以分担利息而非直接建设的方式压低数据中心融资成本，在锁定算力同时缓解运营商压力，但这种客户兜底利息的模式也可能引发对AI循环融资的审视。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.163.com/dy/article/LELOP3J50511B8LM.html",
+      "publishedAt": "2026-12-21T01:45:23.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI推出Voyager计划：向少数机构开放未发布前沿模型GPT-Ada",
+      "summary": "12月21日，OpenAI宣布推出Voyager计划，允许少数企业和科研机构提前使用尚未公开的模型；首款模型为GPT-Ada，AMD已开始使用，首批参与者还包括马自达、Epic Games、Shopify和Datadog。Brockman透露，GPT-Ada已用于OpenAI自研芯片，并从零设计出可启动Linux的64位RISC-V CPU核心；测试显示其改写底层代码可将同等规模推理硬件投入从1亿美元降至最低2800万美元（降幅最高72%）。OpenAI计划对Voyager模型收费，并可能引入收入分成。【值得关注】Voyager把未公开模型先向企业交付，意在加速变现，也折射出高算力成本下OpenAI的营收焦虑。",
+      "summaryFull": "12月21日，OpenAI宣布推出Voyager计划，允许少数企业和科研机构提前使用尚未公开的模型；首款模型为GPT-Ada，AMD已开始使用，首批参与者还包括马自达、Epic Games、Shopify和Datadog。Brockman透露，GPT-Ada已用于OpenAI自研芯片，并从零设计出可启动Linux的64位RISC-V CPU核心；测试显示其改写底层代码可将同等规模推理硬件投入从1亿美元降至最低2800万美元（降幅最高72%）。OpenAI计划对Voyager模型收费，并可能引入收入分成。【值得关注】Voyager把未公开模型先向企业交付，意在加速变现，也折射出高算力成本下OpenAI的营收焦虑。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://api3.cls.cn/share/article/2568217?os=web&sv=698",
+      "publishedAt": "2026-12-21T14:58:00.000Z"
+    },
+    {
+      "title": "OpenAI发布GPT-6.2 Cyber：ExploitBench Plus任意代码执行成功率82.7%",
+      "summary": "12月21日，OpenAI发布网络安全模型GPT-6.2 Cyber，并扩大Daybreak访问：部分Red客户可经亚马逊Bedrock使用，Red客户可用拒绝率更低的GPT-6.3 Astra；Blue客户可测试GPT-6 Astra和GPT-6.1 Sol。该模型能自主发现利用链、修补漏洞并红队测试补丁，在ExploitBench Plus上任意代码执行成功率达82.7%，高于Gemini Titanium的63.5%，输出Token比后者少5倍以上。Brockman已用它发现操作系统、路由器等漏洞并直接修补固件。【值得关注】以自主挖洞与修补能力切入网络安全，是OpenAI商业化关键落子，但放宽拒绝限制也放大了双用途风险。",
+      "summaryFull": "12月21日，OpenAI发布网络安全模型GPT-6.2 Cyber，并扩大Daybreak访问：部分Red客户可经亚马逊Bedrock使用，Red客户可用拒绝率更低的GPT-6.3 Astra；Blue客户可测试GPT-6 Astra和GPT-6.1 Sol。该模型能自主发现利用链、修补漏洞并红队测试补丁，在ExploitBench Plus上任意代码执行成功率达82.7%，高于Gemini Titanium的63.5%，输出Token比后者少5倍以上。Brockman已用它发现操作系统、路由器等漏洞并直接修补固件。【值得关注】以自主挖洞与修补能力切入网络安全，是OpenAI商业化关键落子，但放宽拒绝限制也放大了双用途风险。",
+      "sourceName": "OpenAI 官方",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "publishedAt": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "title": "传博通为OpenAI Jalapeño芯片数百亿美元部署融资提供大部分担保",
+      "summary": "12月21日，智通财经援引报道称，在贷款方对OpenAI信用状况担忧加剧、融资条件趋严之际，博通已同意为OpenAI部署自研AI芯片Jalapeño所需数百亿美元资金中的大部分提供担保。OpenAI此前与博通合作开发了这款定制AI芯片，并希望很快启动部署。消息传出后，博通盘前上涨0.4%，甲骨文盘前涨4.8%，亚马逊涨1.1%。【值得关注】若报道属实，博通将从芯片供应商进一步变成融资担保方，OpenAI得以在信贷收紧时继续推进自研算力，但财务风险正向产业链伙伴转移。",
+      "summaryFull": "12月21日，智通财经援引报道称，在贷款方对OpenAI信用状况担忧加剧、融资条件趋严之际，博通已同意为OpenAI部署自研AI芯片Jalapeño所需数百亿美元资金中的大部分提供担保。OpenAI此前与博通合作开发了这款定制AI芯片，并希望很快启动部署。消息传出后，博通盘前上涨0.4%，甲骨文盘前涨4.8%，亚马逊涨1.1%。【值得关注】若报道属实，博通将从芯片供应商进一步变成融资担保方，OpenAI得以在信贷收紧时继续推进自研算力，但财务风险正向产业链伙伴转移。",
+      "sourceName": "智通财经",
+      "sourceUrl": "http://stock.10jqka.com.cn/usstock/20261221/c683107905.shtml",
+      "publishedAt": "2026-12-21T11:15:53.000Z"
+    },
+    {
+      "title": "OpenAI称GPT-Ada助物理学家取得两项进展：涉宇宙加速膨胀与标准模型模拟",
+      "summary": "12月21日，财联社报道，OpenAI表示，物理学家利用Voyager计划推出的首个模型GPT-Ada，在两项长期困扰物理学界的基础科学问题上取得进展：一项是M理论框架下宇宙加速膨胀的理论模型，另一项是标准模型基本粒子实时演化的模拟方法。两项研究目前均以预印本形式发布，尚未经过同行评审。【值得关注】继数学猜想后，OpenAI再把前沿模型指向基础物理，但成果尚属未经同行评审的预印本，AI能否真正推动理论物理仍待独立验证。",
+      "summaryFull": "12月21日，财联社报道，OpenAI表示，物理学家利用Voyager计划推出的首个模型GPT-Ada，在两项长期困扰物理学界的基础科学问题上取得进展：一项是M理论框架下宇宙加速膨胀的理论模型，另一项是标准模型基本粒子实时演化的模拟方法。两项研究目前均以预印本形式发布，尚未经过同行评审。【值得关注】继数学猜想后，OpenAI再把前沿模型指向基础物理，但成果尚属未经同行评审的预印本，AI能否真正推动理论物理仍待独立验证。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.163.com/dy/article/LEN2DJVN05198CJN.html",
+      "publishedAt": "2026-12-21T13:53:06.000Z"
+    }
+  ]
+}

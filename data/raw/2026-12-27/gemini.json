@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌用Skills取代Gemini Gems：面向所有用户，个人版已开始自动迁移",
+    "summary": "WIRED 12月26日报道，谷歌以 Skills 取代 Gemini 的 Gems，免费与付费用户均可使用。个人账号自2026年11月起自动迁移，Workspace Business 与 Education 分别排期2027年3月和6月；Skills 可在任意对话中用反斜杠调用，也能被 Gemini 自动加载并组合使用。用户可用自然语言创建，也可将旧 Gem 的名称、描述、指令及知识文件迁入；目前尚不能分享 Skills，或从 Google Drive 与 Gemini Notebook 添加文件。【值得关注】从独立机器人转为可组合、自动触发的技能层，让 Gemini 的定制能力更贴近工作流，但企业迁移与功能补齐仍需时间。",
+    "summaryFull": "WIRED 12月26日报道，谷歌以 Skills 取代 Gemini 的 Gems，免费与付费用户均可使用。个人账号自2026年11月起自动迁移，Workspace Business 与 Education 分别排期2027年3月和6月；Skills 可在任意对话中用反斜杠调用，也能被 Gemini 自动加载并组合使用。用户可用自然语言创建，也可将旧 Gem 的名称、描述、指令及知识文件迁入；目前尚不能分享 Skills，或从 Google Drive 与 Gemini Notebook 添加文件。【值得关注】从独立机器人转为可组合、自动触发的技能层，让 Gemini 的定制能力更贴近工作流，但企业迁移与功能补齐仍需时间。",
+    "sourceName": "WIRED",
+    "sourceUrl": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "publishedAt": "2026-12-26T10:30:00.000Z"
+  },
+  {
+    "title": "部分Gemini付费用户选Helium或Neon仍被切Auto，思考档位降至Low",
+    "summary": "Notebookcheck 12月26日报道，部分 Google AI Plus、Pro 与 Ultra 订阅者反映，在 Gemini 选择 Helium 或 Neon 后，实际回答仍由 Auto 生成，思考档位也会从 Medium 或 High 降到 Low；许多反馈集中在临时对话或关闭聊天记录时。用户可在回答的更多菜单查看思考步骤或响应详情，若显示 Auto 选模即可能受影响。可开启历史用常规对话再删除，或尝试关闭用量限额下的自动选模；但前者对部分人仅首轮有效，谷歌尚未正式确认或给出修复时间。【值得关注】付费选模未能稳定生效，会直接影响可预期性与用量控制，在官方修复前建议保留回答详情作为排查凭证。",
+    "summaryFull": "Notebookcheck 12月26日报道，部分 Google AI Plus、Pro 与 Ultra 订阅者反映，在 Gemini 选择 Helium 或 Neon 后，实际回答仍由 Auto 生成，思考档位也会从 Medium 或 High 降到 Low；许多反馈集中在临时对话或关闭聊天记录时。用户可在回答的更多菜单查看思考步骤或响应详情，若显示 Auto 选模即可能受影响。可开启历史用常规对话再删除，或尝试关闭用量限额下的自动选模；但前者对部分人仅首轮有效，谷歌尚未正式确认或给出修复时间。【值得关注】付费选模未能稳定生效，会直接影响可预期性与用量控制，在官方修复前建议保留回答详情作为排查凭证。",
+    "sourceName": "Notebookcheck",
+    "sourceUrl": "https://www.notebookcheck.net/Google-Gemini-ignores-the-model-some-paying-users-pick-What-helps.1488675.0.html",
+    "publishedAt": "2026-12-26T07:39:00.000Z"
+  },
+  {
+    "title": "实测Gemini跨Google应用生成年度回顾：9章交互演示，统计195条日历事件",
+    "summary": "Android Police 12月26日实测：作者在 Gemini 的 Task 区输入让 Gemini 根据其所有 Google 应用信息制作年度回顾的提示，Gemini 生成了一份9章可交互演示，含主题、统计、插画和可点击的月度柱状图，并可下载或通过链接分享。演示统计了其2026年195条日历事件，指出5月最忙（30条），还提到22条与买鸡有关的提醒；内容还覆盖 Gmail 清理、每周例会、宠物、烘焙与健身等跨应用信息。【值得关注】这次单用户实测展示了 Gemini 汇总个人上下文并直接产出可分享作品的能力，但准确性、隐私边界与可复现性仍取决于授权数据与具体提示。",
+    "summaryFull": "Android Police 12月26日实测：作者在 Gemini 的 Task 区输入让 Gemini 根据其所有 Google 应用信息制作年度回顾的提示，Gemini 生成了一份9章可交互演示，含主题、统计、插画和可点击的月度柱状图，并可下载或通过链接分享。演示统计了其2026年195条日历事件，指出5月最忙（30条），还提到22条与买鸡有关的提醒；内容还覆盖 Gmail 清理、每周例会、宠物、烘焙与健身等跨应用信息。【值得关注】这次单用户实测展示了 Gemini 汇总个人上下文并直接产出可分享作品的能力，但准确性、隐私边界与可复现性仍取决于授权数据与具体提示。",
+    "sourceName": "Android Police",
+    "sourceUrl": "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap/",
+    "publishedAt": "2026-12-26T22:00:10.000Z"
+  },
+  {
+    "title": "谷歌云供应链平台用Gemini 4 Hydrogen：接入100+数据源，提前查出冷水机缺口",
+    "summary": "OpenTools 12月26日援引谷歌开发者博客称，谷歌云内部数据中心供应链平台以 ADK、Gemini 4 Hydrogen、BigQuery、Spanner 和 Remote MCP 搭建，打通100多个孤立数据源；合同审计另用 Gemini 4 Neon 与 Hydrogen 级模型检索并抽取条款，数值汇总交由确定性 Python 代码。平台上线数周内发现一笔冷水机订单的规划同步漏掉直发站点记录，导致数十台已交付设备被重复计为可用库存，最终提示缺口并逐项交由人工核验，采购订单得以在园区就绪前数月修订。【值得关注】把模型用于非结构化抽取、用语义契约和确定性校验守住取数与计算，是企业代理从演示走向生产的可复制路径。",
+    "summaryFull": "OpenTools 12月26日援引谷歌开发者博客称，谷歌云内部数据中心供应链平台以 ADK、Gemini 4 Hydrogen、BigQuery、Spanner 和 Remote MCP 搭建，打通100多个孤立数据源；合同审计另用 Gemini 4 Neon 与 Hydrogen 级模型检索并抽取条款，数值汇总交由确定性 Python 代码。平台上线数周内发现一笔冷水机订单的规划同步漏掉直发站点记录，导致数十台已交付设备被重复计为可用库存，最终提示缺口并逐项交由人工核验，采购订单得以在园区就绪前数月修订。【值得关注】把模型用于非结构化抽取、用语义契约和确定性校验守住取数与计算，是企业代理从演示走向生产的可复制路径。",
+    "sourceName": "OpenTools",
+    "sourceUrl": "https://opentools.ai/news/google-cloud-data-center-supply-chain-ai-platform-adk-mcp",
+    "publishedAt": "2026-12-26T18:10:57.363Z"
+  }
+]

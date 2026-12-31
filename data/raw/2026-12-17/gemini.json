@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌发布 Gemini Titanium 安全模型：SEC-bench Pro 92.2%，仅限审查通过伙伴",
+    "summary": "12 月 16 日谷歌发布前沿网络安全模型 Gemini Titanium，覆盖漏洞发现、利用、渗透测试、补丁、恶意软件逆向、安全运营与 AI 红队七类任务。官方称 SEC-bench Pro 得 92.2% pass@1，ExploitBench PLUS 成功率 63.5%，渗透测试较 Gemini 4 Neon 提升 14.6 个百分点；Chrome 团队测试中已验证漏洞发现量为同类竞品 5 倍，含 140 个未知漏洞。目前仅向通过 Fairwind Beacon 额外审查的伙伴开放，API 定价每百万输入 token 6 美元、输出 30 美元。【值得关注】以定向审查渠道开放双用途能力，是谷歌在商业化与滥用风险间的折中。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "summaryFull": "12 月 16 日谷歌发布前沿网络安全模型 Gemini Titanium，覆盖漏洞发现、利用、渗透测试、补丁、恶意软件逆向、安全运营与 AI 红队七类任务。官方称 SEC-bench Pro 得 92.2% pass@1，ExploitBench PLUS 成功率 63.5%，渗透测试较 Gemini 4 Neon 提升 14.6 个百分点；Chrome 团队测试中已验证漏洞发现量为同类竞品 5 倍，含 140 个未知漏洞。目前仅向通过 Fairwind Beacon 额外审查的伙伴开放，API 定价每百万输入 token 6 美元、输出 30 美元。【值得关注】以定向审查渠道开放双用途能力，是谷歌在商业化与滥用风险间的折中。"
+  },
+  {
+    "title": "谷歌发布 Gemini Live 1 与 Live Duplex 1：首款全双工模型，对话基准 88.4%",
+    "summary": "12 月 16 日谷歌发布两款实时音视频模型：Gemini Live 1 面向生产级语音代理，支持 70+ 语言、2000+ 音色，语音任务完成率由 79.2% 升至 88.0%；Gemini Live Duplex 1 是谷歌首款全双工模型，可边说边听边看屏幕或摄像头，主攻英语，登顶 Artificial Analysis 语音指数，Full-Duplex-Bench v1.5 均分 88.4%。均上线 AI Studio 与 Live Interactions API，缓存输入 token 享 95% 折扣；Live 1 已在 Gemini 移动端上线。【值得关注】从轮流发话到同时听看说，语音竞争从音色转向对话节奏与任务完成率。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "summaryFull": "12 月 16 日谷歌发布两款实时音视频模型：Gemini Live 1 面向生产级语音代理，支持 70+ 语言、2000+ 音色，语音任务完成率由 79.2% 升至 88.0%；Gemini Live Duplex 1 是谷歌首款全双工模型，可边说边听边看屏幕或摄像头，主攻英语，登顶 Artificial Analysis 语音指数，Full-Duplex-Bench v1.5 均分 88.4%。均上线 AI Studio 与 Live Interactions API，缓存输入 token 享 95% 折扣；Live 1 已在 Gemini 移动端上线。【值得关注】从轮流发话到同时听看说，语音竞争从音色转向对话节奏与任务完成率。"
+  },
+  {
+    "title": "Gemini Notebook 推出沉浸式音频概览测试版：累计 2.5 亿份，可配乐与多讲述者",
+    "summary": "12 月 16 日谷歌为 Gemini Notebook 的音频概览推出「沉浸式」（Immersive Audio Overviews）测试版，保留经典「深入探讨」与「简报」格式。新格式可加入音乐、音效，自定义多位讲述者、语言与口音，并会根据用户上传的资料推荐节目形式；官方举例可把词汇笔记变成语言课、把密集报告变成简明解说或把课堂笔记做成纪录片。谷歌称用户已累计创建逾 2.5 亿份音频概览；新格式将在未来数周于网页端和移动端向符合条件的个人消费者、Workspace 与教育版账户（18 岁以上）逐步推出。【值得关注】把播客式摘要做成可定制的音频纪录片，是 Gemini 用生成式音频拉高学习与知识消费粘性的产品化尝试。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+    "publishedAt": "2026-12-16T17:00:00.000Z",
+    "summaryFull": "12 月 16 日谷歌为 Gemini Notebook 的音频概览推出「沉浸式」（Immersive Audio Overviews）测试版，保留经典「深入探讨」与「简报」格式。新格式可加入音乐、音效，自定义多位讲述者、语言与口音，并会根据用户上传的资料推荐节目形式；官方举例可把词汇笔记变成语言课、把密集报告变成简明解说或把课堂笔记做成纪录片。谷歌称用户已累计创建逾 2.5 亿份音频概览；新格式将在未来数周于网页端和移动端向符合条件的个人消费者、Workspace 与教育版账户（18 岁以上）逐步推出。【值得关注】把播客式摘要做成可定制的音频纪录片，是 Gemini 用生成式音频拉高学习与知识消费粘性的产品化尝试。"
+  },
+  {
+    "title": "Gemini Agent 新增启动默认开关：打开应用直达代理，首批四国可用",
+    "summary": "上线数日后，谷歌为 Gemini Agent 增加「启动时打开代理（Open agent on start）」选项。该开关位于 Gemini 应用设置中的偏好设置一栏，为可选项，可随时切回传统界面；开启后打开应用即回到与代理的持续对话，而非普通 Gemini 首页。谷歌副总裁 Josh Woodward 称这是应首批获得权限的用户反馈而加，耗时不到 24 小时；代理目前在美国、加拿大、澳大利亚和韩国滚动推出，更多市场计划于 2027 年初上线。【值得关注】把代理设为默认入口意味着 Gemini 正从聊天工具转向常驻的个人助理，但单一线程式交互能否留住习惯多会话的用户仍需观察。",
+    "sourceName": "Android Authority",
+    "sourceUrl": "https://www.androidauthority.com/google-gemini-agent-default-startup-setting-3747540/",
+    "publishedAt": "2026-12-17T08:10:22.000Z",
+    "summaryFull": "上线数日后，谷歌为 Gemini Agent 增加「启动时打开代理（Open agent on start）」选项。该开关位于 Gemini 应用设置中的偏好设置一栏，为可选项，可随时切回传统界面；开启后打开应用即回到与代理的持续对话，而非普通 Gemini 首页。谷歌副总裁 Josh Woodward 称这是应首批获得权限的用户反馈而加，耗时不到 24 小时；代理目前在美国、加拿大、澳大利亚和韩国滚动推出，更多市场计划于 2027 年初上线。【值得关注】把代理设为默认入口意味着 Gemini 正从聊天工具转向常驻的个人助理，但单一线程式交互能否留住习惯多会话的用户仍需观察。"
+  }
+]

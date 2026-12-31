@@ -1,0 +1,34 @@
+[
+  {
+    "title": "文心 5.5 Flash Preview 以 Apache 2.0 开源：280B 总参数、14B 激活",
+    "summary": "百度 11 月 24 日以 Apache 2.0 开源文心 5.5 Flash Preview，权重上架 Hugging Face 与 ModelScope。MoE 架构总参数 2800 亿、每 token 激活 140 亿。AutomationBench 得 61.9，高于 Opus 5.5 的 58.0；Terminal-Bench 4.0 为 46.5，低于 Opus 5.5 的 63.6；CodeArena WebDev 1668 分列开源第二。【值得关注】Apache 2.0 与 14B 激活让自托管成本可控，但 agent 类基准仍落后闭源旗舰，更适合当本地代码助手而非替换前沿 harness。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/031/501.htm",
+    "publishedAt": "2026-11-24T06:59:54.000Z",
+    "summaryFull": "百度 11 月 24 日以 Apache 2.0 开源文心 5.5 Flash Preview，权重上架 Hugging Face 与 ModelScope。MoE 架构总参数 2800 亿、每 token 激活 140 亿。AutomationBench 得 61.9，高于 Opus 5.5 的 58.0；Terminal-Bench 4.0 为 46.5，低于 Opus 5.5 的 63.6；CodeArena WebDev 1668 分列开源第二。【值得关注】Apache 2.0 与 14B 激活让自托管成本可控，但 agent 类基准仍落后闭源旗舰，更适合当本地代码助手而非替换前沿 harness。"
+  },
+  {
+    "title": "GitHub Copilot CLI 1.0.116：env 注入所有子进程，扩展清单加构建期 Schema",
+    "summary": "Copilot CLI 1.0.116 发布：新增构建期 JSON Schema 校验扩展清单；用 env 设置为 Copilot 启动的每个进程注入环境变量（shell、本地 LSP 与 MCP 服务器、hooks、扩展），无论是否启用沙箱；ACP 编辑器可按模型选上下文长度而不改默认值；插件与独立 MCP 服务器连同一端点时告警，并提示在 /mcp 关闭其一；ACP 的 shell 审批改为显示待授权命令本身；/rewind 会报告因单轮文件捕获上限无法恢复的文件。【值得关注】env 覆盖到 hooks 与 MCP 子进程后密钥可集中管理，但也会把敏感变量带进扩展生态，升级前需核对作用域。",
+    "sourceName": "GitHub 官方发布说明",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.116",
+    "publishedAt": "2026-11-25T17:03:13.000Z",
+    "summaryFull": "Copilot CLI 1.0.116 发布：新增构建期 JSON Schema 校验扩展清单；用 env 设置为 Copilot 启动的每个进程注入环境变量（shell、本地 LSP 与 MCP 服务器、hooks、扩展），无论是否启用沙箱；ACP 编辑器可按模型选上下文长度而不改默认值；插件与独立 MCP 服务器连同一端点时告警，并提示在 /mcp 关闭其一；ACP 的 shell 审批改为显示待授权命令本身；/rewind 会报告因单轮文件捕获上限无法恢复的文件。【值得关注】env 覆盖到 hooks 与 MCP 子进程后密钥可集中管理，但也会把敏感变量带进扩展生态，升级前需核对作用域。"
+  },
+  {
+    "title": "7,660 条轨迹实测：编码 agent 多出的编辑 61% 是测试、13% 是文档",
+    "summary": "研究提出 Delta Residue Attribution：重放 18 个前沿模型在 SWE-bench Verified 与 DeepSWE 上的 7,660 条 Copilot CLI 轨迹，把补丁拆成单元、回滚后重跑测试判断是否必需。agent 补丁确实改更多行，但前者的多出编辑 61% 是测试、13% 是文档；两项基准上 agent 代码必要性与开发者相当（0.887 对 0.864、0.797 对 0.785），18 个模型中 11 个留下的非必需代码更少，平均仍有 11% 单元非必需、其中 89% 会改变行为。【值得关注】所谓过度编辑主要是测试与文档增量，评审应按行为变更过滤。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2611.34875",
+    "publishedAt": "2026-11-25T18:37:06.000Z",
+    "summaryFull": "研究提出 Delta Residue Attribution：重放 18 个前沿模型在 SWE-bench Verified 与 DeepSWE 上的 7,660 条 Copilot CLI 轨迹，把补丁拆成单元、回滚后重跑测试判断是否必需。agent 补丁确实改更多行，但前者的多出编辑 61% 是测试、13% 是文档；两项基准上 agent 代码必要性与开发者相当（0.887 对 0.864、0.797 对 0.785），18 个模型中 11 个留下的非必需代码更少，平均仍有 11% 单元非必需、其中 89% 会改变行为。【值得关注】所谓过度编辑主要是测试与文档增量，评审应按行为变更过滤。"
+  },
+  {
+    "title": "并行子智能体实测：通过率仅升 1–5 个百分点，成本最高 3.8 倍",
+    "summary": "研究在 NL2Repo 与 ProgramBench 的仓库构建任务上，按等时间、等成本对比单 agent 与主 agent 派发并行子 agent。随机任务上子智能体只把隐藏测试通过率提高约 1–5 个百分点，成本最高达单 agent 的 3.8 倍；难任务收益更大，机制有三：自查（对 GPT-5.6 Sol 只需一句先探测参考程序的提示就能找回大部分收益）、新鲜上下文（长会话定期新开空会话反而更快）、模块化（产出更多文件与更短函数）。【值得关注】子 agent 只在单 agent 过早停止自查、长会话低效重复或任务需要模块化时才划算，其余场景主要是在加成本。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2611.33893",
+    "publishedAt": "2026-11-25T07:11:29.000Z",
+    "summaryFull": "研究在 NL2Repo 与 ProgramBench 的仓库构建任务上，按等时间、等成本对比单 agent 与主 agent 派发并行子 agent。随机任务上子智能体只把隐藏测试通过率提高约 1–5 个百分点，成本最高达单 agent 的 3.8 倍；难任务收益更大，机制有三：自查（对 GPT-5.6 Sol 只需一句先探测参考程序的提示就能找回大部分收益）、新鲜上下文（长会话定期新开空会话反而更快）、模块化（产出更多文件与更短函数）。【值得关注】子 agent 只在单 agent 过早停止自查、长会话低效重复或任务需要模块化时才划算，其余场景主要是在加成本。"
+  }
+]

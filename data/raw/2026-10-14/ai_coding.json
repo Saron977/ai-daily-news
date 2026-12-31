@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Gemini 4 Argon 正式进 GitHub Copilot，Copilot CLI 提升最明显",
+    "summary": "GitHub 10 月 13 日更新日志宣布，谷歌新旗舰模型 Gemini 4 Argon 在 Copilot 正式可用，面向 Pro+、Max、Business、Enterprise，可在 VS Code、Copilot CLI、编码智能体等入口的模型选择器中切换。GitHub 称早期测试中 Argon 在每项编码基准上都超过此前 Gemini 模型，涨幅最大的是 Copilot CLI。该模型按供应商标价走用量计费。【值得关注】前沿模型进入 Copilot 已趋同质化，选型重点从“有没有”转向 CLI 与编码智能体等具体工作流的实测差异；企业侧新模型默认自动启用，管理员不主动关闭就会被动接受计费口径变化。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-10-13-gemini-4-argon-in-github-copilot/",
+    "publishedAt": "2026-10-13T18:39:56.000Z",
+    "summaryFull": "GitHub 10 月 13 日更新日志宣布，谷歌新旗舰模型 Gemini 4 Argon 在 Copilot 正式可用，面向 Pro+、Max、Business、Enterprise，可在 VS Code、Copilot CLI、编码智能体等入口的模型选择器中切换。GitHub 称早期测试中 Argon 在每项编码基准上都超过此前 Gemini 模型，涨幅最大的是 Copilot CLI。该模型按供应商标价走用量计费。【值得关注】前沿模型进入 Copilot 已趋同质化，选型重点从“有没有”转向 CLI 与编码智能体等具体工作流的实测差异；企业侧新模型默认自动启用，管理员不主动关闭就会被动接受计费口径变化。"
+  },
+  {
+    "title": "Linus 用 Claude Code 改内核：多线程读同一文件吞吐提升约 3 倍",
+    "summary": "It's FOSS 10 月 13 日报道，Linus Torvalds 在内核仓库推了 noref-filemap-read-with-llm 分支，含 8 个补丁、基于 Linux 7.3-rc6。改动针对多线程读同一文件时反复抢占同一引用计数的老问题：直接跳过该步骤，代价是离开缓存的内存短暂不回收。在其笔记本上实测（关闭部分安全防护）8 线程读同一文件从约 1000 万次/秒升到 3000 万至 3300 万次/秒。提交信息注明代码、测试程序与信息初稿均由 Claude Code 在其指导下完成。【值得关注】内核维护者用编码智能体产出可量化的性能补丁，比任何基准分数更能说明 agent 已进入高质量存量代码的改造环节。",
+    "sourceName": "It's FOSS",
+    "sourceUrl": "https://itsfoss.com/news/linus-torvalds-claude-code-linux/",
+    "publishedAt": "2026-10-12T16:50:36.000Z",
+    "summaryFull": "It's FOSS 10 月 13 日报道，Linus Torvalds 在内核仓库推了 noref-filemap-read-with-llm 分支，含 8 个补丁、基于 Linux 7.3-rc6。改动针对多线程读同一文件时反复抢占同一引用计数的老问题：直接跳过该步骤，代价是离开缓存的内存短暂不回收。在其笔记本上实测（关闭部分安全防护）8 线程读同一文件从约 1000 万次/秒升到 3000 万至 3300 万次/秒。提交信息注明代码、测试程序与信息初稿均由 Claude Code 在其指导下完成。【值得关注】内核维护者用编码智能体产出可量化的性能补丁，比任何基准分数更能说明 agent 已进入高质量存量代码的改造环节。"
+  },
+  {
+    "title": "阶跃 Step 5 Preview 上腾讯 WorkBuddy：两周限免，10 月 15 日开源权重",
+    "summary": "IT之家 10 月 12 日消息，阶跃 StepFun 宣布旗舰模型 Step 5 Preview 上线腾讯 WorkBuddy，2026 年 10 月 12 日至 10 月 25 日在该平台独家限免，面向编程、软件工程与 Agent 任务。模型采用稀疏 MoE 架构，总参数 600B、激活参数 27B，支持 100 万 Token 上下文，原生支持文本与视觉输入；完整权重将于 10 月 15 日开源。【值得关注】600B 级旗舰发布不到一个月就以独家限免接入第三方办公 Agent 平台，同时把开源权重压在 10 月 15 日，是“先免费换装机量、再靠开源换生态”的双线打法；权重放出后开发者即可本地评估其编码能力。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/011/852.htm",
+    "publishedAt": "2026-10-12T04:34:29.000Z",
+    "summaryFull": "IT之家 10 月 12 日消息，阶跃 StepFun 宣布旗舰模型 Step 5 Preview 上线腾讯 WorkBuddy，2026 年 10 月 12 日至 10 月 25 日在该平台独家限免，面向编程、软件工程与 Agent 任务。模型采用稀疏 MoE 架构，总参数 600B、激活参数 27B，支持 100 万 Token 上下文，原生支持文本与视觉输入；完整权重将于 10 月 15 日开源。【值得关注】600B 级旗舰发布不到一个月就以独家限免接入第三方办公 Agent 平台，同时把开源权重压在 10 月 15 日，是“先免费换装机量、再靠开源换生态”的双线打法；权重放出后开发者即可本地评估其编码能力。"
+  },
+  {
+    "title": "阿里 Qoder 上线 Fast 模式：响应 8 秒降到 3 秒，Token 省约 27%",
+    "summary": "站长之家 10 月 13 日援引快科技报道，阿里智能体平台 Qoder 上线 Fast 模式，相比国际版原有性能模式生成速度提升超 150%、Token 消耗降低约 27%，即日起中国版与国际版所有用户可用。Qoder 称做了三层优化：模型层接入更快的新一代模型并引入智能路由，推理速度提升 12%；Agent Harness 层优化上下文获取与工具调用，效率提升 28%；网络层延迟降低 15%。实测响应从 8 秒降至 3 秒，10 个常见任务耗时约为同类产品三分之一。【值得关注】默认档位正从“最强模型”转向“最快够用模型”；把补代码、修 Bug 交给快档、复杂重构留给深度档，成本与体感都能直接受益。",
+    "sourceName": "站长之家",
+    "sourceUrl": "https://www.chinaz.com/2026/1013/1781461.shtml",
+    "publishedAt": "2026-10-13T01:42:00.000Z",
+    "summaryFull": "站长之家 10 月 13 日援引快科技报道，阿里智能体平台 Qoder 上线 Fast 模式，相比国际版原有性能模式生成速度提升超 150%、Token 消耗降低约 27%，即日起中国版与国际版所有用户可用。Qoder 称做了三层优化：模型层接入更快的新一代模型并引入智能路由，推理速度提升 12%；Agent Harness 层优化上下文获取与工具调用，效率提升 28%；网络层延迟降低 15%。实测响应从 8 秒降至 3 秒，10 个常见任务耗时约为同类产品三分之一。【值得关注】默认档位正从“最强模型”转向“最快够用模型”；把补代码、修 Bug 交给快档、复杂重构留给深度档，成本与体感都能直接受益。"
+  }
+]

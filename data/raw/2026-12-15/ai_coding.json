@@ -1,0 +1,34 @@
+[
+  {
+    "title": "腾讯 CodeBuddy 更名 WorkBuddy Code：与 WorkBuddy 共享积分，5.0 今晚发布",
+    "summary": "12 月 14 日，腾讯公关总监张军宣布腾讯云 AI 代码助手 CodeBuddy 正式更名 WorkBuddy Code。腾讯云公众号同日称，更名与 5.0 版本将于 12 月 15 日晚 19 时同步落地，5.0 主打更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证及全新 AI 研发工作台。官网文档与定价页已启用新名，并与 WorkBuddy 共享同一账号积分；原 CodeBuddy 有插件、IDE、CLI 三种形态，覆盖腾讯内部 1.2 万名工程师与 50 多家企业。【值得关注】把编程助手并入办公智能体并打通积分，研发与办公的 Agent 采购正在合并，但 5.0 的实际稳定性与自动化验证效果仍待上线检验。",
+    "sourceName": "站长之家",
+    "sourceUrl": "https://www.chinaz.com/ainews/32879.shtml",
+    "publishedAt": "2026-12-14T06:09:03.000Z",
+    "summaryFull": "12 月 14 日，腾讯公关总监张军宣布腾讯云 AI 代码助手 CodeBuddy 正式更名 WorkBuddy Code。腾讯云公众号同日称，更名与 5.0 版本将于 12 月 15 日晚 19 时同步落地，5.0 主打更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证及全新 AI 研发工作台。官网文档与定价页已启用新名，并与 WorkBuddy 共享同一账号积分；原 CodeBuddy 有插件、IDE、CLI 三种形态，覆盖腾讯内部 1.2 万名工程师与 50 多家企业。【值得关注】把编程助手并入办公智能体并打通积分，研发与办公的 Agent 采购正在合并，但 5.0 的实际稳定性与自动化验证效果仍待上线检验。"
+  },
+  {
+    "title": "谷歌 Antigravity 被曝狂写硬盘：10 分钟 1.01TB，进程累计约 210TB",
+    "summary": "12 月 14 日，IT之家报道，多位开发者投诉谷歌 Antigravity 编程平台过度写盘：后台任务输出只要有变化就重写整个日志而非追加。一名用户称数月内 SSD 额定寿命损耗 20%，其超 46 小时的后台任务日志达 1.71GB；10 分钟监测期内 Antigravity 写入量达 1.01TB（约 1.69GB/s），进程累计约 210TB。尚有开发者用 Linux 版 Antigravity CLI 复现：约 4MB 日志每秒仅新增 2 字节，仍以约 4MB/s 写入。谷歌尚未公开确认修复方案。【值得关注】对后台长跑 agent 的团队，写放大是比 token 更隐蔽的损耗，应监控 SSD 写入量并限制无人值守长任务。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/041/392.htm",
+    "publishedAt": "2026-12-14T03:05:45.000Z",
+    "summaryFull": "12 月 14 日，IT之家报道，多位开发者投诉谷歌 Antigravity 编程平台过度写盘：后台任务输出只要有变化就重写整个日志而非追加。一名用户称数月内 SSD 额定寿命损耗 20%，其超 46 小时的后台任务日志达 1.71GB；10 分钟监测期内 Antigravity 写入量达 1.01TB（约 1.69GB/s），进程累计约 210TB。尚有开发者用 Linux 版 Antigravity CLI 复现：约 4MB 日志每秒仅新增 2 字节，仍以约 4MB/s 写入。谷歌尚未公开确认修复方案。【值得关注】对后台长跑 agent 的团队，写放大是比 token 更隐蔽的损耗，应监控 SSD 写入量并限制无人值守长任务。"
+  },
+  {
+    "title": "Copilot CLI 1.0.126：无头模式共享 MCP 登录，推理摘要可选四档",
+    "summary": "12 月 15 日凌晨，GitHub 发布 Copilot CLI 1.0.126。有权限的账号可在模型选择器选用 GPT-6.3 Astra；新增 reasoningSummary 设置，推理摘要分自动、简洁、详细、关闭四档。无头服务器模式下，共用 COPILOT_HOME 的进程可复用 MCP OAuth 登录；卡住的 MCP 调用会超时；账号级请求达上限时改为提示等待，不再自动切到 Auto。另修复 /model 切回默认模型重置推理强度与上下文窗口；--yolo 在托管设置刷新失败时保持关闭。【值得关注】多进程共享登录与策略失败默认拒绝补齐了企业受管场景，但依赖 GH_CONFIG_DIR 的沙箱用户需留意隔离变更。",
+    "sourceName": "GitHub 官方发布说明",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.126",
+    "publishedAt": "2026-12-14T17:03:48.000Z",
+    "summaryFull": "12 月 15 日凌晨，GitHub 发布 Copilot CLI 1.0.126。有权限的账号可在模型选择器选用 GPT-6.3 Astra；新增 reasoningSummary 设置，推理摘要分自动、简洁、详细、关闭四档。无头服务器模式下，共用 COPILOT_HOME 的进程可复用 MCP OAuth 登录；卡住的 MCP 调用会超时；账号级请求达上限时改为提示等待，不再自动切到 Auto。另修复 /model 切回默认模型重置推理强度与上下文窗口；--yolo 在托管设置刷新失败时保持关闭。【值得关注】多进程共享登录与策略失败默认拒绝补齐了企业受管场景，但依赖 GH_CONFIG_DIR 的沙箱用户需留意隔离变更。"
+  },
+  {
+    "title": "Claude Code 2.1.347：/eval-builder 回测评审规则，Bash 放行不再覆盖 xargs",
+    "summary": "12 月 15 日凌晨，Claude Code 发布 2.1.347。付费计划新增 beta 版 /eval-builder，可用历史 PR 回测 /code-review、检验改 REVIEW.md 是否有效；自动模式被拦操作可 Ctrl+X Y 永久放行、Ctrl+X O 仅一次。macOS、Linux、WSL 新增检查拒绝 rm 家目录、整盘或顶级系统目录。破坏性变更：Bash(rm *)、Bash(sed *) 放行规则不再覆盖 xargs 调用，设 CLAUDE_CONFIG_DIR 后 ~/.claude 指令不再加载。【值得关注】评审规则可回测、通配放行收紧，编码 agent 的权限与评审质量正被纳入可审计流程。",
+    "sourceName": "Anthropic Claude Code 官方发布说明",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "publishedAt": "2026-12-14T19:55:28.000Z",
+    "summaryFull": "12 月 15 日凌晨，Claude Code 发布 2.1.347。付费计划新增 beta 版 /eval-builder，可用历史 PR 回测 /code-review、检验改 REVIEW.md 是否有效；自动模式被拦操作可 Ctrl+X Y 永久放行、Ctrl+X O 仅一次。macOS、Linux、WSL 新增检查拒绝 rm 家目录、整盘或顶级系统目录。破坏性变更：Bash(rm *)、Bash(sed *) 放行规则不再覆盖 xargs 调用，设 CLAUDE_CONFIG_DIR 后 ~/.claude 指令不再加载。【值得关注】评审规则可回测、通配放行收紧，编码 agent 的权限与评审质量正被纳入可审计流程。"
+  }
+]

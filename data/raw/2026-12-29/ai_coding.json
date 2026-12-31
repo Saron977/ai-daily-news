@@ -1,0 +1,34 @@
+[
+  {
+    "title": "OpenAI：Codex Cloud 支持 iPhone/iPad 应用实时预览，无需配置 Xcode",
+    "summary": "12月29日，OpenAI开发者团队在X宣布，Codex Cloud新增iPhone和iPad应用实时预览功能，现向ChatGPT Plus、Pro和Business订阅用户开放。用户在手机或桌面上用自然语言描述应用，运行环境由OpenAI提供，预览窗口显示在聊天界面旁，修改后可直接交互体验，无需配置Xcode。OpenAI称预览在浏览器运行，仅支持SwiftUI部分功能，打开私密链接不会将应用安装到设备；原生应用构建、签名和安装仍需运行Xcode的Mac。【值得关注】手机端“描述—预览—迭代”闭环降低了iOS原型验证门槛，但仍不是完整原生开发与发布链路，团队应把它定位为原型工具而非替代Xcode。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/048/818.htm",
+    "publishedAt": "2026-12-28T23:07:48.000Z",
+    "summaryFull": "12月29日，OpenAI开发者团队在X宣布，Codex Cloud新增iPhone和iPad应用实时预览功能，现向ChatGPT Plus、Pro和Business订阅用户开放。用户在手机或桌面上用自然语言描述应用，运行环境由OpenAI提供，预览窗口显示在聊天界面旁，修改后可直接交互体验，无需配置Xcode。OpenAI称预览在浏览器运行，仅支持SwiftUI部分功能，打开私密链接不会将应用安装到设备；原生应用构建、签名和安装仍需运行Xcode的Mac。【值得关注】手机端“描述—预览—迭代”闭环降低了iOS原型验证门槛，但仍不是完整原生开发与发布链路，团队应把它定位为原型工具而非替代Xcode。"
+  },
+  {
+    "title": "AA 推出 Tokedex：同价模型在 Codex 单任务 0.19 美元、Grok Build 0.28 美元",
+    "summary": "12月28日，Artificial Analysis推出路由与Token管理网关Tokedex，可记录模型、工具调用、Token、延迟与成本，并设美元预算拦截新请求。在Coding Agent Index的322个软件工程任务上：GPT-6 Luna（max）在Codex得26分、Grok Build得25分，每Token价格相同，但单任务成本分别为0.19和0.28美元；Grok Build每题195轮、207次工具调用、13.6M Token，Codex为89轮、88次、10.1M Token，缓存命中率同为96%。【值得关注】Agent成本差异主要来自轮次与工具调用行为而非单价，采购评估应看每任务实测成本，而非只比模型报价。",
+    "sourceName": "Today for AI",
+    "sourceUrl": "https://todayforai.com/zh/items/art-f0a6e70d-1f8",
+    "publishedAt": "2026-12-28T07:05:38.000Z",
+    "summaryFull": "12月28日，Artificial Analysis推出路由与Token管理网关Tokedex，可记录模型、工具调用、Token、延迟与成本，并设美元预算拦截新请求。在Coding Agent Index的322个软件工程任务上：GPT-6 Luna（max）在Codex得26分、Grok Build得25分，每Token价格相同，但单任务成本分别为0.19和0.28美元；Grok Build每题195轮、207次工具调用、13.6M Token，Codex为89轮、88次、10.1M Token，缓存命中率同为96%。【值得关注】Agent成本差异主要来自轮次与工具调用行为而非单价，采购评估应看每任务实测成本，而非只比模型报价。"
+  },
+  {
+    "title": "阶跃星辰上线 Step Code Desktop：主副 Agent 协作，任务可连续跑数小时",
+    "summary": "12月29日，阶跃星辰上线桌面端编码工作区Step Code Desktop，深度接入自家Step系列模型。产品采用主Agent维持上下文、子Agent并行修改多个文件的分工，任务可连续运行数小时；发布静态站点一条命令即可完成。上线当天可免费领取额度，无需订阅。此前Step Code已提供桌面应用与终端形态，可读取和修改项目文件、运行命令，支持站点发布。【值得关注】长时程任务与多文件并行分工把编码Agent竞争推向桌面工作区，免费额度也降低了试用门槛；但多Agent并行改动的冲突处理与真实长任务稳定性，仍需开发者按自有仓库验证。",
+    "sourceName": "V2code",
+    "sourceUrl": "https://www.v2code.ai/post/daily-2026-12-29",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "summaryFull": "12月29日，阶跃星辰上线桌面端编码工作区Step Code Desktop，深度接入自家Step系列模型。产品采用主Agent维持上下文、子Agent并行修改多个文件的分工，任务可连续运行数小时；发布静态站点一条命令即可完成。上线当天可免费领取额度，无需订阅。此前Step Code已提供桌面应用与终端形态，可读取和修改项目文件、运行命令，支持站点发布。【值得关注】长时程任务与多文件并行分工把编码Agent竞争推向桌面工作区，免费额度也降低了试用门槛；但多Agent并行改动的冲突处理与真实长任务稳定性，仍需开发者按自有仓库验证。"
+  },
+  {
+    "title": "Google Antigravity 支持对话直接部署应用，免费额度最多 10 个托管应用",
+    "summary": "12月28日，Google面向所有Antigravity用户开放从托管在Google Cloud上的远程Agent直接部署应用：在对话中说一句“发布”即可获得可分享的网址。免费额度为最多10个托管应用，更多需要Pro或Ultra订阅。Google同时表示，AI Studio之后也将支持从Codex、Claude Code、Antigravity、Open Code等任意编程Agent免费部署应用，目前处于早期访问测试阶段。【值得关注】把部署收进编码Agent对话，缩短了从原型到在线链接的链路；但免费额度有限、AI Studio的跨Agent部署仍属早期测试，生产环境还需评估权限、成本与运维边界。",
+    "sourceName": "V2code",
+    "sourceUrl": "https://www.v2code.ai/post/daily-2026-12-28",
+    "publishedAt": "2026-12-28T00:00:00.000Z",
+    "summaryFull": "12月28日，Google面向所有Antigravity用户开放从托管在Google Cloud上的远程Agent直接部署应用：在对话中说一句“发布”即可获得可分享的网址。免费额度为最多10个托管应用，更多需要Pro或Ultra订阅。Google同时表示，AI Studio之后也将支持从Codex、Claude Code、Antigravity、Open Code等任意编程Agent免费部署应用，目前处于早期访问测试阶段。【值得关注】把部署收进编码Agent对话，缩短了从原型到在线链接的链路；但免费额度有限、AI Studio的跨Agent部署仍属早期测试，生产环境还需评估权限、成本与运维边界。"
+  }
+]

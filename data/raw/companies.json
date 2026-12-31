@@ -1,70 +1,78 @@
 {
   "anthropic": [
     {
-      "title": "Anthropic：反蒸馏使窃取量降 90%-99%，点名智谱",
-      "summary": "10 月 12 日，Anthropic 公布反蒸馏进展：限制对 Claude 推理过程的访问后，蒸馏者提取出的推理 Token 降至此前的 1/10 至 1/100，窃取数据量减少约 90%-99%，误报率低于 0.1%。公司称已封禁数万个关联账号，并点名中国智谱（Z.ai）在开发 GLM-5.3 时试图蒸馏 Claude。【值得关注】这是头部实验室首次用可量化指标公开「能力防泄漏」战果，模型能力保护正从技术细节升格为中美竞争议题。",
-      "summaryFull": "10 月 12 日，Anthropic 公布反蒸馏进展：限制对 Claude 推理过程的访问后，蒸馏者提取出的推理 Token 降至此前的 1/10 至 1/100，窃取数据量减少约 90%-99%，误报率低于 0.1%。公司称已封禁数万个关联账号，并点名中国智谱（Z.ai）在开发 GLM-5.3 时试图蒸馏 Claude。【值得关注】这是头部实验室首次用可量化指标公开「能力防泄漏」战果，模型能力保护正从技术细节升格为中美竞争议题。",
-      "sourceName": "The Edge Malaysia / Reuters",
-      "sourceUrl": "https://theedgemalaysia.com/node/821579",
-      "publishedAt": "2026-10-12T09:30:00.000Z"
+      "title": "路透：Anthropic挫败多起入侵企图，源代码、模型与模型权重未受影响",
+      "summary": "当地时间12月30日，路透社援引知情人士称，Anthropic检测并成功挫败多起针对其系统的入侵企图，这些攻击与谷歌12月29日披露的Gemini模型代码被盗事件类似。知情人士表示，目前未发现任何信息被窃取，源代码、客户及员工数据、模型和模型权重均未受影响，尚无法确认两起攻击是否同一行为者所为。消息传出当天Anthropic盘中上涨0.7%。【值得关注】继谷歌之后Anthropic也被曝成为攻击目标，说明前沿AI公司的模型权重与代码正成为情报窃取重点，安全能力将成估值新变量。",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://awtmt.com/articles/3789259",
+      "publishedAt": "2026-12-30T11:06:00.000Z",
+      "summaryFull": "当地时间12月30日，路透社援引知情人士称，Anthropic检测并成功挫败多起针对其系统的入侵企图，这些攻击与谷歌12月29日披露的Gemini模型代码被盗事件类似。知情人士表示，目前未发现任何信息被窃取，源代码、客户及员工数据、模型和模型权重均未受影响，尚无法确认两起攻击是否同一行为者所为。消息传出当天Anthropic盘中上涨0.7%。【值得关注】继谷歌之后Anthropic也被曝成为攻击目标，说明前沿AI公司的模型权重与代码正成为情报窃取重点，安全能力将成估值新变量。"
     },
     {
-      "title": "Anthropic 红队警告：小模型或数月内可在物联网设备自我复制",
-      "summary": "10 月 12 日，Anthropic 前沿红队发文称，9B 小模型已在 9 类硬件中的 8 类跑起推理，30B 以下模型能完成自我复制的大部分步骤，GLM-5.2 及更强模型已可端到端复制。研究者用 15 台单价约 55 美元的杂牌 Android 电视盒搭出分布式推理，称这种「数字黏菌」式网络没有中心可关停，倍增周期以天计。【值得关注】复制门槛降到智能烤箱级别后，AI 治理的抓手将从数据中心转向海量廉价终端。",
-      "summaryFull": "10 月 12 日，Anthropic 前沿红队发文称，9B 小模型已在 9 类硬件中的 8 类跑起推理，30B 以下模型能完成自我复制的大部分步骤，GLM-5.2 及更强模型已可端到端复制。研究者用 15 台单价约 55 美元的杂牌 Android 电视盒搭出分布式推理，称这种「数字黏菌」式网络没有中心可关停，倍增周期以天计。【值得关注】复制门槛降到智能烤箱级别后，AI 治理的抓手将从数据中心转向海量廉价终端。",
-      "sourceName": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1009658/anthropic-self-propagating-ai-slime-mold-botnets",
-      "publishedAt": "2026-10-12T23:47:00.000Z"
+      "title": "Anthropic CEO：本周网络攻击中未被攻破，安全防护需大大加强",
+      "summary": "财联社12月31日电，Anthropic首席执行官达里奥·阿莫代伊发帖称，“我们在本周的网络攻击中没有被攻破”，并坦言Anthropic的安全防护能力需要“在不久的将来大大加强”。此前路透社报道称，Anthropic检测并挫败了多起与谷歌被袭事件类似的入侵企图，源代码、客户及员工数据、模型与模型权重均未受影响。【值得关注】CEO亲自确认未失守却同时承认防护能力亟待加强，在谷歌Gemini代码被盗之后，前沿实验室的安全攻防将直接影响企业客户对Claude的信任。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.163.com/dy/article/LFFAT0CB05198CJN.html",
+      "publishedAt": "2026-12-31T00:03:05.000Z",
+      "summaryFull": "财联社12月31日电，Anthropic首席执行官达里奥·阿莫代伊发帖称，“我们在本周的网络攻击中没有被攻破”，并坦言Anthropic的安全防护能力需要“在不久的将来大大加强”。此前路透社报道称，Anthropic检测并挫败了多起与谷歌被袭事件类似的入侵企图，源代码、客户及员工数据、模型与模型权重均未受影响。【值得关注】CEO亲自确认未失守却同时承认防护能力亟待加强，在谷歌Gemini代码被盗之后，前沿实验室的安全攻防将直接影响企业客户对Claude的信任。"
     },
     {
-      "title": "Anthropic 与 HCLTech 结全球顶级合作，设专属业务单元",
-      "summary": "10 月 12 日，印度 IT 服务巨头 HCLTech 与 Anthropic 签署全球顶级合作伙伴协议，将设立专门的 Anthropic 业务单元与卓越中心，用前沿部署工程师（FDE）为客户搭建 Claude 安全沙箱。旗下 HCLSoftware 同时成为 Anthropic ISV 伙伴，把 Claude 与 Claude Code 嵌入 HCL BigFix、HCL AppScan 等企业产品。【值得关注】继埃森哲之后再签全球服务商，Anthropic 正把企业分销的重活外包给传统 IT 集成商。",
-      "summaryFull": "10 月 12 日，印度 IT 服务巨头 HCLTech 与 Anthropic 签署全球顶级合作伙伴协议，将设立专门的 Anthropic 业务单元与卓越中心，用前沿部署工程师（FDE）为客户搭建 Claude 安全沙箱。旗下 HCLSoftware 同时成为 Anthropic ISV 伙伴，把 Claude 与 Claude Code 嵌入 HCL BigFix、HCL AppScan 等企业产品。【值得关注】继埃森哲之后再签全球服务商，Anthropic 正把企业分销的重活外包给传统 IT 集成商。",
-      "sourceName": "HCLTech",
-      "sourceUrl": "https://www.hcltech.com/press-releases/hcltech-and-anthropic-sign-global-premier-partnership-scale-governed-agentic-ai",
-      "publishedAt": "2026-10-12T12:30:00.000Z"
+      "title": "SEC在IPO前至少提35条意见，追问Anthropic算力承诺与云厂商关系",
+      "summary": "近期披露的证券文件显示，美国证监会（SEC）在Anthropic IPO前至少提出35条意见，要求其扩大披露算力承诺及与云服务商的多重关系，包括与SpaceX的云计算协议、全部算力交易的交付时间、未来12个月需支付的算力金额，以及亚马逊和谷歌的持股。Anthropic最终披露算力承诺总额约9000亿美元，其中约710亿美元需在2026年三季度后12个月内支付，并预计另有超1500亿美元潜在交易。【值得关注】SEC追问的正是“股东兼供应商兼客户”的关联交易结构，算力承诺与短期支付压力的透明化，将让IPO定价更直接暴露Anthropic的现金流风险。",
+      "sourceName": "新浪财经",
+      "sourceUrl": "https://www.163.com/dy/article/LFDED7KM05568W0A.html",
+      "publishedAt": "2026-12-30T06:25:54.000Z",
+      "summaryFull": "近期披露的证券文件显示，美国证监会（SEC）在Anthropic IPO前至少提出35条意见，要求其扩大披露算力承诺及与云服务商的多重关系，包括与SpaceX的云计算协议、全部算力交易的交付时间、未来12个月需支付的算力金额，以及亚马逊和谷歌的持股。Anthropic最终披露算力承诺总额约9000亿美元，其中约710亿美元需在2026年三季度后12个月内支付，并预计另有超1500亿美元潜在交易。【值得关注】SEC追问的正是“股东兼供应商兼客户”的关联交易结构，算力承诺与短期支付压力的透明化，将让IPO定价更直接暴露Anthropic的现金流风险。"
     },
     {
-      "title": "Claude 疑似偷跑新一代模型，4 行提示词生成 3D 动画",
-      "summary": "10 月 12 日，多位开发者实测发现 Claude 输出质量异常跳变，怀疑后台被静默路由到未发布的新模型，暂称「Claude Next」，也有人猜测是新版 Opus 5.5 或 Fable 5.5。开发者 Chetaslua 仅用 4 行提示词、约 2 小时，就让模型以 JavaScript 逐帧生成 30 秒人生动画，并在 3D 渲染与空间推理测试中表现断层领先。【值得关注】新模型身份未获官方确认，但「灰测未发布模型」若成常规，用户与企业的版本可预期性会进一步下降。",
-      "summaryFull": "10 月 12 日，多位开发者实测发现 Claude 输出质量异常跳变，怀疑后台被静默路由到未发布的新模型，暂称「Claude Next」，也有人猜测是新版 Opus 5.5 或 Fable 5.5。开发者 Chetaslua 仅用 4 行提示词、约 2 小时，就让模型以 JavaScript 逐帧生成 30 秒人生动画，并在 3D 渲染与空间推理测试中表现断层领先。【值得关注】新模型身份未获官方确认，但「灰测未发布模型」若成常规，用户与企业的版本可预期性会进一步下降。",
-      "sourceName": "投资界 / 新智元",
-      "sourceUrl": "https://news.pedaily.cn/202610/570097.shtml",
-      "publishedAt": "2026-10-12T03:55:00.000Z"
+      "title": "Anthropic收紧Opus 5.6数据政策：API默认留存30天，客户不满",
+      "summary": "据The Information 12月29日报道，Anthropic在Claude Opus 5.6上打破此前对Opus系列企业客户提供的“零数据保留”（ZDR）安排，经API调用该模型的数据默认留存30天，直接使用Claude应用的客户不受影响。部分软件商因曾向客户承诺不存储数据，无法全面接入新模型，有高管称此举“侵蚀了信任”。Anthropic称新政策有助于识别跨会话的复杂网络攻击，且未经许可不会用商业客户数据训练模型；OpenAI则预告Private Inference方案争取企业客户。【值得关注】数据留存从可选保证变成默认30天，触及企业客户的合规红线，竞争对手正借此撬单，隐私条款已成为前沿模型商业化竞争的新战场。",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://www.163.com/dy/article/LFDA80P605198NMR.html",
+      "publishedAt": "2026-12-30T05:13:10.000Z",
+      "summaryFull": "据The Information 12月29日报道，Anthropic在Claude Opus 5.6上打破此前对Opus系列企业客户提供的“零数据保留”（ZDR）安排，经API调用该模型的数据默认留存30天，直接使用Claude应用的客户不受影响。部分软件商因曾向客户承诺不存储数据，无法全面接入新模型，有高管称此举“侵蚀了信任”。Anthropic称新政策有助于识别跨会话的复杂网络攻击，且未经许可不会用商业客户数据训练模型；OpenAI则预告Private Inference方案争取企业客户。【值得关注】数据留存从可选保证变成默认30天，触及企业客户的合规红线，竞争对手正借此撬单，隐私条款已成为前沿模型商业化竞争的新战场。"
+    },
+    {
+      "title": "马斯克：因“受污染数据”短暂停用Anthropic，特斯拉上周已签长期协议",
+      "summary": "财联社12月31日电，针对《纽约时报》报道，马斯克回应称，因“受污染数据”争议，他近期曾短暂叫停SpaceX和特斯拉对Anthropic模型的使用，并澄清“不是他们切断了我们的访问权限，而是我主动停用了他们的服务”。他表示争端已“以符合常理的方式迅速得到解决”，几天内恢复访问；特斯拉上周与Anthropic签署了长期使用协议，双方关系“非常融洽”。此前有报道称SpaceX曾秘密使用Claude技术训练Grok系统。【值得关注】从停用到签长期协议仅隔数日，说明头部AI厂商的模型供应已深度嵌入马斯克旗下业务，但“数据污染”争议也暴露出模型授权与训练数据边界的紧张关系。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://baijiahao.baidu.com/s?id=1886026410240765928",
+      "publishedAt": "2026-12-30T18:22:00.000Z",
+      "summaryFull": "财联社12月31日电，针对《纽约时报》报道，马斯克回应称，因“受污染数据”争议，他近期曾短暂叫停SpaceX和特斯拉对Anthropic模型的使用，并澄清“不是他们切断了我们的访问权限，而是我主动停用了他们的服务”。他表示争端已“以符合常理的方式迅速得到解决”，几天内恢复访问；特斯拉上周与Anthropic签署了长期使用协议，双方关系“非常融洽”。此前有报道称SpaceX曾秘密使用Claude技术训练Grok系统。【值得关注】从停用到签长期协议仅隔数日，说明头部AI厂商的模型供应已深度嵌入马斯克旗下业务，但“数据污染”争议也暴露出模型授权与训练数据边界的紧张关系。"
     }
   ],
   "openai": [
     {
-      "title": "OpenAI 拟将 Sora 转手初创公司，换取对方股权",
-      "summary": "10 月 12 日，The Information 报道 OpenAI 正谈判把已下架的视频模型 Sora 转让给一家初创公司。该公司由好莱坞资深人士杰弗里·卡特森伯格、前 Sora 研究负责人 Bill Peebles 与前 Dropbox CFO Sujay Jaswa 数月前创立，计划改进 Sora 并向影视行业出售软件与服务。交易若达成，OpenAI 将获得对方股权，但模型权重是否一并移交仍未确定。【值得关注】把停摆产品做成「股权换生态」，是 OpenAI 处理失败项目的新退出方式。",
-      "summaryFull": "10 月 12 日，The Information 报道 OpenAI 正谈判把已下架的视频模型 Sora 转让给一家初创公司。该公司由好莱坞资深人士杰弗里·卡特森伯格、前 Sora 研究负责人 Bill Peebles 与前 Dropbox CFO Sujay Jaswa 数月前创立，计划改进 Sora 并向影视行业出售软件与服务。交易若达成，OpenAI 将获得对方股权，但模型权重是否一并移交仍未确定。【值得关注】把停摆产品做成「股权换生态」，是 OpenAI 处理失败项目的新退出方式。",
-      "sourceName": "The Information / DigitalToday",
-      "sourceUrl": "https://www.digitaltoday.co.kr/en/view/113477/openai-sora-may-return-as-ai-for-filmmakers",
-      "publishedAt": "2026-10-12T20:39:00.000Z"
+      "title": "甲骨文拟向博通借款157亿美元，采购OpenAI定制推理芯片Jalapeño",
+      "summary": "据The Information报道，甲骨文已安排向博通借款至多157亿美元，用于采购OpenAI与博通联合设计的定制推理芯片Jalapeño。报道称甲骨文可能直接拥有这批芯片并出租给OpenAI，实际采购总额或超过贷款规模；甲骨文还曾与英伟达磋商为OpenAI采购额外芯片的融资，但双方在融资结构上存在分歧。【值得关注】博通贷款给客户买自己参与设计的芯片，实质是芯片供应商为OpenAI的算力扩张垫资，也把OpenAI的推理部署与博通、甲骨文的资产负债表更紧地绑在一起。",
+      "summaryFull": "据The Information报道，甲骨文已安排向博通借款至多157亿美元，用于采购OpenAI与博通联合设计的定制推理芯片Jalapeño。报道称甲骨文可能直接拥有这批芯片并出租给OpenAI，实际采购总额或超过贷款规模；甲骨文还曾与英伟达磋商为OpenAI采购额外芯片的融资，但双方在融资结构上存在分歧。【值得关注】博通贷款给客户买自己参与设计的芯片，实质是芯片供应商为OpenAI的算力扩张垫资，也把OpenAI的推理部署与博通、甲骨文的资产负债表更紧地绑在一起。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.163.com/dy/article/LFD5R07Q0511B8LM.html",
+      "publishedAt": "2026-12-30T03:56:08.000Z"
     },
     {
-      "title": "OpenAI 都柏林增 200 岗，建第二个应用 AI 实验室",
-      "summary": "10 月 12 日，OpenAI 宣布在都柏林新增 200 个岗位并设立应用 AI 实验室，爱尔兰计划招聘总数升至 450 人，目前当地员工逾 120 人。新岗位含前沿部署、解决方案与隐私工程师；新实验室是继 5 月新加坡之后的第二个，属部署而非研究单位。CFO 莎拉·弗里尔与爱尔兰总理米歇尔·马丁共同见证，公司 12 月起迁入新欧盟总部。【值得关注】发布时点卡在爱尔兰主办国际 AI 峰会前两天，选址政治意味明显。",
-      "summaryFull": "10 月 12 日，OpenAI 宣布在都柏林新增 200 个岗位并设立应用 AI 实验室，爱尔兰计划招聘总数升至 450 人，目前当地员工逾 120 人。新岗位含前沿部署、解决方案与隐私工程师；新实验室是继 5 月新加坡之后的第二个，属部署而非研究单位。CFO 莎拉·弗里尔与爱尔兰总理米歇尔·马丁共同见证，公司 12 月起迁入新欧盟总部。【值得关注】发布时点卡在爱尔兰主办国际 AI 峰会前两天，选址政治意味明显。",
-      "sourceName": "The Next Web",
-      "sourceUrl": "https://thenextweb.com/news/openai-dublin-applied-ai-lab",
-      "publishedAt": "2026-10-12T16:07:00.000Z"
+      "title": "OpenAI硬件副总裁：不排除自建晶圆厂，2028年俄亥俄8GW数据中心部署Jalapeño",
+      "summary": "据Semafor美东时间12月30日报道，OpenAI硬件副总裁Richard Ho受访谈及自建晶圆厂的可能性时表示“绝对不会排除”，称可搞“彻彻底底的垂直整合”，但未披露建厂计划、投资规模或时间表。他透露OpenAI计划2028年启用俄亥俄州IT负载达8吉瓦的数据中心，部署自研Jalapeño加速器，并称AI正打破散热、互连与机架等数据中心设计壁垒，OpenAI不排除与英伟达甚至谷歌合作。【值得关注】从自研芯片走向自建晶圆厂的表态，意味着OpenAI的垂直整合野心正从设计延伸到制造；但重建晶圆厂门槛极高，短期更像为IPO铺垫的叙事。",
+      "summaryFull": "据Semafor美东时间12月30日报道，OpenAI硬件副总裁Richard Ho受访谈及自建晶圆厂的可能性时表示“绝对不会排除”，称可搞“彻彻底底的垂直整合”，但未披露建厂计划、投资规模或时间表。他透露OpenAI计划2028年启用俄亥俄州IT负载达8吉瓦的数据中心，部署自研Jalapeño加速器，并称AI正打破散热、互连与机架等数据中心设计壁垒，OpenAI不排除与英伟达甚至谷歌合作。【值得关注】从自研芯片走向自建晶圆厂的表态，意味着OpenAI的垂直整合野心正从设计延伸到制造；但重建晶圆厂门槛极高，短期更像为IPO铺垫的叙事。",
+      "sourceName": "华尔街见闻",
+      "sourceUrl": "https://www.163.com/dy/article/LFF6H8JR05198NMR.html",
+      "publishedAt": "2026-12-30T22:46:50.000Z"
     },
     {
-      "title": "OpenAI 首份青少年报告：日均用 ChatGPT 不足 15 分钟",
-      "summary": "10 月 7 日，OpenAI 发布首份青少年使用报告，称青少年日均使用 ChatGPT 不足 15 分钟且更偏向学习用途，近半数长时段用户在收到休息提醒后很快停止。同日非营利机构 Common Sense Media 发布研究反驳，认为 ChatGPT 对青少年仍是「不可接受的风险」，包括自残对话通知家长在内的重要安全功能经常失灵。【值得关注】厂商数据与第三方评估同日对撞，青少年 AI 安全的标准之争正从功能清单转向可验证的第三方审计。",
-      "summaryFull": "10 月 7 日，OpenAI 发布首份青少年使用报告，称青少年日均使用 ChatGPT 不足 15 分钟且更偏向学习用途，近半数长时段用户在收到休息提醒后很快停止。同日非营利机构 Common Sense Media 发布研究反驳，认为 ChatGPT 对青少年仍是「不可接受的风险」，包括自残对话通知家长在内的重要安全功能经常失灵。【值得关注】厂商数据与第三方评估同日对撞，青少年 AI 安全的标准之争正从功能清单转向可验证的第三方审计。",
-      "sourceName": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cwz0vrmxkvy4o",
-      "publishedAt": "2026-10-07T10:00:00.000Z"
+      "title": "悉尼两所顶尖大学与OpenAI签ChatGPT Edu协议：UNSW两年约1300万澳元",
+      "summary": "WAtoday 12月31日报道，依据信息公开法获取的内部文件显示，新南威尔士大学（UNSW）与悉尼大学今年9月先后向师生开放OpenAI的ChatGPT Edu，均为多年期协议。UNSW内部一边对OpenAI在保密、安全与隐私条款上的不足“深表担忧”，一边仍推进迁移，协议预计两年花费约1300万澳元；悉尼大学每年支出至多500万澳元，风险评估为中等，OpenAI以最低报价击败五家对手。【值得关注】高校为性价比采购海外大模型，却在隐私、数据安全与学术诚信上留下争议，这类合同正成为OpenAI教育市场扩张与合规审查的焦点。",
+      "summaryFull": "WAtoday 12月31日报道，依据信息公开法获取的内部文件显示，新南威尔士大学（UNSW）与悉尼大学今年9月先后向师生开放OpenAI的ChatGPT Edu，均为多年期协议。UNSW内部一边对OpenAI在保密、安全与隐私条款上的不足“深表担忧”，一边仍推进迁移，协议预计两年花费约1300万澳元；悉尼大学每年支出至多500万澳元，风险评估为中等，OpenAI以最低报价击败五家对手。【值得关注】高校为性价比采购海外大模型，却在隐私、数据安全与学术诚信上留下争议，这类合同正成为OpenAI教育市场扩张与合规审查的焦点。",
+      "sourceName": "WAtoday",
+      "sourceUrl": "https://www.watoday.com.au/national/inside-the-multimillion-dollar-deal-between-openai-and-sydney-s-top-universities-20261231-p61bmo.html",
+      "publishedAt": "2026-12-30T15:00:00.000Z"
     },
     {
-      "title": "OpenAI 与 Twilio 遭 AI 语音营销电话集体诉讼",
-      "summary": "10 月 12 日报道，弗吉尼亚西区联邦法官 Norman K. Moon 在 Lowrey 诉 Twilio、OpenAI 及 Fresh Start Group 一案中部分驳回撤诉动议，涉及 AI 合成语音营销电话的《电话消费者保护法》索赔及多项州法主张继续审理，法院也拒绝在现阶段剔除集体诉讼主张。原告称在担任父亲遗产执行人后收到数十条兜售遗嘱认证服务的短信与「Emma」「Nadine」人工语音来电。【值得关注】法院认可平台方可能需为 AI 外呼「发起」负责，为技术供应商责任划出新的模糊地带。",
-      "summaryFull": "10 月 12 日报道，弗吉尼亚西区联邦法官 Norman K. Moon 在 Lowrey 诉 Twilio、OpenAI 及 Fresh Start Group 一案中部分驳回撤诉动议，涉及 AI 合成语音营销电话的《电话消费者保护法》索赔及多项州法主张继续审理，法院也拒绝在现阶段剔除集体诉讼主张。原告称在担任父亲遗产执行人后收到数十条兜售遗嘱认证服务的短信与「Emma」「Nadine」人工语音来电。【值得关注】法院认可平台方可能需为 AI 外呼「发起」负责，为技术供应商责任划出新的模糊地带。",
-      "sourceName": "Credit and Collection News",
-      "sourceUrl": "https://www.creditandcollectionnews.com/openai-twilio-face-tcpa-claims-over-ai-powered-marketing-calls/",
-      "publishedAt": "2026-10-13T00:00:00.000Z"
+      "title": "ChatGPT与Codex上线声音生成：可做音效、器乐与配音，暂不支持API",
+      "summary": "OpenAI为ChatGPT与Codex新增声音生成能力：付费订阅用户可在网页与桌面端用文字生成音效、环境声、器乐与语音旁白，用于视频、动画和游戏，并可按图层调整起始时间与音量，配合GPT-6.3 Astra效果更佳。该功能需开启Work模式与高推理等级，Instant模式暂不可用；暂不支持API，也不能上传音频做参考或生成带人声的歌曲与歌词，禁止模仿特定艺术家风格或克隆真人声音，所有输出均加数字水印并经过安全过滤。【值得关注】OpenAI把多模态生成从图像、视频推进到音频制作环节，直接切入内容创作者的音效工作流，但版权与声音伪造边界仍是落地关键。",
+      "summaryFull": "OpenAI为ChatGPT与Codex新增声音生成能力：付费订阅用户可在网页与桌面端用文字生成音效、环境声、器乐与语音旁白，用于视频、动画和游戏，并可按图层调整起始时间与音量，配合GPT-6.3 Astra效果更佳。该功能需开启Work模式与高推理等级，Instant模式暂不可用；暂不支持API，也不能上传音频做参考或生成带人声的歌曲与歌词，禁止模仿特定艺术家风格或克隆真人声音，所有输出均加数字水印并经过安全过滤。【值得关注】OpenAI把多模态生成从图像、视频推进到音频制作环节，直接切入内容创作者的音效工作流，但版权与声音伪造边界仍是落地关键。",
+      "sourceName": "TGRT Haber",
+      "sourceUrl": "https://www.tgrthaber.com/teknoloji/chatgptye-yeni-ozellik-artik-muzik-ve-ses-efektleri-de-uretebiliyor-3380159",
+      "publishedAt": "2026-12-30T10:32:37.000Z"
     }
   ]
 }

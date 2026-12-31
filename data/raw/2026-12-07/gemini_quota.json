@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/06 Antigravity 周活破 500 万，官方再为所有用户重置 Gemini 额度",
+    "summary": "IT之家 12 月 6 日消息：谷歌 DeepMind 工程师瓦伦·莫汉在 X 宣布，Antigravity 周活跃用户已突破 500 万，为庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，并请用户继续反馈。报道称 Gemini 4 Hydrogen 面向免费版与 Google AI Plus 等套餐，Gemini 4 Carbon、4 Neon 则需 Google AI Pro 或更高订阅。这是距 12 月 1 日全量重置不到 5 天的第二次全员补额。【值得关注】把重置当作增长里程碑的庆祝动作，说明重置已是 AGY 拉新留存的常规运营手段，而非故障或事故后的补偿。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.163.com/dy/article/LDFN7FFH0511B8LM.html",
+    "publishedAt": "2026-12-06T07:07:08.000Z",
+    "summaryFull": "IT之家 12 月 6 日消息：谷歌 DeepMind 工程师瓦伦·莫汉在 X 宣布，Antigravity 周活跃用户已突破 500 万，为庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，并请用户继续反馈。报道称 Gemini 4 Hydrogen 面向免费版与 Google AI Plus 等套餐，Gemini 4 Carbon、4 Neon 则需 Google AI Pro 或更高订阅。这是距 12 月 1 日全量重置不到 5 天的第二次全员补额。【值得关注】把重置当作增长里程碑的庆祝动作，说明重置已是 AGY 拉新留存的常规运营手段，而非故障或事故后的补偿。"
+  },
+  {
+    "title": "12/06 Pro 用户请愿把强制全量重置改为可自选「重置券」",
+    "summary": "Google AI Developers Forum 12 月 6 日帖：Google AI Pro 用户 Elmar_D 感谢近期补偿重置，但指出强制全量重置会打乱按周额度周期做计划的用户——如周额度还剩 40% 却遭全局重置，剩余额度作废、周计时器重算，建议改为可自选时机的「Quota Reset Token/Ticket」。跟帖统计称，自 11 月 6 日起 AGY 已在 X 上宣布 8 次全量 Gemini 重置（11/6、13、17、21、23、26 及 12/1、12/5），约每四天一次，短于一周窗口。【值得关注】重置从稀缺补偿变成高频运营后，用户开始要求补额自主权；若官方采纳，重置券或成订阅权益新形态。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/feature-request-manual-quota-reset-tokens-tickets-instead-of-forced-global-resets/210087",
+    "publishedAt": "2026-12-06T12:14:25.295Z",
+    "summaryFull": "Google AI Developers Forum 12 月 6 日帖：Google AI Pro 用户 Elmar_D 感谢近期补偿重置，但指出强制全量重置会打乱按周额度周期做计划的用户——如周额度还剩 40% 却遭全局重置，剩余额度作废、周计时器重算，建议改为可自选时机的「Quota Reset Token/Ticket」。跟帖统计称，自 11 月 6 日起 AGY 已在 X 上宣布 8 次全量 Gemini 重置（11/6、13、17、21、23、26 及 12/1、12/5），约每四天一次，短于一周窗口。【值得关注】重置从稀缺补偿变成高频运营后，用户开始要求补额自主权；若官方采纳，重置券或成订阅权益新形态。"
+  },
+  {
+    "title": "12/06 Pro 用户称一条提示词十分钟烧光 5 小时额度，周额度仍剩 75%",
+    "summary": "Google AI Developers Forum 12 月 6 日帖：付费 Pro 用户 abeyjoe 称续费后在 Antigravity 只提交一条提示词，不到 10 分钟 Gemini 5 小时额度即被清零，而周额度仍剩 75%、Claude/GPT 额度均为 100%。跟帖多人报告类似：有人 10 分钟耗尽 5 小时额度、周额度仍剩 75%，也有人说 Carbon 编排器 10 分钟内耗掉 5 小时额度与 25% 周额度，Neon 则正常。【值得关注】5 小时窗口被瞬间击穿而周额度消耗不成比例，说明单次任务的配额扣减权重仍在剧烈波动；重置窗口之外，编排器与模型选择对实际可用量的影响比过去更大。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/urgent-google-ai-pro-quota-completely-exhausted-within-less-than-10-minutes/209943",
+    "publishedAt": "2026-12-06T00:31:08.756Z",
+    "summaryFull": "Google AI Developers Forum 12 月 6 日帖：付费 Pro 用户 abeyjoe 称续费后在 Antigravity 只提交一条提示词，不到 10 分钟 Gemini 5 小时额度即被清零，而周额度仍剩 75%、Claude/GPT 额度均为 100%。跟帖多人报告类似：有人 10 分钟耗尽 5 小时额度、周额度仍剩 75%，也有人说 Carbon 编排器 10 分钟内耗掉 5 小时额度与 25% 周额度，Neon 则正常。【值得关注】5 小时窗口被瞬间击穿而周额度消耗不成比例，说明单次任务的配额扣减权重仍在剧烈波动；重置窗口之外，编排器与模型选择对实际可用量的影响比过去更大。"
+  },
+  {
+    "title": "12/06 AI Studio 免费层项目突遭 Restricted，403 提示免费层不可用",
+    "summary": "Google AI Developers Forum 12 月 6 日帖：开发者称正常使用的 Gemini API 免费层突然不可用，所有请求返回 403 PERMISSION_DENIED，AI Studio 提示「The Gemini API free tier is not available」，Rate Limits 页显示 Project quota tier unavailable，也无法新建项目或 API Key。论坛 12 月 5–6 日另有多个同类受限帖。【值得关注】免费层从按 RPM/RPD 限流变成项目直接不可用，若确属新一轮收紧，个人开发者的零成本接入会被系统性切断，需尽早绑定计费或转付费层。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/gemini-api-free-tier-suddenly-unavailable-http-403-after-previously-working/209890",
+    "publishedAt": "2026-12-05T18:30:30.927Z",
+    "summaryFull": "Google AI Developers Forum 12 月 6 日帖：开发者称正常使用的 Gemini API 免费层突然不可用，所有请求返回 403 PERMISSION_DENIED，AI Studio 提示「The Gemini API free tier is not available」，Rate Limits 页显示 Project quota tier unavailable，也无法新建项目或 API Key。论坛 12 月 5–6 日另有多个同类受限帖。【值得关注】免费层从按 RPM/RPD 限流变成项目直接不可用，若确属新一轮收紧，个人开发者的零成本接入会被系统性切断，需尽早绑定计费或转付费层。"
+  }
+]

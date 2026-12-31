@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Meta 开放 Muse Spark Open 权重：816B 参数、42B 激活、1M 上下文",
+    "summary": "Meta 10 月 15 日放出开放权重模型 Muse Spark Open：816B 总参数、42B 激活，上下文最高 1M token，主攻编码与智能体。权重按新的 Muse Model License：自用与内嵌免费，但转售托管服务且 12 个月收入超 2000 万美元须另签协议，产品须带 Built with Muse Spark Open 标识。Meta 自称美国最强开放权重模型，7 家平台当天上线 API。【值得关注】美国实验室首次放出 800B 级旗舰权重，却用营收门槛与品牌标注画出商用边界；它在 Terminal-Bench 2.1 上仅 76.4，落后 Kimi K3 等中国开源模型，选型别只看「美国最强」标签。",
+    "summaryFull": "Meta 10 月 15 日放出开放权重模型 Muse Spark Open：816B 总参数、42B 激活，上下文最高 1M token，主攻编码与智能体。权重按新的 Muse Model License：自用与内嵌免费，但转售托管服务且 12 个月收入超 2000 万美元须另签协议，产品须带 Built with Muse Spark Open 标识。Meta 自称美国最强开放权重模型，7 家平台当天上线 API。【值得关注】美国实验室首次放出 800B 级旗舰权重，却用营收门槛与品牌标注画出商用边界；它在 Terminal-Bench 2.1 上仅 76.4，落后 Kimi K3 等中国开源模型，选型别只看「美国最强」标签。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/013/706.htm",
+    "publishedAt": "2026-10-15T23:36:00.000Z"
+  },
+  {
+    "title": "GitHub Copilot 弃用 3 款模型：Opus 4.8/5 与 GPT-5.6 Terra 于 11 月 16 日下线",
+    "summary": "GitHub 10 月 15 日公告：11 月 16 日起 Claude Opus 4.8、Claude Opus 5 与 GPT-5.6 Terra 在全部 Copilot 体验中弃用，覆盖 Chat、行内编辑与 agent 模式，建议分别换成 Claude Opus 5.5 与 GPT-6.1 Sol 或 GPT-6 Luna。按默认启用策略，替代模型会自动对 Enterprise 与 Business 生效，除非管理员关闭全局默认或显式禁用。Opus 4.8 对年付个人订阅者保留。【值得关注】Copilot 一次性退役三款主力模型，企业须在下线前核对模型策略与 CI、代码评审流程里写死的模型名，否则当天会静默切到别的模型。",
+    "summaryFull": "GitHub 10 月 15 日公告：11 月 16 日起 Claude Opus 4.8、Claude Opus 5 与 GPT-5.6 Terra 在全部 Copilot 体验中弃用，覆盖 Chat、行内编辑与 agent 模式，建议分别换成 Claude Opus 5.5 与 GPT-6.1 Sol 或 GPT-6 Luna。按默认启用策略，替代模型会自动对 Enterprise 与 Business 生效，除非管理员关闭全局默认或显式禁用。Opus 4.8 对年付个人订阅者保留。【值得关注】Copilot 一次性退役三款主力模型，企业须在下线前核对模型策略与 CI、代码评审流程里写死的模型名，否则当天会静默切到别的模型。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-10-15-upcoming-deprecation-of-selected-github-copilot-models-in-mid-november/",
+    "publishedAt": "2026-10-15T19:35:13.000Z"
+  },
+  {
+    "title": "Codex CLI 0.163.0：可边跑边改向，/config 支持搜索",
+    "summary": "openai/codex 于北京时间 10 月 16 日凌晨发布 0.163.0：回答途中追加消息即可立即改向，打断一轮会终止活跃的 Code Mode 单元；/config 改为可搜索的偏好面板，并标注哪些改动要重启；/keymap 可配 leader 键；skill、记忆、会话历史等只读工具改为并行。网络侧代理在 DNS 查询前先做权限检查、拒绝重复 Host 头、阻止凭证别名绕过检查钩子。Codex 改用标准 shell 执行器，不再内置打过补丁的 zsh。【值得关注】改向与并行只读工具改变多任务长会话的用法；网络代理与 shell 收紧属安全边界变更，升级前建议回归依赖凭证别名与自定义 shell 参数的脚本。",
+    "summaryFull": "openai/codex 于北京时间 10 月 16 日凌晨发布 0.163.0：回答途中追加消息即可立即改向，打断一轮会终止活跃的 Code Mode 单元；/config 改为可搜索的偏好面板，并标注哪些改动要重启；/keymap 可配 leader 键；skill、记忆、会话历史等只读工具改为并行。网络侧代理在 DNS 查询前先做权限检查、拒绝重复 Host 头、阻止凭证别名绕过检查钩子。Codex 改用标准 shell 执行器，不再内置打过补丁的 zsh。【值得关注】改向与并行只读工具改变多任务长会话的用法；网络代理与 shell 收紧属安全边界变更，升级前建议回归依赖凭证别名与自定义 shell 参数的脚本。",
+    "sourceName": "Codex (GitHub Releases)",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.163.0",
+    "publishedAt": "2026-10-15T21:30:38.000Z"
+  },
+  {
+    "title": "Claude Code 2.1.301：权限判定写入 OpenTelemetry",
+    "summary": "Anthropic 于北京时间 10 月 16 日凌晨发布 Claude Code 2.1.301：OpenTelemetry 的 tool_decision 事件新增字段，让自动模式分类器的拦截可与权限规则区分，开启详细日志时还会给出命中的内置规则名；另新增环境变量为无人值守重试的额度等待设上限。修复：工作流代理跳过步骤却仍报成功、WorktreeCreate 钩子创建的 worktree 若含未推送提交不再被静默删除、fable/best 别名在新模型不可用时回退上一代重试。【值得关注】新字段把「分类器拦了什么」变成可审计数据，是编码代理进企业合规台账的前提；「跳过步骤仍报成功」的修复也说明多代理工作流的完成信号此前并不可信。",
+    "summaryFull": "Anthropic 于北京时间 10 月 16 日凌晨发布 Claude Code 2.1.301：OpenTelemetry 的 tool_decision 事件新增字段，让自动模式分类器的拦截可与权限规则区分，开启详细日志时还会给出命中的内置规则名；另新增环境变量为无人值守重试的额度等待设上限。修复：工作流代理跳过步骤却仍报成功、WorktreeCreate 钩子创建的 worktree 若含未推送提交不再被静默删除、fable/best 别名在新模型不可用时回退上一代重试。【值得关注】新字段把「分类器拦了什么」变成可审计数据，是编码代理进企业合规台账的前提；「跳过步骤仍报成功」的修复也说明多代理工作流的完成信号此前并不可信。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.301",
+    "publishedAt": "2026-10-15T19:22:06.000Z"
+  }
+]

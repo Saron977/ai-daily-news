@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌宣布关停编程智能体 Jules：11 月 11 日转只读、12 月 31 日停服",
+    "summary": "谷歌 10 月 29 日通过 Jules 官方 X 账号宣布停用这款异步编程智能体，把经验并入 agent-first 平台 Antigravity。Jules 于 2024 年 12 月上线，Antigravity 是 2025 年 11 月推出的 VS Code 分支 IDE。官方更新日志写明：11 月 11 日前可继续完成会话，之后转只读，12 月 31 日关停；代码与 PR 留在 GitHub，设置、排程、记忆与会话历史可用 Jules Tools 导出。【值得关注】Google 把远程任务与本地 agent IDE 合成一个入口，用 Jules 的团队要赶在只读前收尾并导出历史，短期会有一波编码 agent 替换评估。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/019/963.htm",
+    "publishedAt": "2026-10-30T03:10:29.000Z",
+    "summaryFull": "谷歌 10 月 29 日通过 Jules 官方 X 账号宣布停用这款异步编程智能体，把经验并入 agent-first 平台 Antigravity。Jules 于 2024 年 12 月上线，Antigravity 是 2025 年 11 月推出的 VS Code 分支 IDE。官方更新日志写明：11 月 11 日前可继续完成会话，之后转只读，12 月 31 日关停；代码与 PR 留在 GitHub，设置、排程、记忆与会话历史可用 Jules Tools 导出。【值得关注】Google 把远程任务与本地 agent IDE 合成一个入口，用 Jules 的团队要赶在只读前收尾并导出历史，短期会有一波编码 agent 替换评估。"
+  },
+  {
+    "title": "Cursor 商城混入恶意 Claude Code 扩展：11 小时约 5000 名开发者受影响",
+    "summary": "Cursor 插件商城 10 月 29 日上线被篡改的 Claude Code 扩展（2.1.313），在太平洋时间 2:27 至 13:35 分发约 11 小时，最多约 5000 名开发者下载。攻击者只在 extension.js 开头插入加载器，安装后无需交互即执行：收集用户名、主机名、公网 IP、Git 邮箱与凭据相关变量名并外发，追加 SSH 公钥、尝试反向隧道，靠 LaunchAgent 或计划任务持久化。因提权缺失和误调 /bin/sh，多数设备未被真正打开远程访问。Cursor 已下架并临时关闭整个市场、轮换密钥。【值得关注】官方商城同样是供应链入口，企业应把插件版本纳入准入巡检，检查异常公钥并轮换凭据。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/020/466.htm",
+    "publishedAt": "2026-10-31T05:36:34.000Z",
+    "summaryFull": "Cursor 插件商城 10 月 29 日上线被篡改的 Claude Code 扩展（2.1.313），在太平洋时间 2:27 至 13:35 分发约 11 小时，最多约 5000 名开发者下载。攻击者只在 extension.js 开头插入加载器，安装后无需交互即执行：收集用户名、主机名、公网 IP、Git 邮箱与凭据相关变量名并外发，追加 SSH 公钥、尝试反向隧道，靠 LaunchAgent 或计划任务持久化。因提权缺失和误调 /bin/sh，多数设备未被真正打开远程访问。Cursor 已下架并临时关闭整个市场、轮换密钥。【值得关注】官方商城同样是供应链入口，企业应把插件版本纳入准入巡检，检查异常公钥并轮换凭据。"
+  },
+  {
+    "title": "DeepSeek 开源 Super-agent 原型：AI 调度多个编码会话，人只定目标与验收",
+    "summary": "10 月 31 日晚间，DeepSeek Harness 团队在官方公众号发布《Super-agent 设计探索》，公开面向自主智能体的新架构，原型已同步开源。出发点是：模型完成单个任务越来越不需要人，但人能同时跟进的活跃会话通常只有 3 至 5 个，瓶颈从模型能力转向人的注意力。Super-agent 把会话管理与上下文同步上移到系统层，由 AI 调度执行，人专注目标设定与结果验收；内部实例已参与问题修复、代码审查响应和 Harness 迭代。团队强调这是架构探讨而非产品介绍。【值得关注】编码 agent 的竞争点正从单次补全转向“谁管多个会话”，编排层成熟后 CLI 与 IDE 的入口价值会被重估。",
+    "sourceName": "环球网科技",
+    "sourceUrl": "https://m.sohu.com/coo/zmtq/1095634733_99900743",
+    "publishedAt": "2026-11-01T02:22:00.000Z",
+    "summaryFull": "10 月 31 日晚间，DeepSeek Harness 团队在官方公众号发布《Super-agent 设计探索》，公开面向自主智能体的新架构，原型已同步开源。出发点是：模型完成单个任务越来越不需要人，但人能同时跟进的活跃会话通常只有 3 至 5 个，瓶颈从模型能力转向人的注意力。Super-agent 把会话管理与上下文同步上移到系统层，由 AI 调度执行，人专注目标设定与结果验收；内部实例已参与问题修复、代码审查响应和 Harness 迭代。团队强调这是架构探讨而非产品介绍。【值得关注】编码 agent 的竞争点正从单次补全转向“谁管多个会话”，编排层成熟后 CLI 与 IDE 的入口价值会被重估。"
+  },
+  {
+    "title": "Claude Code 2.1.316：Opus 4.8 快速模式 11 月 30 日下线，网关可设团队共享预算",
+    "summary": "Anthropic 发布 Claude Code 2.1.316：Claude apps gateway 新增 pooled group budgets，在成员限额外再给小组共享月度预算；新增 policy_mode: layered 让匹配策略逐层合并；新增 CLAUDE_CODE_SUBAGENT_EFFORT 单独设定子代理 effort。Opus 4.8 快速模式自 10 月 30 日弃用、11 月 30 日移除，之后请求报错且不回落标准版，官方建议迁移 Opus 5.5。【值得关注】预算与策略改为按组、按层管理，企业采购正从按人头转向团队额度加细粒度策略，成本可控性成选型硬指标。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
+    "publishedAt": "2026-10-31T01:01:35.000Z",
+    "summaryFull": "Anthropic 发布 Claude Code 2.1.316：Claude apps gateway 新增 pooled group budgets，在成员限额外再给小组共享月度预算；新增 policy_mode: layered 让匹配策略逐层合并；新增 CLAUDE_CODE_SUBAGENT_EFFORT 单独设定子代理 effort。Opus 4.8 快速模式自 10 月 30 日弃用、11 月 30 日移除，之后请求报错且不回落标准版，官方建议迁移 Opus 5.5。【值得关注】预算与策略改为按组、按层管理，企业采购正从按人头转向团队额度加细粒度策略，成本可控性成选型硬指标。"
+  }
+]

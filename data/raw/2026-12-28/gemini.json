@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌为Gemini Carbon与Neon加密码分析护栏：禁破解主流加密，保留防御与教学",
+    "summary": "9to5Google 12月27日报道，Google DeepMind 已开始为最新 Gemini 模型 Carbon 和 Neon 部署专用密码分析安全防护，阻止模型破解广泛使用的加密方案、削弱密码学硬度假设，或以影响密码学的方式缩小计算复杂度类差距；同时更新《生成式AI禁止使用政策》，明确禁止用模型降低广泛使用加密体系的安全性。谷歌称预计只影响少量特定请求，后量子迁移、使用密码学库、安全审查与防御性安全操作，以及密码学教学和数学证明生成仍可继续，并承认双重用途护栏可能误拒。【值得关注】头部模型把密码分析纳入显式红线，安全对齐从通用滥用延伸到可能动摇现有加密根基的研究，但分类器误拒与边界判定仍需持续校准。",
+    "summaryFull": "9to5Google 12月27日报道，Google DeepMind 已开始为最新 Gemini 模型 Carbon 和 Neon 部署专用密码分析安全防护，阻止模型破解广泛使用的加密方案、削弱密码学硬度假设，或以影响密码学的方式缩小计算复杂度类差距；同时更新《生成式AI禁止使用政策》，明确禁止用模型降低广泛使用加密体系的安全性。谷歌称预计只影响少量特定请求，后量子迁移、使用密码学库、安全审查与防御性安全操作，以及密码学教学和数学证明生成仍可继续，并承认双重用途护栏可能误拒。【值得关注】头部模型把密码分析纳入显式红线，安全对齐从通用滥用延伸到可能动摇现有加密根基的研究，但分类器误拒与边界判定仍需持续校准。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+    "publishedAt": "2026-12-27T18:35:44.000Z"
+  },
+  {
+    "title": "测试者称Antigravity将Gemini 4 Neon路由至新版：Cobalt快照与Hydrogen Fast现身配额",
+    "summary": "TestingCatalog 12月27日报道，测试者称在 Antigravity 使用 Gemini 4 Neon 时请求被路由到更新的 Neon 模型，Carbon 则指向 carbon-ultra-b。测试者还称 Neon 以 Cobalt-C 代号发布后已出现至少10个新快照；配额记录另见 gemini-4-neon-2-qcd 与 gemini-4-hydrogen-fast-qcd，后者据称12月15日首现。谷歌尚未确认路由变化或新模型，社区流传的 Neon 2 跑分与定价截图未获证实。【值得关注】若配额与路由痕迹属实，谷歌或趁假期双线迭代 Neon 与 Hydrogen，传闻跑分不宜当作发布事实。",
+    "summaryFull": "TestingCatalog 12月27日报道，测试者称在 Antigravity 使用 Gemini 4 Neon 时请求被路由到更新的 Neon 模型，Carbon 则指向 carbon-ultra-b。测试者还称 Neon 以 Cobalt-C 代号发布后已出现至少10个新快照；配额记录另见 gemini-4-neon-2-qcd 与 gemini-4-hydrogen-fast-qcd，后者据称12月15日首现。谷歌尚未确认路由变化或新模型，社区流传的 Neon 2 跑分与定价截图未获证实。【值得关注】若配额与路由痕迹属实，谷歌或趁假期双线迭代 Neon 与 Hydrogen，传闻跑分不宜当作发布事实。",
+    "sourceName": "TestingCatalog",
+    "sourceUrl": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+    "publishedAt": "2026-12-27T00:04:24.000Z"
+  },
+  {
+    "title": "TaxCalcBench报税基准：Gemini 4 Neon联网全对率91.84%，每份成本0.88美元",
+    "summary": "The Optimist 12月27日汇总 Column Tax 的 TaxCalcBench 2025税年榜单：Gemini 4 Neon 联网搜索版在49份已完成税表中严格全对45份，全对率由早先的89.80%升至91.84%，逐行正确率由97.82%升至97.95%，每份成本0.88美元；不开联网时严格全对率仅63.27%。榜单显示联网搜索可为部分前沿模型提升26.5至60个百分点。该基准由税务软件公司维护、共50份样本，覆盖联邦1040及加州、伊利诺伊、纽约、弗吉尼亚州报税表，错一份就差约2个百分点。【值得关注】联网获取最新税法比纯算术更能决定报税准确率，但即便榜首模型仍有约1/12整表出错，远不足以无人监督提交。",
+    "summaryFull": "The Optimist 12月27日汇总 Column Tax 的 TaxCalcBench 2025税年榜单：Gemini 4 Neon 联网搜索版在49份已完成税表中严格全对45份，全对率由早先的89.80%升至91.84%，逐行正确率由97.82%升至97.95%，每份成本0.88美元；不开联网时严格全对率仅63.27%。榜单显示联网搜索可为部分前沿模型提升26.5至60个百分点。该基准由税务软件公司维护、共50份样本，覆盖联邦1040及加州、伊利诺伊、纽约、弗吉尼亚州报税表，错一份就差约2个百分点。【值得关注】联网获取最新税法比纯算术更能决定报税准确率，但即便榜首模型仍有约1/12整表出错，远不足以无人监督提交。",
+    "sourceName": "The Optimist",
+    "sourceUrl": "https://theoptimist.news/can-ai-do-your-taxes/",
+    "publishedAt": "2026-12-27T10:56:15.000Z"
+  },
+  {
+    "title": "公开基准仅覆盖12个语对：Gemini 4 Live Translate 质量证据被指不足",
+    "summary": "Google Discovery 12月27日分析指出，谷歌12月2日发布的 Gemini 4 Live Translate 将语音翻译初始等待由超过3秒缩短到不足2秒，支持70多种语言并新增自动回声消除；但谷歌公开的自动化基准仅用1500段语音覆盖12个语对，而 API 支持超过4900种语言组合，且谷歌未给出长时间对话中的具体延迟数字，不足2秒仅指首次等待。文章同时提到 Gemini 4 Live 首次音频响应为0.39秒、Gemini Live Avatar 面向企业覆盖97种语言。【值得关注】初始延迟的进步明确可测，但多语言质量证据仍稀薄，企业在更多语种和长会话场景落地前应要求更全覆盖与端到端延迟数据。",
+    "summaryFull": "Google Discovery 12月27日分析指出，谷歌12月2日发布的 Gemini 4 Live Translate 将语音翻译初始等待由超过3秒缩短到不足2秒，支持70多种语言并新增自动回声消除；但谷歌公开的自动化基准仅用1500段语音覆盖12个语对，而 API 支持超过4900种语言组合，且谷歌未给出长时间对话中的具体延迟数字，不足2秒仅指首次等待。文章同时提到 Gemini 4 Live 首次音频响应为0.39秒、Gemini Live Avatar 面向企业覆盖97种语言。【值得关注】初始延迟的进步明确可测，但多语言质量证据仍稀薄，企业在更多语种和长会话场景落地前应要求更全覆盖与端到端延迟数据。",
+    "sourceName": "Google Discovery",
+    "sourceUrl": "https://gd.eurisko.com.br/2026/12/27/gemini-4-live-translate-promete-traducoes-mais-rapidas-mas-benchmark-ainda-deixa-duvidas/",
+    "publishedAt": "2026-12-27T14:15:58.000Z"
+  }
+]

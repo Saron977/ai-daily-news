@@ -1,34 +1,42 @@
 [
   {
-    "title": "xAI 发布 The X 订阅：30 美元含 Cursor 编程",
-    "summary": "10 月 12 日 xAI 把 Grok、Cursor 编程与 X Premium 打包成 The X Subscription，8/30/100/200 美元四档。30 美元 Premium 含原价 90 美元的 Cursor Pro 与 SuperGrok，编程额度至少翻倍，第三方模型须按 API 价另购。【值得关注】Cursor 定价权被稀释。",
-    "summaryFull": "10 月 12 日 xAI 把 Grok、Cursor 编程与 X Premium 打包成 The X Subscription，8/30/100/200 美元四档。30 美元 Premium 含原价 90 美元的 Cursor Pro 与 SuperGrok，编程额度至少翻倍，第三方模型须按 API 价另购。【值得关注】Cursor 定价权被稀释。",
-    "sourceName": "Asianet Newsable",
-    "sourceUrl": "https://newsable.asianetnews.com/markets/spacex-bundles-grok-x-and-cursor-into-new-subscription-tiers-articleshow-thby8dn",
-    "publishedAt": "2026-10-13T00:30:00.000Z"
+    "title": "Qwen Code 0.35.0 发布：新增多会话 Swarm 编排与运行时资源管理",
+    "summary": "12月30日，阿里 Qwen Code 发布 v0.35.0：Managed Agent 队列消息支持 Send now/Send all now，可打断当前模型流即时投递；Web Shell 新增多会话 Swarm 实时面板，由默认关闭的 experimental.swarm 实验开关控制，启用无需重启守护进程；本地服务状态可搜索、排序并逐项/按工作区释放空闲 runtime；支持对学习生成的 SKILL.md 草稿做可审计、可回滚的工作区安装。官方称无已知破坏性变更。【值得关注】Swarm 编排默认关闭但可热启用，团队尝鲜前需评估多会话并发的资源占用与审计边界。",
+    "sourceName": "Qwen Code 官方发布说明",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+    "publishedAt": "2026-12-30T05:06:08.000Z",
+    "summaryFull": "12月30日，阿里 Qwen Code 发布 v0.35.0：Managed Agent 队列消息支持 Send now/Send all now，可打断当前模型流即时投递；Web Shell 新增多会话 Swarm 实时面板，由默认关闭的 experimental.swarm 实验开关控制，启用无需重启守护进程；本地服务状态可搜索、排序并逐项/按工作区释放空闲 runtime；支持对学习生成的 SKILL.md 草稿做可审计、可回滚的工作区安装。官方称无已知破坏性变更。【值得关注】Swarm 编排默认关闭但可热启用，团队尝鲜前需评估多会话并发的资源占用与审计边界。"
   },
   {
-    "title": "Meta 的 Muse Code 订阅分档：Power 档 50 美元/月起",
-    "summary": "Meta 同步为编码产品 Muse Code 调整订阅：模型经 Meta API 与 Muse Code 开放，按每百万 token 4/20 美元计费；更强的 Muse Wonder Full 仅随 Muse Code 订阅提供，另设 Power Usage 档 50 美元/月起，上下文 100 万 token，Meta 自评单任务成本约为前代三倍。【值得关注】把最强模型锁进自家编码订阅，是「模型即入口」的定价实验；对只提供 API 的厂商，这会进一步压缩纯模型调用的议价空间。",
-    "summaryFull": "Meta 同步为编码产品 Muse Code 调整订阅：模型经 Meta API 与 Muse Code 开放，按每百万 token 4/20 美元计费；更强的 Muse Wonder Full 仅随 Muse Code 订阅提供，另设 Power Usage 档 50 美元/月起，上下文 100 万 token，Meta 自评单任务成本约为前代三倍。【值得关注】把最强模型锁进自家编码订阅，是「模型即入口」的定价实验；对只提供 API 的厂商，这会进一步压缩纯模型调用的议价空间。",
-    "sourceName": "Digital Today",
-    "sourceUrl": "https://www.digitaltoday.co.kr/en/view/113473/meta-unveils-frontier-ai-models-muse-wonder-targeting-anthropic-openai",
-    "publishedAt": "2026-10-12T20:29:32.000Z"
+    "title": "Kimi Code CLI 2.12.0 发布：默认开启提示预测，ACP 支持 /undo 与中文界面",
+    "summary": "12月30日，月之暗面 Kimi Code CLI 发布 2.12.0：终端 UI 新增简体中文界面，TUI 默认开启提示预测并支持在 config.toml 关闭；kimi acp 新增 /undo，使编辑器会话在服务端拒绝消息后仍可继续；新会话直接由 Read 读取图片和视频，原 ReadMediaFile 工具被合并，权限规则与 hook 匹配器需改指向 Read；会话锁改为协作式交接请求。同日 Kimi Code Desktop 1.9.0 发布。【值得关注】ReadMediaFile 并入 Read 会直接影响既有权限规则与 hook 匹配器，升级前需同步改写配置。",
+    "sourceName": "Kimi Code 官方发布说明",
+    "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai%2Fkimi-code%402.12.0",
+    "publishedAt": "2026-12-30T11:00:18.000Z",
+    "summaryFull": "12月30日，月之暗面 Kimi Code CLI 发布 2.12.0：终端 UI 新增简体中文界面，TUI 默认开启提示预测并支持在 config.toml 关闭；kimi acp 新增 /undo，使编辑器会话在服务端拒绝消息后仍可继续；新会话直接由 Read 读取图片和视频，原 ReadMediaFile 工具被合并，权限规则与 hook 匹配器需改指向 Read；会话锁改为协作式交接请求。同日 Kimi Code Desktop 1.9.0 发布。【值得关注】ReadMediaFile 并入 Read 会直接影响既有权限规则与 hook 匹配器，升级前需同步改写配置。"
   },
   {
-    "title": "LightOn 开源 2.5B 代码检索智能体，Apache-2.0",
-    "summary": "10/11 LightOn 在 Hugging Face 开源 colgrep-agent-2B：基于 MiniCPM5-2B 微调的 2.5B 模型，Apache-2.0 许可，专做代码语义检索与定位，可把「找代码」这一步交给小模型而非让主 agent 反复读文件。配套论文题为《Small Agents with Semantic Search: Efficient Multilingual Code Localization》。【值得关注】把检索这类高频动作下沉到 2.5B 小模型，是用「小模型+工具」换主模型 token 的典型做法；对按量计费的编码 agent，省下的上下文成本比模型跑分更实际。",
-    "sourceName": "Hugging Face（LightOn）",
-    "sourceUrl": "https://huggingface.co/lightonai/colgrep-agent-2B",
-    "publishedAt": "2026-10-11T16:24:32.000Z",
-    "summaryFull": "10/11 LightOn 在 Hugging Face 开源 colgrep-agent-2B：基于 MiniCPM5-2B 微调的 2.5B 模型，Apache-2.0 许可，专做代码语义检索与定位，可把「找代码」这一步交给小模型而非让主 agent 反复读文件。配套论文题为《Small Agents with Semantic Search: Efficient Multilingual Code Localization》。【值得关注】把检索这类高频动作下沉到 2.5B 小模型，是用「小模型+工具」换主模型 token 的典型做法；对按量计费的编码 agent，省下的上下文成本比模型跑分更实际。"
+    "title": "OpenCode 推出 Rust 原生终端客户端 opencode-native 0.1.0-preview.11",
+    "summary": "12月30日，OpenCode 发布用 Rust 编写的原生终端客户端 opencode-native 0.1.0-preview.11：沿用 opencode TUI 交互并共用服务端，下载包内置 opencode 2.7.0（此前预览版为 2.6.7）。该预览版改进设备授权流程、新增 Claude Agent 设置对话框，支持 /side 作为 /btw 别名、回退消息保留文件改动。官方称已在 Linux x64 实测，macOS、Windows 及 arm64/musl 包虽经 CI 签名，但尚未逐平台验证。【值得关注】Rust 原生客户端把服务端能力收进单一分发包，但仍是预览版且平台验证不全，生产宜保留原 TUI 回退。",
+    "sourceName": "OpenCode 官方发布说明",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+    "publishedAt": "2026-12-30T21:05:08.000Z",
+    "summaryFull": "12月30日，OpenCode 发布用 Rust 编写的原生终端客户端 opencode-native 0.1.0-preview.11：沿用 opencode TUI 交互并共用服务端，下载包内置 opencode 2.7.0（此前预览版为 2.6.7）。该预览版改进设备授权流程、新增 Claude Agent 设置对话框，支持 /side 作为 /btw 别名、回退消息保留文件改动。官方称已在 Linux x64 实测，macOS、Windows 及 arm64/musl 包虽经 CI 签名，但尚未逐平台验证。【值得关注】Rust 原生客户端把服务端能力收进单一分发包，但仍是预览版且平台验证不全，生产宜保留原 TUI 回退。"
   },
   {
-    "title": "Copilot CLI 1.0.97 加入代理级声明式钩子",
-    "summary": "10 月 12 日晚 GitHub 发布 Copilot CLI 1.0.97-0，为自定义代理加入代理级声明式钩子，内联图片在受支持终端默认渲染，并修复 config.json 损坏重置登录、/usage 显示已计费 AI Credits 等问题。【值得关注】钩子下放到单个代理，是把权限写进代理定义的关键一步。",
-    "summaryFull": "10 月 12 日晚 GitHub 发布 Copilot CLI 1.0.97-0，为自定义代理加入代理级声明式钩子，内联图片在受支持终端默认渲染，并修复 config.json 损坏重置登录、/usage 显示已计费 AI Credits 等问题。【值得关注】钩子下放到单个代理，是把权限写进代理定义的关键一步。",
-    "sourceName": "GitHub",
-    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.97-0",
-    "publishedAt": "2026-10-12T20:45:05.000Z"
+    "title": "Gemini CLI 夜间版 0.76.0 收紧权限：阻止越界读文件与无头模式升权 YOLO",
+    "summary": "12月31日，Google Gemini CLI 发布 v0.76.0-nightly.20261230：阻止 shell 在未经确认时读取工作区外文件；修复无头模式下 exit_plan_mode 自动升级为 YOLO 模式的问题；将文件夹信任同步应用到项目沙箱文件并调整启动默认值；在评估工作区信任前先同步 IDE 初始信任状态；同时加固本地子 Agent 执行与失败反馈，并让 shell 策略检查支持 ANSI-C 引用与解析替换。【值得关注】这批夜间修复集中在信任边界与权限升级，团队若在 CI 或无人值守环境使用 Gemini CLI，建议尽快核对 YOLO 与沙箱默认配置。",
+    "sourceName": "Gemini CLI 官方发布说明",
+    "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+    "publishedAt": "2026-12-31T00:15:33.000Z",
+    "summaryFull": "12月31日，Google Gemini CLI 发布 v0.76.0-nightly.20261230：阻止 shell 在未经确认时读取工作区外文件；修复无头模式下 exit_plan_mode 自动升级为 YOLO 模式的问题；将文件夹信任同步应用到项目沙箱文件并调整启动默认值；在评估工作区信任前先同步 IDE 初始信任状态；同时加固本地子 Agent 执行与失败反馈，并让 shell 策略检查支持 ANSI-C 引用与解析替换。【值得关注】这批夜间修复集中在信任边界与权限升级，团队若在 CI 或无人值守环境使用 Gemini CLI，建议尽快核对 YOLO 与沙箱默认配置。"
+  },
+  {
+    "title": "GitHub Copilot CLI 1.0.130-20：修复跨模型恢复报错与 MCP 上下文虚高",
+    "summary": "12月31日，GitHub Copilot CLI 发布 1.0.130-20：修复恢复的会话混用不同模型提供商的工具调用 ID 时触发 400 无效请求；启用带递归 map 值的 MCP 工具（含 Azure DevOps 工作项工具）时 Gemini 不再拒绝提示；在首次请求前，/context 与状态栏不再高估延迟加载 MCP 工具的上下文占用；修复继续、压缩或恢复会话时反复报图片被拒的问题；模型反复触及输出上限时提示降低推理强度或收窄请求；Windows 下 shell 允许规则覆盖仅合并输出流的 PowerShell 命令。【值得关注】更新以回归修复为主，跨模型切换和 MCP 重负载的团队收益最直接。",
+    "sourceName": "GitHub Copilot CLI 官方发布说明",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-20",
+    "publishedAt": "2026-12-31T00:37:27.000Z",
+    "summaryFull": "12月31日，GitHub Copilot CLI 发布 1.0.130-20：修复恢复的会话混用不同模型提供商的工具调用 ID 时触发 400 无效请求；启用带递归 map 值的 MCP 工具（含 Azure DevOps 工作项工具）时 Gemini 不再拒绝提示；在首次请求前，/context 与状态栏不再高估延迟加载 MCP 工具的上下文占用；修复继续、压缩或恢复会话时反复报图片被拒的问题；模型反复触及输出上限时提示降低推理强度或收窄请求；Windows 下 shell 允许规则覆盖仅合并输出流的 PowerShell 命令。【值得关注】更新以回归修复为主，跨模型切换和 MCP 重负载的团队收益最直接。"
   }
 ]

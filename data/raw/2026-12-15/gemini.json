@@ -1,0 +1,42 @@
+[
+  {
+    "title": "谷歌上线 Gemini Agent：单一对话代查邮件、下单、打电话预约，首批四国",
+    "summary": "12 月 14 日谷歌在 Gemini 应用推出面向个人的 Gemini Agent：新增独立「Agent」标签页，以一条连续对话记住此前谈过的内容，连接 Gmail、日历与 Drive 后可代查邮件、查商品、下单，甚至代打电话向商家确认是否有货或预约。即日起面向美国、加拿大、澳大利亚、韩国用户推送，覆盖 Android、iOS、网页、macOS 与 Windows，明年初扩至更多国家。【值得关注】把邮件、日历与电话汇入同一长期会话，Gemini 正从问答助手变成常驻的个人代理，但代下单与代打电话也让授权边界成为真正的产品考验。",
+    "sourceName": "Engadget",
+    "sourceUrl": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+    "publishedAt": "2026-12-14T18:52:47.000Z",
+    "summaryFull": "12 月 14 日谷歌在 Gemini 应用推出面向个人的 Gemini Agent：新增独立「Agent」标签页，以一条连续对话记住此前谈过的内容，连接 Gmail、日历与 Drive 后可代查邮件、查商品、下单，甚至代打电话向商家确认是否有货或预约。即日起面向美国、加拿大、澳大利亚、韩国用户推送，覆盖 Android、iOS、网页、macOS 与 Windows，明年初扩至更多国家。【值得关注】把邮件、日历与电话汇入同一长期会话，Gemini 正从问答助手变成常驻的个人代理，但代下单与代打电话也让授权边界成为真正的产品考验。"
+  },
+  {
+    "title": "Gemini Live 升级代理能力：全球 70+ 语言免费，挂断后继续跑任务",
+    "summary": "12 月 14 日谷歌宣布 Gemini Live 具备代理能力：可一次交代多件差事，Gemini 在 Gmail、日历、Drive、文档、表格和网页间并行处理，挂断后继续执行并在产出就绪时通知；也支持摄像头或屏幕共享输入，例如扫描货架上的收纳箱并盘点进 Google 表格。即日起面向全球 70 多种语言的所有用户免费开放。谷歌同时称 Gemini 智能体将可手动连接 Google Messages，Android 版先以 Beta 测试，可读取短信、回顾聊天并草拟回复，完整消息记录仍仅用户可见。【值得关注】Live 从实时语音入口变成能接手任务的代理，挂断不再是终点；而接入私人短信后，数据边界与隐私开关将比功能本身更受考验。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
+    "publishedAt": "2026-12-14T17:01:00.000Z",
+    "summaryFull": "12 月 14 日谷歌宣布 Gemini Live 具备代理能力：可一次交代多件差事，Gemini 在 Gmail、日历、Drive、文档、表格和网页间并行处理，挂断后继续执行并在产出就绪时通知；也支持摄像头或屏幕共享输入，例如扫描货架上的收纳箱并盘点进 Google 表格。即日起面向全球 70 多种语言的所有用户免费开放。谷歌同时称 Gemini 智能体将可手动连接 Google Messages，Android 版先以 Beta 测试，可读取短信、回顾聊天并草拟回复，完整消息记录仍仅用户可见。【值得关注】Live 从实时语音入口变成能接手任务的代理，挂断不再是终点；而接入私人短信后，数据边界与隐私开关将比功能本身更受考验。"
+  },
+  {
+    "title": "Gemini 语音设置灰度测试语速滑块：手动调速，17.83.19 版改为横滑选声",
+    "summary": "12 月 14 日 Android Authority 报道，Google 应用 17.83.19 版的部分设备已出现改版后的 Gemini 语音选择页：在 Settings > Voice > Gemini's voice 中新增滑块，可手动调节语音输出速度，改变此前只能靠口头指令调速的方式，实测对 Gemini Live 与普通朗读回复均生效；纵向声音列表也改为横向滑动选择。谷歌未正式公告，支持文档也未提及，尚不确定这是早期测试还是长期功能。【值得关注】语速从一句口头指令变成界面里可调的设置，说明 Gemini 的语音交互开始补基础体验课；若后续把音色、情绪等参数也做成滑块，语音人格的可控性会成为新的差异点。",
+    "sourceName": "Android Authority",
+    "sourceUrl": "https://www.androidauthority.com/google-gemini-voice-speed-control-3746185/",
+    "publishedAt": "2026-12-14T16:24:59.000Z",
+    "summaryFull": "12 月 14 日 Android Authority 报道，Google 应用 17.83.19 版的部分设备已出现改版后的 Gemini 语音选择页：在 Settings > Voice > Gemini's voice 中新增滑块，可手动调节语音输出速度，改变此前只能靠口头指令调速的方式，实测对 Gemini Live 与普通朗读回复均生效；纵向声音列表也改为横向滑动选择。谷歌未正式公告，支持文档也未提及，尚不确定这是早期测试还是长期功能。【值得关注】语速从一句口头指令变成界面里可调的设置，说明 Gemini 的语音交互开始补基础体验课；若后续把音色、情绪等参数也做成滑块，语音人格的可控性会成为新的差异点。"
+  },
+  {
+    "title": "Tech Mahindra 向 5 万员工部署 Gemini Enterprise：约占员工总数三分之一",
+    "summary": "12 月 14 日 IT Brief 报道，Tech Mahindra 扩大与 Google Cloud 的战略合作，将向工程、企业职能与运营岗位的 5 万名员工部署 Gemini Enterprise，约占其 15 万余名员工的三分之一。该公司采用「Client Zero」方式先在内部使用：初期聚焦企业支持、业务运营与 IT 服务管理，优先落地服务台与员工自助、语音助理及订单到收款自动化；浦那和海得拉巴的 Google Cloud 体验中心也将支持客户项目。【值得关注】一家 15 万人规模的 IT 服务商先把 Gemini 用在自己身上，再拿经验去交付 agent 项目，这类样板正是谷歌云面对企业客户时最缺的落地证据。",
+    "sourceName": "IT Brief Australia",
+    "sourceUrl": "https://itbrief.com.au/story/tech-mahindra-expands-google-cloud-ai-rollout-to-50-000",
+    "publishedAt": "2026-12-14T08:15:00.000Z",
+    "summaryFull": "12 月 14 日 IT Brief 报道，Tech Mahindra 扩大与 Google Cloud 的战略合作，将向工程、企业职能与运营岗位的 5 万名员工部署 Gemini Enterprise，约占其 15 万余名员工的三分之一。该公司采用「Client Zero」方式先在内部使用：初期聚焦企业支持、业务运营与 IT 服务管理，优先落地服务台与员工自助、语音助理及订单到收款自动化；浦那和海得拉巴的 Google Cloud 体验中心也将支持客户项目。【值得关注】一家 15 万人规模的 IT 服务商先把 Gemini 用在自己身上，再拿经验去交付 agent 项目，这类样板正是谷歌云面对企业客户时最缺的落地证据。"
+  },
+  {
+    "title": "谷歌云预览 Harbor 沙箱代理评测：隔离容器跑多步任务，支持 coding_quality_v1 打分",
+    "summary": "12 月 15 日 Google Cloud 发布预览功能：可在项目内隔离容器（Harbor 沙箱）中评测代理执行 shell、文件、技能、编码等多步任务，并评判确定性校验与执行轨迹，编码任务可选 coding_quality_v1 打分。评测通过 v1beta1 REST API 与云控制台开放，数据集支持 google-cloud-aiplatform 2.11.0+ 导入；预览期使用 antigravity-cli，仅支持区域端点，不支持端到端 CMEK 与 VPC Service Controls。【值得关注】代理评测从单轮问答转向容器内多步任务，结果与轨迹双评分，为企业上线编码代理提供了可复现的验收依据。",
+    "sourceName": "Google Cloud Documentation",
+    "sourceUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "summaryFull": "12 月 15 日 Google Cloud 发布预览功能：可在项目内隔离容器（Harbor 沙箱）中评测代理执行 shell、文件、技能、编码等多步任务，并评判确定性校验与执行轨迹，编码任务可选 coding_quality_v1 打分。评测通过 v1beta1 REST API 与云控制台开放，数据集支持 google-cloud-aiplatform 2.11.0+ 导入；预览期使用 antigravity-cli，仅支持区域端点，不支持端到端 CMEK 与 VPC Service Controls。【值得关注】代理评测从单轮问答转向容器内多步任务，结果与轨迹双评分，为企业上线编码代理提供了可复现的验收依据。"
+  }
+]

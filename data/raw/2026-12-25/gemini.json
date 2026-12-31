@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Gemini 4 医疗评测：12项基准领先10项，Neon均分67.0%",
+    "summary": "Crypto Briefing 12月24日报道，Google DeepMind 等发布的 arXiv 论文《Capabilities of Gemini 4 in Medicine》显示，Gemini 4 四款模型在无医疗微调下，于12项基准、11359项任务中峰值努力拿下10项第一。Neon 综合均分最高达67.0%，估算 API 成本较 Claude Opus 5.5 低2.6倍；Helium 精度持平 Opus 5.5、成本低6.1倍。急诊案例中 Gemini 4 零拒答，Opus 5.5 拒答11%。【值得关注】评测由谷歌主导、仍待独立复现，但低成本模型逼近前沿，可能压低临床 AI 的成本门槛。",
+    "summaryFull": "Crypto Briefing 12月24日报道，Google DeepMind 等发布的 arXiv 论文《Capabilities of Gemini 4 in Medicine》显示，Gemini 4 四款模型在无医疗微调下，于12项基准、11359项任务中峰值努力拿下10项第一。Neon 综合均分最高达67.0%，估算 API 成本较 Claude Opus 5.5 低2.6倍；Helium 精度持平 Opus 5.5、成本低6.1倍。急诊案例中 Gemini 4 零拒答，Opus 5.5 拒答11%。【值得关注】评测由谷歌主导、仍待独立复现，但低成本模型逼近前沿，可能压低临床 AI 的成本门槛。",
+    "sourceName": "Crypto Briefing",
+    "sourceUrl": "https://cryptobriefing.com/google-gemini-4-medical-benchmarks-claude-gpt-6/",
+    "publishedAt": "2026-12-24T21:42:40.000Z"
+  },
+  {
+    "title": "Antigravity 原生中文上线：云端多代理免费开放，2.43.1 修复菜单",
+    "summary": "BigGo Finance 12月24日报道，谷歌 Antigravity 桌面2.43.0与网页版开始分批推送含简繁中文在内的30种界面语言，12月24日发布的2.43.1修复部分用户看不到语言菜单的问题。此前仅向付费订阅者开放的云端代理也向免费账号开放，可用 Gemini Helium 编排多代理团队，关闭电脑或锁屏后任务仍在云端运行，完成后由应用推送通知。/swarm 多代理分工仍处预览，通常每2至4个执行代理配1个审查代理；界面虽已本地化，AI 回复语言仍跟随提问。【值得关注】原生中文与免费云端多代理叠加，降低中文开发者采用 Antigravity 的门槛，也把谷歌的代理编码竞争推向免费层。",
+    "summaryFull": "BigGo Finance 12月24日报道，谷歌 Antigravity 桌面2.43.0与网页版开始分批推送含简繁中文在内的30种界面语言，12月24日发布的2.43.1修复部分用户看不到语言菜单的问题。此前仅向付费订阅者开放的云端代理也向免费账号开放，可用 Gemini Helium 编排多代理团队，关闭电脑或锁屏后任务仍在云端运行，完成后由应用推送通知。/swarm 多代理分工仍处预览，通常每2至4个执行代理配1个审查代理；界面虽已本地化，AI 回复语言仍跟随提问。【值得关注】原生中文与免费云端多代理叠加，降低中文开发者采用 Antigravity 的门槛，也把谷歌的代理编码竞争推向免费层。",
+    "sourceName": "BigGo Finance",
+    "sourceUrl": "https://finance.biggo.com/news/962b61c3-5e3c-4753-802b-e27b66258a0c",
+    "publishedAt": "2026-12-24T13:05:00.000Z"
+  },
+  {
+    "title": "Gemini 开放聊天记录导入：支持5GB压缩包与记忆迁移",
+    "summary": "Yahoo Tech 12月24日报道，Gemini 正逐步开放从其他 AI 助手迁入聊天记录与记忆：用户在设置中可复制官方提示词，让旧助手生成偏好摘要后回填为 Gemini 记忆；也可上传原平台导出的原始 .zip，单包上限5GB，导入后按批次显示在左侧 Chats 菜单，可整批删除，重复上传会覆盖旧记录。该功能仅迁移对话文本，不含附件、项目文件与生成图片，仅限18岁以上个人账号，欧洲经济区、瑞士和英国暂不支持；导入内容会进入 Gemini Activity 并可能用于模型训练，需另行关闭训练开关。【值得关注】以5GB级迁移降低换用门槛，是 Gemini 争夺存量用户的直接手段，但地区与数据用途限制可能削弱吸引力。",
+    "summaryFull": "Yahoo Tech 12月24日报道，Gemini 正逐步开放从其他 AI 助手迁入聊天记录与记忆：用户在设置中可复制官方提示词，让旧助手生成偏好摘要后回填为 Gemini 记忆；也可上传原平台导出的原始 .zip，单包上限5GB，导入后按批次显示在左侧 Chats 菜单，可整批删除，重复上传会覆盖旧记录。该功能仅迁移对话文本，不含附件、项目文件与生成图片，仅限18岁以上个人账号，欧洲经济区、瑞士和英国暂不支持；导入内容会进入 Gemini Activity 并可能用于模型训练，需另行关闭训练开关。【值得关注】以5GB级迁移降低换用门槛，是 Gemini 争夺存量用户的直接手段，但地区与数据用途限制可能削弱吸引力。",
+    "sourceName": "Yahoo Tech",
+    "sourceUrl": "https://tech.yahoo.com/ai/gemini/articles/google-wants-chatgpt-loyalty-gemini-182017594.html",
+    "publishedAt": "2026-12-24T18:20:17.000Z"
+  },
+  {
+    "title": "Pyl.Tech 接入 Gemini 代理：三周护住约6%项目利润率",
+    "summary": "ChannelLife Australia 报道，Google Cloud 合作伙伴 Pyl.Tech 将 Gemini 代理接入项目交付与财务系统，首三周护住约6%的项目利润率。代理经 Cloud Run 的 MCP 服务器连接 HubSpot、ERP、BigQuery、Google Workspace 等20多个数据源，每周核对工时、人员与休假，并从 Gmail、Chat、Meet 识别范围变更与阻塞；财务计算交由 BigQuery 语义层和 Python，账单包仍须人工审批。部分基建项目还接入 Antigravity 生成演示材料。【值得关注】其价值不在替代财务，而在跨系统提前发现利润漏损，人机分工与审计边界是落地关键。",
+    "summaryFull": "ChannelLife Australia 报道，Google Cloud 合作伙伴 Pyl.Tech 将 Gemini 代理接入项目交付与财务系统，首三周护住约6%的项目利润率。代理经 Cloud Run 的 MCP 服务器连接 HubSpot、ERP、BigQuery、Google Workspace 等20多个数据源，每周核对工时、人员与休假，并从 Gmail、Chat、Meet 识别范围变更与阻塞；财务计算交由 BigQuery 语义层和 Python，账单包仍须人工审批。部分基建项目还接入 Antigravity 生成演示材料。【值得关注】其价值不在替代财务，而在跨系统提前发现利润漏损，人机分工与审计边界是落地关键。",
+    "sourceName": "ChannelLife Australia",
+    "sourceUrl": "https://channellife.com.au/story/pyl-tech-says-gemini-agent-saves-6-of-project-margin",
+    "publishedAt": "2026-12-24T16:30:00.000Z"
+  }
+]

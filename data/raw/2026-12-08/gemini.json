@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌云：Gemini 4 Hydrogen/Neon 企业智能体请求超 75% 开启工具",
+    "summary": "12 月 8 日谷歌云博客称，Gemini 4 Hydrogen 与 Neon 上线后企业智能体上生产的规模达到 Gemini 3 Pro 的两倍多：超 75% 请求启用了工具调用，Neon 每个任务成本比头部竞品低约 50%~80%，Hydrogen 完成任务比 Gemini 3.8 Flash 快 2.5 倍。安全场景 Neon 在 SEC-bench Pro 得 90.5%、CWE-bench v2 得 70.7%；Latitude 的 Voyage 评测中 Hydrogen 通过率 72.6%，高于现有模型的 55.7%。【值得关注】企业采购看的是工具调用密度与单任务成本，竞争正从跑分转向 Agent 工作流的性价比。",
+    "summaryFull": "12 月 8 日谷歌云博客称，Gemini 4 Hydrogen 与 Neon 上线后企业智能体上生产的规模达到 Gemini 3 Pro 的两倍多：超 75% 请求启用了工具调用，Neon 每个任务成本比头部竞品低约 50%~80%，Hydrogen 完成任务比 Gemini 3.8 Flash 快 2.5 倍。安全场景 Neon 在 SEC-bench Pro 得 90.5%、CWE-bench v2 得 70.7%；Latitude 的 Voyage 评测中 Hydrogen 通过率 72.6%，高于现有模型的 55.7%。【值得关注】企业采购看的是工具调用密度与单任务成本，竞争正从跑分转向 Agent 工作流的性价比。",
+    "sourceName": "Google Cloud 博客",
+    "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
+    "publishedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "title": "Arena 第 49 周榜：Gemini 4 Carbon High 1527 分蝉联榜首，前三全由谷歌包揽",
+    "summary": "12 月 7 日 IT之家报道，Arena 第 49 周（11-30 至 12-06）大模型周榜出炉：综合榜前三仍由谷歌包揽，Gemini 4 Carbon (High) 以 1527 分蝉联第一、Gemini 4 Argon (High) 1520 分第二、Gemini 4 Neon (xHigh) 1512 分与 Meta Muse Wonder 并列第三，前十排名与上周完全一致。但前端开发榜榜首被 Claude Opus 5.5 (Max) 以 1818 分夺走，Gemini 4 Carbon 与 Neon 均以 1759 分退至第 6、第 7。【值得关注】主观偏好榜稳步领先、工程开发榜却掉队，谷歌短板正暴露在真实编码场景。",
+    "summaryFull": "12 月 7 日 IT之家报道，Arena 第 49 周（11-30 至 12-06）大模型周榜出炉：综合榜前三仍由谷歌包揽，Gemini 4 Carbon (High) 以 1527 分蝉联第一、Gemini 4 Argon (High) 1520 分第二、Gemini 4 Neon (xHigh) 1512 分与 Meta Muse Wonder 并列第三，前十排名与上周完全一致。但前端开发榜榜首被 Claude Opus 5.5 (Max) 以 1818 分夺走，Gemini 4 Carbon 与 Neon 均以 1759 分退至第 6、第 7。【值得关注】主观偏好榜稳步领先、工程开发榜却掉队，谷歌短板正暴露在真实编码场景。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://m.ithome.com/html/1038082.htm",
+    "publishedAt": "2026-12-07T08:01:00.000Z"
+  },
+  {
+    "title": "影视飓风联合五校发布 log 曲线盲测：13 款模型最高 25.9%，Gemini 4 Carbon 居首",
+    "summary": "12 月 7 日都市快报橙柿互动报道，影视飓风联合中国科学院大学、南洋理工大学、上海交大、复旦、南大发布 MediaStormBench：用 330 段实拍素材（覆盖 20 台相机、12 种官方 log 曲线，抹掉元数据）考模型能否只凭画面判断 log 曲线。首轮 11 款模型准确率仅 6%~20%，Gemini 4 Carbon 以 25.9% 居首，领先第二名 Gemini 3.8 Flash 近 6 个百分点，Kimi K3.1 Pro 19.6%、Qwen4-Max 19.2%；13 款模型中有 7 款低于 16.4% 的盲猜基线。【值得关注】通用视觉能力不等于专业影像可用，垂直场景基准正在成为新的能力分水岭。",
+    "summaryFull": "12 月 7 日都市快报橙柿互动报道，影视飓风联合中国科学院大学、南洋理工大学、上海交大、复旦、南大发布 MediaStormBench：用 330 段实拍素材（覆盖 20 台相机、12 种官方 log 曲线，抹掉元数据）考模型能否只凭画面判断 log 曲线。首轮 11 款模型准确率仅 6%~20%，Gemini 4 Carbon 以 25.9% 居首，领先第二名 Gemini 3.8 Flash 近 6 个百分点，Kimi K3.1 Pro 19.6%、Qwen4-Max 19.2%；13 款模型中有 7 款低于 16.4% 的盲猜基线。【值得关注】通用视觉能力不等于专业影像可用，垂直场景基准正在成为新的能力分水岭。",
+    "sourceName": "橙柿互动",
+    "sourceUrl": "https://www.163.com/dy/article/LDIUCM08051492LM.html",
+    "publishedAt": "2026-12-07T13:10:00.000Z"
+  },
+  {
+    "title": "Gemini 4 Neon 带动 Gemini App 使用量创新高，AI Ultra 付费订阅翻倍",
+    "summary": "12 月 7 日 DigitalToday 报道，谷歌 CEO 皮查伊称 Gemini 4 Neon 上线两周后，Gemini App 使用量创历史新高，Neon 在 API 上累计处理 Token 突破 100 万亿、速度比此前模型快 50%；月费 100 美元的 Google AI Ultra 付费订阅数增长一倍以上，Antigravity 日活用户增长超 60%。Gemini 4 Neon 也已进入 Google 搜索的 AI 模式，Gemini Tasks 免费能力向全球扩展。【值得关注】模型热度正沿搜索入口和订阅体系传导，谷歌用它把一次性尝鲜转成付费留存。",
+    "summaryFull": "12 月 7 日 DigitalToday 报道，谷歌 CEO 皮查伊称 Gemini 4 Neon 上线两周后，Gemini App 使用量创历史新高，Neon 在 API 上累计处理 Token 突破 100 万亿、速度比此前模型快 50%；月费 100 美元的 Google AI Ultra 付费订阅数增长一倍以上，Antigravity 日活用户增长超 60%。Gemini 4 Neon 也已进入 Google 搜索的 AI 模式，Gemini Tasks 免费能力向全球扩展。【值得关注】模型热度正沿搜索入口和订阅体系传导，谷歌用它把一次性尝鲜转成付费留存。",
+    "sourceName": "DigitalToday",
+    "sourceUrl": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720990",
+    "publishedAt": "2026-12-07T01:41:00.000Z"
+  }
+]

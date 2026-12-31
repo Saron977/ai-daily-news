@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Cursor 云端智能体默认多人协作：Slack/Teams 里 @Build 即可接力",
+    "summary": "12 月 7 日，Cursor 更新云端智能体，默认支持多人协作与引导：在 Slack、Microsoft Teams、Linear、GitHub、Jira 等共享界面的频道、讨论串、epic 或 PR 中 @Build，团队成员可补充上下文，也可在智能体执行过程中实时引导。智能体以团队服务账号运行，并按当前引导者的身份鉴权、创建 PR、署名与计费，个人密钥和文件不会挂到云端虚拟机；多人协作智能体也不再加载个人密钥、文件与技能，相关流程需迁到团队级或环境级配置，部分个人环境中会回退为个人账户运行。【值得关注】按引导人计费与署名让多人接力的成本归属更细，但团队要先理清共享后续提问与权限边界。",
+    "sourceName": "Cursor 官方更新日志",
+    "sourceUrl": "https://cursor.com/cn/changelog/multiplayer-slack",
+    "publishedAt": "2026-12-07T01:00:00.000Z",
+    "summaryFull": "12 月 7 日，Cursor 更新云端智能体，默认支持多人协作与引导：在 Slack、Microsoft Teams、Linear、GitHub、Jira 等共享界面的频道、讨论串、epic 或 PR 中 @Build，团队成员可补充上下文，也可在智能体执行过程中实时引导。智能体以团队服务账号运行，并按当前引导者的身份鉴权、创建 PR、署名与计费，个人密钥和文件不会挂到云端虚拟机；多人协作智能体也不再加载个人密钥、文件与技能，相关流程需迁到团队级或环境级配置，部分个人环境中会回退为个人账户运行。【值得关注】按引导人计费与署名让多人接力的成本归属更细，但团队要先理清共享后续提问与权限边界。"
+  },
+  {
+    "title": "T3 Code 0.1.14 加入 Labs MCP 网关：登录一次供所有 agent 共用",
+    "summary": "北京时间 12 月 6 日凌晨，T3 Code 发布 0.1.14，新增 MCP 服务器管理（beta）：可在设置中集中管理和导入 MCP 服务器，登录一次后即可在多个 agent 之间共用，不必为每个模型或线程重复配置鉴权。同版本的 Labs 网关把 T3 已登录的 MCP 服务器分发给每个 agent；该客户端以 MIT 许可开源，支持多家模型与多条 agent 线程共用同一套工具连接。【值得关注】MCP 鉴权从逐 agent 配置变为账号级共享，团队上线前需先划清共享凭据的权限边界与撤销路径。",
+    "sourceName": "T3 Code 官方发布说明",
+    "sourceUrl": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.14",
+    "publishedAt": "2026-12-05T20:33:00.000Z",
+    "summaryFull": "北京时间 12 月 6 日凌晨，T3 Code 发布 0.1.14，新增 MCP 服务器管理（beta）：可在设置中集中管理和导入 MCP 服务器，登录一次后即可在多个 agent 之间共用，不必为每个模型或线程重复配置鉴权。同版本的 Labs 网关把 T3 已登录的 MCP 服务器分发给每个 agent；该客户端以 MIT 许可开源，支持多家模型与多条 agent 线程共用同一套工具连接。【值得关注】MCP 鉴权从逐 agent 配置变为账号级共享，团队上线前需先划清共享凭据的权限边界与撤销路径。"
+  },
+  {
+    "title": "Mistral 把 Le Chat 重构为编程代理 Vibe：Pro 每月 14.99 美元",
+    "summary": "12 月 5 日，Mistral 把消费级助手 Le Chat 重构为编程代理 Vibe，原有对话、设置与套餐继续沿用；免费档之外，Pro 每月 14.99 美元、Team 每用户每月 24.99 美元（不含税）。Vibe 可连接 100 多个工具，编码通过终端、受支持的编辑器与远程 agent 完成；企业版可部署在本地、私有云或 Mistral Cloud 并保留数据驻留，企业还可用 Mistral Forge 做微调。【值得关注】聊天入口被改造成编码代理后，卖点转向工具覆盖与企业部署，选型应实测大代码库上的长任务完成率与套餐额度。",
+    "sourceName": "Tech & Business",
+    "sourceUrl": "https://techandbusiness.org/newswire/k4KQi2jShtKBdCLsyRUDPq",
+    "publishedAt": "2026-12-05T15:38:00.000Z",
+    "summaryFull": "12 月 5 日，Mistral 把消费级助手 Le Chat 重构为编程代理 Vibe，原有对话、设置与套餐继续沿用；免费档之外，Pro 每月 14.99 美元、Team 每用户每月 24.99 美元（不含税）。Vibe 可连接 100 多个工具，编码通过终端、受支持的编辑器与远程 agent 完成；企业版可部署在本地、私有云或 Mistral Cloud 并保留数据驻留，企业还可用 Mistral Forge 做微调。【值得关注】聊天入口被改造成编码代理后，卖点转向工具覆盖与企业部署，选型应实测大代码库上的长任务完成率与套餐额度。"
+  },
+  {
+    "title": "Figma 上线官方 MCP 教程仓库：设计变量可被 Cursor/Claude Code 调用",
+    "summary": "12 月 6 日，Figma 上线官方 MCP 教程仓库，演示把 Figma MCP 服务器接入 Cursor、Claude Code、VS Code 与 Gemini CLI。指南把组件引用、设计变量、图层名与自动布局规则暴露给 agent，工具含 get_design_context、get_screenshot 等；接入走官方托管端点 mcp.figma.com/mcp，桌面版本地只读服务 127.0.0.1:3845/mcp 限 Dev 或 Full 席位。【值得关注】设计变量与图层名变成可调用清单后，前端验收可写成必须使用某个变量，但设计文件也从静态交付物变成需权限与版本管理的活体依赖。",
+    "sourceName": "Figma 官方 MCP 指南仓库",
+    "sourceUrl": "https://github.com/figma/mcp-server-guide",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "summaryFull": "12 月 6 日，Figma 上线官方 MCP 教程仓库，演示把 Figma MCP 服务器接入 Cursor、Claude Code、VS Code 与 Gemini CLI。指南把组件引用、设计变量、图层名与自动布局规则暴露给 agent，工具含 get_design_context、get_screenshot 等；接入走官方托管端点 mcp.figma.com/mcp，桌面版本地只读服务 127.0.0.1:3845/mcp 限 Dev 或 Full 席位。【值得关注】设计变量与图层名变成可调用清单后，前端验收可写成必须使用某个变量，但设计文件也从静态交付物变成需权限与版本管理的活体依赖。"
+  }
+]

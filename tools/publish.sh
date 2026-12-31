@@ -17,7 +17,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 DATE="${1:-$(date +%F)}"
 VERSION="${VERSION:-v0.1.0}"
-REPORT="AI新闻速览_${DATE}.html"
+REPORT="$(python3 tools/newspipe.py path --date "$DATE")"
 DATA="data/${DATE}.json"
 
 command -v gh >/dev/null || { echo "✗ 未找到 gh CLI，请先 brew install gh && gh auth login"; exit 1; }
@@ -30,8 +30,10 @@ if [ ! -f "$DATA" ]; then
 fi
 
 # ---------- 1/3 生成（校验不通过会在此中止） ----------
+# finalize.py 幂等：有 _parts 就合并后渲染，没有就直接渲染已审校的 data/<date>.json。
+# --links 会在出刊前并发探活来源链接（约 3 秒）。
 echo "▶ 1/3 生成报告"
-tools/daily.sh "$DATE"
+python3 tools/finalize.py --date "$DATE" --links
 
 # ---------- 2/3 提交 ----------
 echo
@@ -49,14 +51,23 @@ fi
 # 注意：必须带 core.quotePath=false —— git 默认把非 ASCII 文件名转义成 "AI\346\226\260..."，
 # 不带这个参数直接 grep 中文会匹配不到，护栏会形同虚设。
 DELETED_REPORTS="$(git -c core.quotePath=false diff --cached --name-only --diff-filter=D \
-  | grep '^AI新闻速览_' || true)"
+  | grep 'AI新闻速览_' || true)"
 if [ -n "$DELETED_REPORTS" ]; then
-  echo "  ✗ 本期将删除已入库的报告文件，已中止提交："
-  echo "$DELETED_REPORTS" | sed 's/^/      /'
-  echo "  这通常意味着工作区被外部清理或误删。如属误删，先执行 git restore . 还原；"
-  echo "  如确需删除，请手动 git rm 并单独提交。"
-  git reset -q
-  exit 1
+  # 移动（archive 归位）不算删除：只有「同名报告在本次提交里没有重新出现」才是真删。
+  ADDED_REPORTS="$(git -c core.quotePath=false diff --cached --name-only --diff-filter=A \
+    | grep 'AI新闻速览_' || true)"
+  LOST="$(comm -23 \
+    <(printf '%s\n' "$DELETED_REPORTS" | xargs -n1 basename | sort -u) \
+    <(printf '%s\n' "${ADDED_REPORTS:-}" | grep . | xargs -n1 basename | sort -u || true))"
+  if [ -n "$LOST" ]; then
+    echo "  ✗ 本期将删除已入库的报告文件，已中止提交："
+    echo "$LOST" | sed 's/^/      /'
+    echo "  这通常意味着工作区被外部清理或误删。如属误删，先执行 git restore . 还原；"
+    echo "  如确需删除，请手动 git rm 并单独提交。"
+    git reset -q
+    exit 1
+  fi
+  echo "  ✓ 检测到报告目录调整（移动而非删除），放行"
 fi
 
 # 判断是否只有「生成时间戳」在变（渲染必然刷新 BUILD 常量与页脚时间）

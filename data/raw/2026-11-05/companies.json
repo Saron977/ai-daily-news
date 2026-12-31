@@ -1,0 +1,62 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 首签内容授权：付费买美联社数据，选举夜 Claude 实时引用",
+      "summary": "Adweek 11 月 5 日报道，Anthropic 在中期选举前与美联社达成内容与数据授权协议，首次向数字新闻出版商付费购买内容。11 月 3 日选举夜，用户在 Claude 里询问最新民调与计票时，可得到由美联社提供并标注来源的即时信息；双方未披露金额、期限等细节。此前 OpenAI 已签下十余份同类协议，而 Anthropic 长期以合理使用为由拒绝做内容授权。【值得关注】实时选举数据这类高价值内容无法靠抓取公开网页获得，IPO 前补上授权既降低诉讼风险，也补上了 Claude 在时效性上的短板；对出版商来说，第二家巨头开始付费，议价空间随之变大。",
+      "summaryFull": "Adweek 11 月 5 日报道，Anthropic 在中期选举前与美联社达成内容与数据授权协议，首次向数字新闻出版商付费购买内容。11 月 3 日选举夜，用户在 Claude 里询问最新民调与计票时，可得到由美联社提供并标注来源的即时信息；双方未披露金额、期限等细节。此前 OpenAI 已签下十余份同类协议，而 Anthropic 长期以合理使用为由拒绝做内容授权。【值得关注】实时选举数据这类高价值内容无法靠抓取公开网页获得，IPO 前补上授权既降低诉讼风险，也补上了 Claude 在时效性上的短板；对出版商来说，第二家巨头开始付费，议价空间随之变大。",
+      "sourceName": "Adweek",
+      "sourceUrl": "https://www.adweek.com/media/anthropic-licensing-deal-ap-election/",
+      "publishedAt": "2026-11-05T00:00:00.000Z"
+    },
+    {
+      "title": "谷歌为 Anthropic 肯塔基 190 亿美元租约兜底：401MW、20 年期",
+      "summary": "TeraWulf 11 月 4 日披露，谷歌已签署三份信用支持协议，为肯塔基州 Hawesville 的 Justified 数据中心支撑 Anthropic 约 190 亿美元租约承诺的债务融资提供担保。三份租约均 20 年期，覆盖三栋楼、约 401 兆瓦关键 IT 负载；同日 TeraWulf 与 Fluor 签署三栋楼的 EPC 总包，按里程碑从 2027 年底起分阶段交付至 2028 年二季度。担保不覆盖建设，需每份租约最后一间机房投运后才生效。【值得关注】谷歌用 AA+ 信用为租约增信，等于把 Anthropic 的对手方风险部分揽到自己账上，也让巨额算力承诺更容易转成低成本债务——供应商兜底正成为 AI 基建的隐性杠杆。",
+      "summaryFull": "TeraWulf 11 月 4 日披露，谷歌已签署三份信用支持协议，为肯塔基州 Hawesville 的 Justified 数据中心支撑 Anthropic 约 190 亿美元租约承诺的债务融资提供担保。三份租约均 20 年期，覆盖三栋楼、约 401 兆瓦关键 IT 负载；同日 TeraWulf 与 Fluor 签署三栋楼的 EPC 总包，按里程碑从 2027 年底起分阶段交付至 2028 年二季度。担保不覆盖建设，需每份租约最后一间机房投运后才生效。【值得关注】谷歌用 AA+ 信用为租约增信，等于把 Anthropic 的对手方风险部分揽到自己账上，也让巨额算力承诺更容易转成低成本债务——供应商兜底正成为 AI 基建的隐性杠杆。",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/google-backstops-terawulf-8217-19-141248889.html",
+      "publishedAt": "2026-11-04T14:12:00.000Z"
+    },
+    {
+      "title": "Claude Marketplace 扩至 25+ 伙伴：企业承诺额可直接买第三方 agent",
+      "summary": "Anthropic 11 月 4 日宣布 Claude Marketplace 新增一批 agent 与产品，合作伙伴超过 25 家，覆盖安全（Chainguard、Checkmarx、Cyera、Rubrik、Tanium）、开发者基础设施（Datadog、Netlify）、创意（Runway、Webflow、AirOps）与生产力（Asana、monday、Zoom）。符合条件的企业客户可将已承诺的 Anthropic 支出的一部分用于这些第三方产品，让一份承诺同时采购 Claude 与伙伴工具。【值得关注】把第三方采购装进自家承诺额度，是用预算锁定换生态粘性：企业采购更省事，但也更容易被单一供应商绑定，续约时的谈判筹码会变少。",
+      "summaryFull": "Anthropic 11 月 4 日宣布 Claude Marketplace 新增一批 agent 与产品，合作伙伴超过 25 家，覆盖安全（Chainguard、Checkmarx、Cyera、Rubrik、Tanium）、开发者基础设施（Datadog、Netlify）、创意（Runway、Webflow、AirOps）与生产力（Asana、monday、Zoom）。符合条件的企业客户可将已承诺的 Anthropic 支出的一部分用于这些第三方产品，让一份承诺同时采购 Claude 与伙伴工具。【值得关注】把第三方采购装进自家承诺额度，是用预算锁定换生态粘性：企业采购更省事，但也更容易被单一供应商绑定，续约时的谈判筹码会变少。",
+      "sourceName": "Anthropic 官方博客",
+      "sourceUrl": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+      "publishedAt": "2026-11-04T14:00:00.000Z"
+    },
+    {
+      "title": "Anthropic 日本 IPO 最多募 35 亿美元：瑞穗、乐天、SBI 承销",
+      "summary": "共同社 11 月 4 日报道，Anthropic 11 月 2 日表示将在日本 IPO 中最多募资 35 亿美元，市场相关人士预计创下海外企业在日 IPO 募资纪录。在日发行股数等细节将在今后敲定，个人投资者可通过瑞穗证券、乐天证券、SBI 证券等渠道认购。公司 10 月下旬递交招股书，力争 11 月中旬上市；包括美国以外市场在内，全球募资总额可能超过 1000 亿美元，高于 6 月上市的 SpaceX。【值得关注】把日本单独做成 35 亿美元档，说明这轮 IPO 在散户端下了重注；这也是观察「高估值靠海外散户承接」的样本，一旦定价后破发，海外零售渠道的反馈会比机构更快。",
+      "summaryFull": "共同社 11 月 4 日报道，Anthropic 11 月 2 日表示将在日本 IPO 中最多募资 35 亿美元，市场相关人士预计创下海外企业在日 IPO 募资纪录。在日发行股数等细节将在今后敲定，个人投资者可通过瑞穗证券、乐天证券、SBI 证券等渠道认购。公司 10 月下旬递交招股书，力争 11 月中旬上市；包括美国以外市场在内，全球募资总额可能超过 1000 亿美元，高于 6 月上市的 SpaceX。【值得关注】把日本单独做成 35 亿美元档，说明这轮 IPO 在散户端下了重注；这也是观察「高估值靠海外散户承接」的样本，一旦定价后破发，海外零售渠道的反馈会比机构更快。",
+      "sourceName": "共同社",
+      "sourceUrl": "https://china.kyodonews.net/articles/-/17794",
+      "publishedAt": "2026-11-04T00:00:00.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "ChatGPT 上线 Images 2.6：出图快 50%，可直出循环 GIF",
+      "summary": "OpenAI 11 月 4 日发布图像模型 Images 2.6，ChatGPT、Codex 与 API 全量可用，覆盖所有订阅档及桌面、移动与网页端。新模型出图速度提升 50%，能把手绘草图或提示词直接做成循环 GIF，可调播放速度、逐帧修改；ChatGPT 另上线「保存参考图」，之后用 @ 引用即可复用同一形象。API 提供 GPT-Image-2.6 Flare 与 Sunburst 两档，低质量下 Flare 最快 6 秒出图。OpenAI 称每周生成图片已达 40 亿张、日均超 5 亿张。【值得关注】GIF 加「参考图复用」把一次性生成变成可复用的品牌素材，ChatGPT 正在吞掉轻量设计工具的入口。",
+      "summaryFull": "OpenAI 11 月 4 日发布图像模型 Images 2.6，ChatGPT、Codex 与 API 全量可用，覆盖所有订阅档及桌面、移动与网页端。新模型出图速度提升 50%，能把手绘草图或提示词直接做成循环 GIF，可调播放速度、逐帧修改；ChatGPT 另上线「保存参考图」，之后用 @ 引用即可复用同一形象。API 提供 GPT-Image-2.6 Flare 与 Sunburst 两档，低质量下 Flare 最快 6 秒出图。OpenAI 称每周生成图片已达 40 亿张、日均超 5 亿张。【值得关注】GIF 加「参考图复用」把一次性生成变成可复用的品牌素材，ChatGPT 正在吞掉轻量设计工具的入口。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
+      "publishedAt": "2026-11-04T18:00:00.000Z"
+    },
+    {
+      "title": "OpenAI 用 AI 挖出 Linux 内核 948 个提权漏洞，单枚成本 1279 美元",
+      "summary": "OpenAI 11 月 4 日披露一次 Linux 内核自动化漏洞研究：筛出 5034 个审计目标，12 小时产出 2308 个去重候选，隔离环境 30 小时复现 1724 个（74.7%），最终生成 291 个信息泄露 PoC 与 1169 个本地提权利用，去重后认定 948 个不同提权漏洞。总 API 成本 121.34 万美元，折合每个提权利用约 1279 美元，7 月用 GPT-5.6 Sol 同类扫描只拿到 166 个。目前 61 个已在上游修复、43 个获暂存补丁。【值得关注】内核加固三个月后新型提权数量仍增 5 倍以上，说明决定成败的是模型本身而非编排技巧；开源维护者的响应速度会先成为瓶颈。",
+      "summaryFull": "OpenAI 11 月 4 日披露一次 Linux 内核自动化漏洞研究：筛出 5034 个审计目标，12 小时产出 2308 个去重候选，隔离环境 30 小时复现 1724 个（74.7%），最终生成 291 个信息泄露 PoC 与 1169 个本地提权利用，去重后认定 948 个不同提权漏洞。总 API 成本 121.34 万美元，折合每个提权利用约 1279 美元，7 月用 GPT-5.6 Sol 同类扫描只拿到 166 个。目前 61 个已在上游修复、43 个获暂存补丁。【值得关注】内核加固三个月后新型提权数量仍增 5 倍以上，说明决定成败的是模型本身而非编排技巧；开源维护者的响应速度会先成为瓶颈。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/022/476.htm",
+      "publishedAt": "2026-11-04T22:51:59.000Z"
+    },
+    {
+      "title": "OpenAI 或周五连发三款模型：Astra、Sol 与网安专用版",
+      "summary": "据《The Information》当地时间 11 月 4 日报道，OpenAI 最快可能在周五（11 月 6 日）发布新一代 Astra、Sol 系列模型，以及一款面向网络安全的专用模型。报道没有给出型号编号、定价、上下文窗口或基准成绩，也未确认首发走 API、ChatGPT 还是 Codex。此前已有用户在 Codex 用量统计里发现 gpt-6.2-astra 标识，而产品选择器仍显示 GPT-6 Astra。【值得关注】若周五兑现，这会是 OpenAI 在 Gemini 与 Claude 双线挤压下的高频迭代；把 Cyber 模型单独成线，也意味着安全能力正从研究展示变成可售卖的产品品类。",
+      "summaryFull": "据《The Information》当地时间 11 月 4 日报道，OpenAI 最快可能在周五（11 月 6 日）发布新一代 Astra、Sol 系列模型，以及一款面向网络安全的专用模型。报道没有给出型号编号、定价、上下文窗口或基准成绩，也未确认首发走 API、ChatGPT 还是 Codex。此前已有用户在 Codex 用量统计里发现 gpt-6.2-astra 标识，而产品选择器仍显示 GPT-6 Astra。【值得关注】若周五兑现，这会是 OpenAI 在 Gemini 与 Claude 双线挤压下的高频迭代；把 Cyber 模型单独成线，也意味着安全能力正从研究展示变成可售卖的产品品类。",
+      "sourceName": "凤凰网科技",
+      "sourceUrl": "https://news.qq.com/rain/a/20261105A03W4U00",
+      "publishedAt": "2026-11-05T01:14:06.000Z"
+    }
+  ]
+}

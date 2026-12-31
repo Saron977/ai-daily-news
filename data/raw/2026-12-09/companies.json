@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 即日起禁止用 Claude 破解密码学，覆盖 Opus 5.5 等三款模型",
+      "summary": "12 月 8 日，Anthropic 更新使用政策，即日起禁止用户利用 Claude 开发新的或改进的密码破解方法，涵盖攻击现行标准算法、后量子替代方案及安全通信协议设计；限制已覆盖 Opus 5.5、Fable 5.2、Mythos 5.2 三款模型，连网络安全验证计划（CVP）的认证安全研究员也不豁免。公司称可能误伤部分与密码学交叉的数学研究，但仍允许教授公开密码学、在应用中实现加密与修复代码缺陷。【值得关注】这是前沿实验室首次把「模型数学能力加速」的担忧写成可执行的商用红线，在安全叙事与商业可用性之间划出第一条明账。",
+      "summaryFull": "12 月 8 日，Anthropic 更新使用政策，即日起禁止用户利用 Claude 开发新的或改进的密码破解方法，涵盖攻击现行标准算法、后量子替代方案及安全通信协议设计；限制已覆盖 Opus 5.5、Fable 5.2、Mythos 5.2 三款模型，连网络安全验证计划（CVP）的认证安全研究员也不豁免。公司称可能误伤部分与密码学交叉的数学研究，但仍允许教授公开密码学、在应用中实现加密与修复代码缺陷。【值得关注】这是前沿实验室首次把「模型数学能力加速」的担忧写成可执行的商用红线，在安全叙事与商业可用性之间划出第一条明账。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "publishedAt": "2026-12-08T19:45:07.000Z"
+    },
+    {
+      "title": "五州财政官致信纳斯达克与富时罗素，要求推迟纳入 Anthropic",
+      "summary": "12 月 8 日中新经纬援引路透社报道，五个民主党执政州的财政部长与一名审计长于本周一致信纳斯达克与富时罗素，要求推迟本月将 Anthropic 纳入指数，因 SpaceX 今夏 IPO 后被快速纳入指数引发剧烈波动；纽约市审计长 Mark Levine 也在致 FTSE Russell 的信上签名。富时罗素定于 12 月 11 日收盘后纳入，纳斯达克计划 12 月 21 日开盘前纳入纳斯达克 100。Anthropic 11 月 19 日 IPO 募资 813 亿美元，估值 1.5 万亿美元。【值得关注】巨型 IPO 的「快速纳入」通道第一次被州级财政官员公开挑战，若指数公司让步，被动资金的增量买盘将推迟，估值支撑需要重算。",
+      "summaryFull": "12 月 8 日中新经纬援引路透社报道，五个民主党执政州的财政部长与一名审计长于本周一致信纳斯达克与富时罗素，要求推迟本月将 Anthropic 纳入指数，因 SpaceX 今夏 IPO 后被快速纳入指数引发剧烈波动；纽约市审计长 Mark Levine 也在致 FTSE Russell 的信上签名。富时罗素定于 12 月 11 日收盘后纳入，纳斯达克计划 12 月 21 日开盘前纳入纳斯达克 100。Anthropic 11 月 19 日 IPO 募资 813 亿美元，估值 1.5 万亿美元。【值得关注】巨型 IPO 的「快速纳入」通道第一次被州级财政官员公开挑战，若指数公司让步，被动资金的增量买盘将推迟，估值支撑需要重算。",
+      "sourceName": "中新经纬",
+      "sourceUrl": "https://news.qq.com/rain/a/20261208A0F8Z000",
+      "publishedAt": "2026-12-08T13:56:51.000Z"
+    },
+    {
+      "title": "Intuit 将 QuickBooks 与会计套件接入 Claude，股价盘中涨 5.3%",
+      "summary": "12 月 8 日，Intuit 宣布与 Anthropic 扩大合作，将 QuickBooks 与 Intuit Accountant Suite 接入 Claude，公司估算因此可触达数百万新客户；INTU 盘中一度涨 5.3%，盘中回落至约 1%。此前 10 月底已开放 beta，Intuit 约 1.2 万名员工每月使用 Claude Code，其中 40% 不在工程部门。Intuit 上月下调 2027 财年营收指引，基本面仍承压。【值得关注】把记账、报税这类高信任、强合规的财务流程直接放进 Claude，等于在企业软件厂商自建 agent 之前先占住财务工作流入口，也给了 Anthropic 一个可对外展示的标杆客户。",
+      "summaryFull": "12 月 8 日，Intuit 宣布与 Anthropic 扩大合作，将 QuickBooks 与 Intuit Accountant Suite 接入 Claude，公司估算因此可触达数百万新客户；INTU 盘中一度涨 5.3%，盘中回落至约 1%。此前 10 月底已开放 beta，Intuit 约 1.2 万名员工每月使用 Claude Code，其中 40% 不在工程部门。Intuit 上月下调 2027 财年营收指引，基本面仍承压。【值得关注】把记账、报税这类高信任、强合规的财务流程直接放进 Claude，等于在企业软件厂商自建 agent 之前先占住财务工作流入口，也给了 Anthropic 一个可对外展示的标杆客户。",
+      "sourceName": "The Motley Fool",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/08/why-intuit-stock-popped-today/",
+      "publishedAt": "2026-12-08T20:27:05.000Z"
+    },
+    {
+      "title": "Anthropic 被曝自研机器人：年薪逾 40 万美元招机器人安全研究员",
+      "summary": "12 月 8 日 Business Insider 报道，Anthropic 一则后被撤的招聘启事显示，公司正为机器人团队招募安全研究员，年薪超过 40 万美元，职责覆盖第三方机器人平台与机械臂、公司「自研机器人」、未来可能承载模型权重的机载算力，以及实验室与设施内的联网设备；启事写道「我们的模型正开始离开数据中心」。BI 询问后 Anthropic 撤下岗位并拒绝置评。此前其机器人工作主要是在现成机器上测试 Claude 控制能力，11 月 IPO 文件把机器人与物理世界列为增长战略。【值得关注】一份被撤的招聘启事坐实了 Anthropic 向自研具身硬件延伸，与 OpenAI 人形机器人计划撞线，也给上市后的增长故事补上硬件线。",
+      "summaryFull": "12 月 8 日 Business Insider 报道，Anthropic 一则后被撤的招聘启事显示，公司正为机器人团队招募安全研究员，年薪超过 40 万美元，职责覆盖第三方机器人平台与机械臂、公司「自研机器人」、未来可能承载模型权重的机载算力，以及实验室与设施内的联网设备；启事写道「我们的模型正开始离开数据中心」。BI 询问后 Anthropic 撤下岗位并拒绝置评。此前其机器人工作主要是在现成机器上测试 Claude 控制能力，11 月 IPO 文件把机器人与物理世界列为增长战略。【值得关注】一份被撤的招聘启事坐实了 Anthropic 向自研具身硬件延伸，与 OpenAI 人形机器人计划撞线，也给上市后的增长故事补上硬件线。",
+      "sourceName": "Business Insider",
+      "sourceUrl": "https://www.businessinsider.com/anthropic-is-building-robots-in-house-deleted-job-posting-reveals-2026-12",
+      "publishedAt": "2026-12-08T23:40:37.135Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 状态页：ChatGPT 对话错误率升高，16 个服务组件受影响",
+      "summary": "12 月 8 日，OpenAI 官方状态页通报 ChatGPT 对话功能错误率升高，受影响组件多达 16 个，覆盖对话、登录与 ChatGPT Work 等模块，公司称已响应并正在部署缓解措施。第三方监测网站 Downdetector 显示，截至美东时间 01:35，用户上报的 OpenAI 服务故障已超过 2800 起，说明异常波及面较广。【值得关注】对话、登录与 Work 三条核心链路同时异常，问题更可能出在共享的鉴权或会话层而非单一模型服务；依赖 ChatGPT 办公的团队应把状态页纳入值班告警，而不是等用户报障。",
+      "sourceName": "财联社",
+      "sourceUrl": "http://www.ahradio.com.cn/kejinews/636534.html",
+      "publishedAt": "2026-12-08T07:25:00.000Z",
+      "summaryFull": "12 月 8 日，OpenAI 官方状态页通报 ChatGPT 对话功能错误率升高，受影响组件多达 16 个，覆盖对话、登录与 ChatGPT Work 等模块，公司称已响应并正在部署缓解措施。第三方监测网站 Downdetector 显示，截至美东时间 01:35，用户上报的 OpenAI 服务故障已超过 2800 起，说明异常波及面较广。【值得关注】对话、登录与 Work 三条核心链路同时异常，问题更可能出在共享的鉴权或会话层而非单一模型服务；依赖 ChatGPT 办公的团队应把状态页纳入值班告警，而不是等用户报障。"
+    },
+    {
+      "title": "英国首相伯纳姆与 Altman 通话：讨论 AI 安全国际协议与更紧密协同",
+      "summary": "12 月 8 日，英国政府通报，首相安迪·伯纳姆与 OpenAI CEO 山姆·奥特曼通话，讨论就 AI 安全保障达成国际协议的必要性，以及通过更紧密合作管理技术风险。伯纳姆办公室称，双方一致认为需要保持密切协同，在释放 AI 增长潜力、改善公共服务的同时管控风险；OpenAI 表示奥特曼重申安全应始终为 AI 发展设定节奏，人类必须保持控制权。【值得关注】英国把「国际协议」作为对美 AI 企业沟通的主轴，是在美欧监管分歧之间抢占协调者位置；对 OpenAI 而言，这也是一次为 IPO 前修复监管叙事的低成本外交。",
+      "sourceName": "路透社",
+      "sourceUrl": "https://www.channelnewsasia.com/business/uk-pm-burnham-and-openais-altman-discuss-international-ai-safeguards-6639841",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summaryFull": "12 月 8 日，英国政府通报，首相安迪·伯纳姆与 OpenAI CEO 山姆·奥特曼通话，讨论就 AI 安全保障达成国际协议的必要性，以及通过更紧密合作管理技术风险。伯纳姆办公室称，双方一致认为需要保持密切协同，在释放 AI 增长潜力、改善公共服务的同时管控风险；OpenAI 表示奥特曼重申安全应始终为 AI 发展设定节奏，人类必须保持控制权。【值得关注】英国把「国际协议」作为对美 AI 企业沟通的主轴，是在美欧监管分歧之间抢占协调者位置；对 OpenAI 而言，这也是一次为 IPO 前修复监管叙事的低成本外交。"
+    },
+    {
+      "title": "美法官驳回 OpenAI 密封申请，要求公开含聊天记录引文的未删节文件",
+      "summary": "12 月 8 日，美国地区法官 Corley 驳回 OpenAI 密封 ChatGPT 聊天记录的申请，命令原告在公开案卷中提交未经删节的修正起诉书与反对意见书，其中包含大量聊天记录引文。裁定同时给各方自 12 月 3 日起七天时间讨论对完整聊天日志的删节，并须在十四天内提交列明各自密封立场的动议。案件源于 2026 年 2 月不列颠哥伦比亚省 Tumbler Ridge 枪击事件引发的民事诉讼。【值得关注】法院把「聊天日志默认属于公开司法记录」摆在前面，OpenAI 靠保密动议限制不利材料外流的空间被进一步压缩，这一先例会波及其隐私与 IP 诉讼的整体防守节奏。",
+      "sourceName": "Digital Watch Observatory",
+      "sourceUrl": "https://dig.watch/updates/judge-rejects-openai-bid-to-seal-chatgpt-messages",
+      "publishedAt": "2026-12-08T22:00:00.000Z",
+      "summaryFull": "12 月 8 日，美国地区法官 Corley 驳回 OpenAI 密封 ChatGPT 聊天记录的申请，命令原告在公开案卷中提交未经删节的修正起诉书与反对意见书，其中包含大量聊天记录引文。裁定同时给各方自 12 月 3 日起七天时间讨论对完整聊天日志的删节，并须在十四天内提交列明各自密封立场的动议。案件源于 2026 年 2 月不列颠哥伦比亚省 Tumbler Ridge 枪击事件引发的民事诉讼。【值得关注】法院把「聊天日志默认属于公开司法记录」摆在前面，OpenAI 靠保密动议限制不利材料外流的空间被进一步压缩，这一先例会波及其隐私与 IP 诉讼的整体防守节奏。"
+    },
+    {
+      "title": "ChatGPT 12/8 更新：dot 拥有独立邮箱，可收发任务并在 Pro/Business 全球开放",
+      "summary": "OpenAI 12 月 8 日发布 ChatGPT 更新，dot 现在可以拥有自己的邮箱地址：用户可把邮件线程或附件转发给 dot，或在对话中抄送它并说明要做什么，dot 会回信并把进度发回，无需把个人收件箱接入 ChatGPT，且只响应本人发来的邮件与指令。该功能面向 Pro 与 Business 计划全球推出，Enterprise 在预览期默认关闭。【值得关注】这是把常驻代理从聊天窗口推进到邮件这一通用工作流入口，OpenAI 在把 dot 做成跨应用的任务收件箱；真正的壁垒不在模型能力，而在谁先占住用户的输入分发面。",
+      "sourceName": "OpenAI 帮助中心",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "summaryFull": "OpenAI 12 月 8 日发布 ChatGPT 更新，dot 现在可以拥有自己的邮箱地址：用户可把邮件线程或附件转发给 dot，或在对话中抄送它并说明要做什么，dot 会回信并把进度发回，无需把个人收件箱接入 ChatGPT，且只响应本人发来的邮件与指令。该功能面向 Pro 与 Business 计划全球推出，Enterprise 在预览期默认关闭。【值得关注】这是把常驻代理从聊天窗口推进到邮件这一通用工作流入口，OpenAI 在把 dot 做成跨应用的任务收件箱；真正的壁垒不在模型能力，而在谁先占住用户的输入分发面。"
+    }
+  ]
+}

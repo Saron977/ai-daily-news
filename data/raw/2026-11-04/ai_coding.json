@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Code 2.1.318：IDE 终端不再自动装扩展，登录到期前 10 天告警",
+    "summary": "Anthropic 11 月 4 日发布 Claude Code 2.1.318：在 IDE 终端里启动时不再自动安装或更新 IDE 扩展，需改用 /ide 或编辑器扩展市场；后台子代理的 shell 命令跑满 3 分钟即转后台，避免提示缓存过期；「标记消息时切换模型」设为「每次询问」时子代理改为停下而非换模型。另新增登录到期时间 loginExpiresAt 与提前 10 天告警、网关 mantle 上游 assume_role 按开发者归集 AWS 成本、云会话可不选仓库，含 15 项改进、47 项修复。【值得关注】扩展安装方式的变化会打断依赖自动装插件的团队流程；登录到期告警则把「突然掉登录」提前暴露，值得写进 CI 巡检。",
+    "summaryFull": "Anthropic 11 月 4 日发布 Claude Code 2.1.318：在 IDE 终端里启动时不再自动安装或更新 IDE 扩展，需改用 /ide 或编辑器扩展市场；后台子代理的 shell 命令跑满 3 分钟即转后台，避免提示缓存过期；「标记消息时切换模型」设为「每次询问」时子代理改为停下而非换模型。另新增登录到期时间 loginExpiresAt 与提前 10 天告警、网关 mantle 上游 assume_role 按开发者归集 AWS 成本、云会话可不选仓库，含 15 项改进、47 项修复。【值得关注】扩展安装方式的变化会打断依赖自动装插件的团队流程；登录到期告警则把「突然掉登录」提前暴露，值得写进 CI 巡检。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
+    "publishedAt": "2026-11-04T00:01:03.000Z"
+  },
+  {
+    "title": "Kiro CLI 3.0.0：V3 成默认，Classic 界面与桌面版、内联补全退场",
+    "summary": "AWS 的 Kiro CLI 3.0.0 于 11 月 3 日发布：交互式会话默认切到 V3 框架，存量 V2 用户先被询问；只留单一 kiro-cli 二进制，Classic（V1）界面、CLI 桌面版与内联补全全部退役，autocomplete、inline、translate 等命令不可用。V3 带来云会话断线续跑、跨会话记忆、Approve for me、/sandbox、/autonomous 与 Workflows；用 --trust-all-tools 的脚本默认走 V3，其余仍留 V2。【值得关注】一次砍掉 Classic 与桌面端，把存量脚本与自定义安装方式推上迁移路径，升级前先查 alias 与 CI 的旧命令。",
+    "summaryFull": "AWS 的 Kiro CLI 3.0.0 于 11 月 3 日发布：交互式会话默认切到 V3 框架，存量 V2 用户先被询问；只留单一 kiro-cli 二进制，Classic（V1）界面、CLI 桌面版与内联补全全部退役，autocomplete、inline、translate 等命令不可用。V3 带来云会话断线续跑、跨会话记忆、Approve for me、/sandbox、/autonomous 与 Workflows；用 --trust-all-tools 的脚本默认走 V3，其余仍留 V2。【值得关注】一次砍掉 Classic 与桌面端，把存量脚本与自定义安装方式推上迁移路径，升级前先查 alias 与 CI 的旧命令。",
+    "sourceName": "Kiro 官方更新日志",
+    "sourceUrl": "https://kiro.dev/changelog/cli/3-0/",
+    "publishedAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "title": "GitHub Copilot 接入 JetBrains Air：走 ACP，云任务用 Copilot 套餐计费",
+    "summary": "GitHub 11 月 3 日宣布 Copilot 进入 JetBrains Air：经 Agent Client Protocol（ACP）接入，在 Air 的 agent picker 选 Copilot 即可用现有订阅跑任务，支持 IDE 内本地执行或经 Air Teams 的云端执行。云端任务跑在一次性虚拟机的 Docker 容器里，流量走代理、任务间不留状态；计费用 Copilot 套餐而非 JetBrains AI credits。【值得关注】两套订阅在同一 IDE 并行，账单与用量视图却割裂——Air 的治理与统计不含 Copilot 用量，管理员也无法在 Air 内设 Copilot 花费上限，企业需另建对账口径。",
+    "summaryFull": "GitHub 11 月 3 日宣布 Copilot 进入 JetBrains Air：经 Agent Client Protocol（ACP）接入，在 Air 的 agent picker 选 Copilot 即可用现有订阅跑任务，支持 IDE 内本地执行或经 Air Teams 的云端执行。云端任务跑在一次性虚拟机的 Docker 容器里，流量走代理、任务间不留状态；计费用 Copilot 套餐而非 JetBrains AI credits。【值得关注】两套订阅在同一 IDE 并行，账单与用量视图却割裂——Air 的治理与统计不含 Copilot 用量，管理员也无法在 Air 内设 Copilot 花费上限，企业需另建对账口径。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air",
+    "publishedAt": "2026-11-03T15:11:46.000Z"
+  },
+  {
+    "title": "高盛收紧 Claude Code 与 GitHub 工具权限：主要留给工程师，交易员不满",
+    "summary": "彭博社 11 月 3 日报道，高盛 10 月更新的内部指引把原先开放给银行家的 Claude Code 与微软 GitHub 相关工具收归工程师主要使用，交易、量化研究与软件工程交叉岗位的 strats 员工不受此限。部分交易员此前用它们监控客户交易流、模拟头寸、制作图文材料。高盛发言人 Nick Carcaterra 称会通过试验评估各工具在不同部门的用途，兼顾生产力与风险。其自研 GS AI Assistant 2025 年 6 月上线，整合 OpenAI、Anthropic 与 Alphabet 的模型。【值得关注】投行按岗位给编码 agent 收权，说明企业采购正从「全员开放」转向按角色授权，权限与审计将成下一轮选型门槛。",
+    "summaryFull": "彭博社 11 月 3 日报道，高盛 10 月更新的内部指引把原先开放给银行家的 Claude Code 与微软 GitHub 相关工具收归工程师主要使用，交易、量化研究与软件工程交叉岗位的 strats 员工不受此限。部分交易员此前用它们监控客户交易流、模拟头寸、制作图文材料。高盛发言人 Nick Carcaterra 称会通过试验评估各工具在不同部门的用途，兼顾生产力与风险。其自研 GS AI Assistant 2025 年 6 月上线，整合 OpenAI、Anthropic 与 Alphabet 的模型。【值得关注】投行按岗位给编码 agent 收权，说明企业采购正从「全员开放」转向按角色授权，权限与审计将成下一轮选型门槛。",
+    "sourceName": "凤凰网科技",
+    "sourceUrl": "https://i.ifeng.com/c/8xkj4pZCBW0",
+    "publishedAt": "2026-11-03T08:56:47.000Z"
+  }
+]

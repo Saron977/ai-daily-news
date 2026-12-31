@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic公开数百项Claude生物学猜想，设最高1亿美元验证资助",
+      "summary": "12月18日，凤凰网科技报道，Anthropic周四推出「Claude猜想」（Claude Conjectures）计划，公开Claude与人类科学家从公开基因组和蛋白质数据中筛选出的数百项生物学猜想，并设立最高1亿美元资助邀请全球科学家实验验证。过去两个月，其分子生物学团队与数千个Claude智能体合作，挖出数万条线索；目前已有4项猜想获初步实验支持。获批项目初期可获12万美元现金与10万美元Claude额度，研究结果归团队所有，申请于2027年1月第一周开始审核。【值得关注】用真金白银请外部科学家验证AI提出的假说，Anthropic既在为AI辅助科学发现建立可信的验证机制，也在把Claude推向生命科学研究的核心环节。",
+      "summaryFull": "12月18日，凤凰网科技报道，Anthropic周四推出「Claude猜想」（Claude Conjectures）计划，公开Claude与人类科学家从公开基因组和蛋白质数据中筛选出的数百项生物学猜想，并设立最高1亿美元资助邀请全球科学家实验验证。过去两个月，其分子生物学团队与数千个Claude智能体合作，挖出数万条线索；目前已有4项猜想获初步实验支持。获批项目初期可获12万美元现金与10万美元Claude额度，研究结果归团队所有，申请于2027年1月第一周开始审核。【值得关注】用真金白银请外部科学家验证AI提出的假说，Anthropic既在为AI辅助科学发现建立可信的验证机制，也在把Claude推向生命科学研究的核心环节。",
+      "sourceName": "凤凰网科技",
+      "sourceUrl": "https://www.sohu.com/a/1116392118_122135404",
+      "publishedAt": "2026-12-17T22:16:00.000Z"
+    },
+    {
+      "title": "Box扩大与Anthropic合作：Claude插件支持复杂格式文件双向存取",
+      "summary": "12月18日，财联社电报称Box与Anthropic扩大在企业智能体内容方面的合作。据Box官方博客，Box正升级面向Claude的插件，采用MCP文件上传下载扩展，让表格公式、演示图表等复杂格式文件以原貌在双方间传输与回写，全程沿用Box权限、日志和合规区域管控，Claude生成的产物还可存回Box并保留版本历史。该插件已向所有Box客户普遍开放，需管理员启用MCP集成；Claude Enterprise还可使用已验证域名限制。【值得关注】企业智能体竞争正从模型能力延伸到内容治理层，Box把权限、审计和文件格式完整性做成Claude的底座，既巩固自身在企业内容入口的价值，也为Anthropic补齐大客户落地所需的合规拼图。",
+      "summaryFull": "12月18日，财联社电报称Box与Anthropic扩大在企业智能体内容方面的合作。据Box官方博客，Box正升级面向Claude的插件，采用MCP文件上传下载扩展，让表格公式、演示图表等复杂格式文件以原貌在双方间传输与回写，全程沿用Box权限、日志和合规区域管控，Claude生成的产物还可存回Box并保留版本历史。该插件已向所有Box客户普遍开放，需管理员启用MCP集成；Claude Enterprise还可使用已验证域名限制。【值得关注】企业智能体竞争正从模型能力延伸到内容治理层，Box把权限、审计和文件格式完整性做成Claude的底座，既巩固自身在企业内容入口的价值，也为Anthropic补齐大客户落地所需的合规拼图。",
+      "sourceName": "Box 官方博客",
+      "sourceUrl": "https://blog.box.com/box-and-claude-enabling-ai-agents-work-rich-enterprise-content",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "title": "Anthropic收涨4.64%报137.50美元，连续五日收涨累涨18.33%",
+      "summary": "12月18日，第一财经报道，美股周四收盘，Anthropic上涨4.64%，报137.50美元，连续第五个交易日收涨，期间累计涨幅达18.33%。此前该股在限售股解禁日不跌反涨，12月15日收涨4.88%报129.22美元、创上市以来收盘新高；此次收盘价进一步走高，延续解禁后的强势反弹。【值得关注】连续五日累涨逾18%，显示限售股解禁带来的抛压已被市场迅速消化，资金正重新定价Anthropic的增长前景；但短线涨幅越大，越需要后续模型发布与企业订单来兑现估值。",
+      "summaryFull": "12月18日，第一财经报道，美股周四收盘，Anthropic上涨4.64%，报137.50美元，连续第五个交易日收涨，期间累计涨幅达18.33%。此前该股在限售股解禁日不跌反涨，12月15日收涨4.88%报129.22美元、创上市以来收盘新高；此次收盘价进一步走高，延续解禁后的强势反弹。【值得关注】连续五日累涨逾18%，显示限售股解禁带来的抛压已被市场迅速消化，资金正重新定价Anthropic的增长前景；但短线涨幅越大，越需要后续模型发布与企业订单来兑现估值。",
+      "sourceName": "第一财经",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612183958352225.html",
+      "publishedAt": "2026-12-17T22:07:00.000Z"
+    },
+    {
+      "title": "Claude桌面端上线quick write测试版：可在任意应用语音听写并由Claude改写",
+      "summary": "Anthropic于12月17日宣布，Claude桌面端上线quick write测试版。用户在Mac、Windows或Linux开启后，可在几乎任何应用或网站中按住快捷键口述，文字直接出现在光标处，也可请Claude润色、起草回复或改写选中文本。同时推出实时翻译测试版，可跨语言口语互译，并为语音模式与听写增加更多语言。官方称quick write只在按住快捷键时收音且不截屏，读取未选中的窗口文字前会先询问。【值得关注】把语音听写与文本改写嵌入任意应用的光标处，Anthropic正把Claude从聊天窗口变成横跨桌面工作流的输入层，与系统级AI助手争夺入口，而隐私授权设计也将成为企业采购的重要考量。",
+      "summaryFull": "Anthropic于12月17日宣布，Claude桌面端上线quick write测试版。用户在Mac、Windows或Linux开启后，可在几乎任何应用或网站中按住快捷键口述，文字直接出现在光标处，也可请Claude润色、起草回复或改写选中文本。同时推出实时翻译测试版，可跨语言口语互译，并为语音模式与听写增加更多语言。官方称quick write只在按住快捷键时收音且不截屏，读取未选中的窗口文字前会先询问。【值得关注】把语音听写与文本改写嵌入任意应用的光标处，Anthropic正把Claude从聊天窗口变成横跨桌面工作流的输入层，与系统级AI助手争夺入口，而隐私授权设计也将成为企业采购的重要考量。",
+      "sourceName": "Anthropic 官方博客",
+      "sourceUrl": "https://claude.com/resources/articles/talk-instead-of-type",
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "索尼、华纳、环球联合T-Series上诉，寻求推翻OpenAI印度版权胜诉",
+      "summary": "12月17日路透社报道，索尼、华纳、环球音乐及印度T-Series已提交日期为12月5日的联合文件，寻求推翻德里高等法院7月一项有利于OpenAI的中间裁决。该裁决认定OpenAI用ANI文章训练模型属印度法律允许的「私人使用」；音乐公司称这实为将「未经授权的商业大规模训练」合法化，私人使用例外不应保护跨国营利企业，若维持原判印度音乐人与公司将在经济上受损。法院将于明年3月开庭审理，OpenAI未回应置评请求。【值得关注】继德国GEMA案后，OpenAI训练数据版权再遇司法挑战，印度作为其用户规模最大市场，判决走向将影响全球音乐授权谈判与AI训练合规边界。",
+      "sourceName": "CNA",
+      "sourceUrl": "https://www.channelnewsasia.com/business/music-labels-seek-overturn-openais-landmark-court-win-in-india-6722726",
+      "publishedAt": "2026-12-17T09:13:08.000Z",
+      "summaryFull": "12月17日路透社报道，索尼、华纳、环球音乐及印度T-Series已提交日期为12月5日的联合文件，寻求推翻德里高等法院7月一项有利于OpenAI的中间裁决。该裁决认定OpenAI用ANI文章训练模型属印度法律允许的「私人使用」；音乐公司称这实为将「未经授权的商业大规模训练」合法化，私人使用例外不应保护跨国营利企业，若维持原判印度音乐人与公司将在经济上受损。法院将于明年3月开庭审理，OpenAI未回应置评请求。【值得关注】继德国GEMA案后，OpenAI训练数据版权再遇司法挑战，印度作为其用户规模最大市场，判决走向将影响全球音乐授权谈判与AI训练合规边界。"
+    },
+    {
+      "title": "FERC批准天然气管道，为OpenAI 1650亿美元Project Jupiter数据中心供气",
+      "summary": "12月17日，美国联邦能源监管委员会（FERC）批准Energy Transfer的Green Chile天然气管道，为甲骨文在新墨西哥州多纳阿纳县为OpenAI建设的「Project Jupiter」数据中心供气，该项目规模1650亿美元，是Stargate计划九个站点之一。FERC同时驳回新墨西哥州总检察长托雷斯对该管道及数据中心天然气消耗进行温室气体排放审查的请求，委员斯韦特称新联邦许可法已使该分析不再必要。州环境部门仍须就Bloom Energy燃料电池电厂（计划2027年供电）的空气许可作出决定。【值得关注】FERC放行让「星际之门」关键能源节点绕过气候审查加速推进，但州级空气许可与环保团体反对仍是投产前变数。",
+      "sourceName": "World Energy News",
+      "sourceUrl": "https://www.worldenergynews.com/news/ferc-approves-new-mexico-gas-pipeline-for-780649",
+      "publishedAt": "2026-12-17T15:42:12.000Z",
+      "summaryFull": "12月17日，美国联邦能源监管委员会（FERC）批准Energy Transfer的Green Chile天然气管道，为甲骨文在新墨西哥州多纳阿纳县为OpenAI建设的「Project Jupiter」数据中心供气，该项目规模1650亿美元，是Stargate计划九个站点之一。FERC同时驳回新墨西哥州总检察长托雷斯对该管道及数据中心天然气消耗进行温室气体排放审查的请求，委员斯韦特称新联邦许可法已使该分析不再必要。州环境部门仍须就Bloom Energy燃料电池电厂（计划2027年供电）的空气许可作出决定。【值得关注】FERC放行让「星际之门」关键能源节点绕过气候审查加速推进，但州级空气许可与环保团体反对仍是投产前变数。"
+    },
+    {
+      "title": "OpenAI招聘零售投资者关系负责人，为2027年IPO铺路",
+      "summary": "12月17日，CNBC报道，OpenAI发布招聘信息，招募专责零售投资者的投资者关系岗位，向投资者关系负责人汇报，职责包括「塑造零售投资者对OpenAI业务与长期战略的理解」，并搭建和领导「零售投资者参与计划」。今年6月OpenAI已向美国证监会秘密递交招股书，市场普遍预期其2027年上市；总裁Greg Brockman近期已提醒员工，为成为上市公司后「日益严格的审视」做准备。【值得关注】在机构募资遇冷、信贷扩张受阻之际，OpenAI转向散户，试图借ChatGPT的品牌认知度拓宽IPO需求，也意味着其上市筹备进入面向公众投资者的实操阶段。",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "publishedAt": "2026-12-17T17:08:26.000Z",
+      "summaryFull": "12月17日，CNBC报道，OpenAI发布招聘信息，招募专责零售投资者的投资者关系岗位，向投资者关系负责人汇报，职责包括「塑造零售投资者对OpenAI业务与长期战略的理解」，并搭建和领导「零售投资者参与计划」。今年6月OpenAI已向美国证监会秘密递交招股书，市场普遍预期其2027年上市；总裁Greg Brockman近期已提醒员工，为成为上市公司后「日益严格的审视」做准备。【值得关注】在机构募资遇冷、信贷扩张受阻之际，OpenAI转向散户，试图借ChatGPT的品牌认知度拓宽IPO需求，也意味着其上市筹备进入面向公众投资者的实操阶段。"
+    },
+    {
+      "title": "OpenAI以Daybreak开拓韩国金融网络安全市场，明年培训1000人",
+      "summary": "12月17日，OpenAI首席战略官Jason Kwon在首尔表示，公司将借网络安全产品Daybreak加大切入韩国金融机构市场，并推进机密计算服务Private Inference及将推理放在韩国本地数据中心的Inference Residency。Daybreak覆盖漏洞发现、验证、补丁开发与测试，部分案例中漏洞通报周期由最长1个月缩短至1周内。OpenAI还发布「韩国网络行动计划2.0」，明年将为1000名安全从业者、开发者及学生提供AI网络防御实操培训。【值得关注】以安全产品和人才计划撬动韩国金融业，是OpenAI打出「本地推理+安全合规」的样板，但落地取决于客户是否愿将源代码与日志交给外部平台，本地推理承诺成为关键卖点。",
+      "sourceName": "DigitalToday",
+      "sourceUrl": "https://www.digitaltoday.co.kr/cn/view/140718/openai-targets-south-koreas-financial-sector-with-daybreak-pushes-local-inference",
+      "publishedAt": "2026-12-17T04:47:14.000Z",
+      "summaryFull": "12月17日，OpenAI首席战略官Jason Kwon在首尔表示，公司将借网络安全产品Daybreak加大切入韩国金融机构市场，并推进机密计算服务Private Inference及将推理放在韩国本地数据中心的Inference Residency。Daybreak覆盖漏洞发现、验证、补丁开发与测试，部分案例中漏洞通报周期由最长1个月缩短至1周内。OpenAI还发布「韩国网络行动计划2.0」，明年将为1000名安全从业者、开发者及学生提供AI网络防御实操培训。【值得关注】以安全产品和人才计划撬动韩国金融业，是OpenAI打出「本地推理+安全合规」的样板，但落地取决于客户是否愿将源代码与日志交给外部平台，本地推理承诺成为关键卖点。"
+    }
+  ]
+}

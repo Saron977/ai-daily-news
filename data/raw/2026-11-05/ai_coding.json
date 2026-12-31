@@ -1,0 +1,34 @@
+[
+  {
+    "title": "OpenAI 收购 Pierre：AI 原生 Git 托管 Code Storage 将并入 Codex",
+    "summary": "OpenAI 宣布收购 Pierre Computer Company，交易需监管批准。Pierre 的 Code Storage 面向智能体 Git 托管：单仓库最高 32TB，实测单仓每秒超 500 次 Git 请求、API 峰值每秒超 1.5 万次，支持 30 个以上并发写入，SLA 99.99%；热数据每 GB 每小时 0.005 美元、冷数据 0.0002 美元。开源库 Trees 与 Diffs 已用于 Codex 的文件浏览与 diff 审查界面。OpenAI 承诺开源项目继续开源、现有客户可继续使用。【值得关注】瓶颈正从写代码转向托管与审查，Git 层被单一模型厂商收编后，企业要评估代码托管与审查链路被绑定的风险。",
+    "sourceName": "机器之心",
+    "sourceUrl": "https://news.pedaily.cn/202611/571367.shtml",
+    "publishedAt": "2026-11-04T23:15:00.000Z",
+    "summaryFull": "OpenAI 宣布收购 Pierre Computer Company，交易需监管批准。Pierre 的 Code Storage 面向智能体 Git 托管：单仓库最高 32TB，实测单仓每秒超 500 次 Git 请求、API 峰值每秒超 1.5 万次，支持 30 个以上并发写入，SLA 99.99%；热数据每 GB 每小时 0.005 美元、冷数据 0.0002 美元。开源库 Trees 与 Diffs 已用于 Codex 的文件浏览与 diff 审查界面。OpenAI 承诺开源项目继续开源、现有客户可继续使用。【值得关注】瓶颈正从写代码转向托管与审查，Git 层被单一模型厂商收编后，企业要评估代码托管与审查链路被绑定的风险。"
+  },
+  {
+    "title": "月之暗面开放 Kimi K3.1 Pro 权重：2.8T 参数，Agent Arena 开放模型第一",
+    "summary": "月之暗面已在 Hugging Face 开放 Kimi K3.1 Pro 权重。Arena 数据显示其位列 Agent Arena 开放权重模型第一、全部参评模型第 13，基于 1.75 万次真实会话。净改进率 +5.1%（K3 为 +0.9%），Bash Reliability +7.9% 居开放模型首位（K3 为 -4.5%）。模型为 MoE，总参数 2.8 万亿、单次激活约 1040 亿、约 100 万 token 上下文。权重为自定义许可：MaaS 且连续 12 个月营收超 2000 万美元须另签协议。【值得关注】开放权重旗舰在 agent 场景已压过同代闭源中游，但「下载即商用」并不成立，自建服务前先算清许可与合规边界。",
+    "sourceName": "凤凰网科技",
+    "sourceUrl": "https://news.qq.com/rain/a/20261105A038DD00",
+    "publishedAt": "2026-11-04T23:44:00.000Z",
+    "summaryFull": "月之暗面已在 Hugging Face 开放 Kimi K3.1 Pro 权重。Arena 数据显示其位列 Agent Arena 开放权重模型第一、全部参评模型第 13，基于 1.75 万次真实会话。净改进率 +5.1%（K3 为 +0.9%），Bash Reliability +7.9% 居开放模型首位（K3 为 -4.5%）。模型为 MoE，总参数 2.8 万亿、单次激活约 1040 亿、约 100 万 token 上下文。权重为自定义许可：MaaS 且连续 12 个月营收超 2000 万美元须另签协议。【值得关注】开放权重旗舰在 agent 场景已压过同代闭源中游，但「下载即商用」并不成立，自建服务前先算清许可与合规边界。"
+  },
+  {
+    "title": "Xcode 27.3 编程助手接入 Copilot：公测，全部 Copilot 套餐可用",
+    "summary": "GitHub 宣布 Copilot 进入 Xcode 内置编程助手，现为公开预览，需 Xcode 27.3 beta 与 macOS Tahoe 26.6 以上，在 Xcode 设置 → Intelligence 中登录即可，全部 Copilot 套餐均支持。该集成与既有的 GitHub Copilot for Xcode 扩展并存，用户可按工作流二选一。GitHub 称这是把 Copilot 带进原生 Xcode 工作流的又一条路径，扩展版仍是独立选项。【值得关注】Xcode 变成多模型入口后，iOS 团队的选型问题从「装哪个插件」变成「订阅怎么对账」；两套 Copilot 入口并存，权限与用量口径需先统一。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant",
+    "publishedAt": "2026-11-04T19:10:40.000Z",
+    "summaryFull": "GitHub 宣布 Copilot 进入 Xcode 内置编程助手，现为公开预览，需 Xcode 27.3 beta 与 macOS Tahoe 26.6 以上，在 Xcode 设置 → Intelligence 中登录即可，全部 Copilot 套餐均支持。该集成与既有的 GitHub Copilot for Xcode 扩展并存，用户可按工作流二选一。GitHub 称这是把 Copilot 带进原生 Xcode 工作流的又一条路径，扩展版仍是独立选项。【值得关注】Xcode 变成多模型入口后，iOS 团队的选型问题从「装哪个插件」变成「订阅怎么对账」；两套 Copilot 入口并存，权限与用量口径需先统一。"
+  },
+  {
+    "title": "Qwen Code 0.26.7：/verify-pr 在容器跑不可信 PR，仓库钩子须先信任目录",
+    "summary": "Qwen Code 11 月 4 日发布 0.26.7，官方称无破坏性变更。新增本地 /verify-pr Docker 方案：在容器内运行不可信 PR 代码，模型凭证留在宿主机、经 chat-completion 代理转发；仓库自带的钩子、权限授予与项目语言服务器必须先显式信任目录才能运行；绑定 PR 的 GitHub 事件以不可信提示送入会话，回复默认不公开。另加 Web Shell 的 Channel 事件页与 qwen serve 远程连接开关。【值得关注】把「跑别人的 PR」和「跑别人的仓库钩子」都收进显式信任边界，是编码 agent 进 CI 的前置条件；升级前先确认团队脚本仍能通过目录信任检查。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.26.7",
+    "publishedAt": "2026-11-04T05:13:06.000Z",
+    "summaryFull": "Qwen Code 11 月 4 日发布 0.26.7，官方称无破坏性变更。新增本地 /verify-pr Docker 方案：在容器内运行不可信 PR 代码，模型凭证留在宿主机、经 chat-completion 代理转发；仓库自带的钩子、权限授予与项目语言服务器必须先显式信任目录才能运行；绑定 PR 的 GitHub 事件以不可信提示送入会话，回复默认不公开。另加 Web Shell 的 Channel 事件页与 qwen serve 远程连接开关。【值得关注】把「跑别人的 PR」和「跑别人的仓库钩子」都收进显式信任边界，是编码 agent 进 CI 的前置条件；升级前先确认团队脚本仍能通过目录信任检查。"
+  }
+]

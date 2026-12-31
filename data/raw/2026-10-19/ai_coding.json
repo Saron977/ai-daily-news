@@ -1,0 +1,34 @@
+[
+  {
+    "title": "DeepSeek V4.1-Flash-1017 开源权重：DeepSWE v1.1 77%、单任务约 0.2 美元",
+    "summary": "DeepSeek 10 月 17 日发布 V4.1-Flash-1017，价格不变，权重按 MIT 许可证在 Hugging Face 开放。新版以自反馈强化学习提升从零建项目能力，DeepSWE v1.1 通过率 77%，高于 GPT-6 Astra 的 74%，单任务约 1—2 元，并针对 Harness、CodeBuddy 等框架优化。自研 Search/Fetch API 均 5 元/千次，经 Harness、Claude Code、Codex 的服务端调用自 11 月 1 日起计费。【值得关注】MIT 权重加约 0.2 美元/任务，把开源编码模型的性价比推高；搜索转计费后 agent 检索开销也开始进账单。",
+    "summaryFull": "DeepSeek 10 月 17 日发布 V4.1-Flash-1017，价格不变，权重按 MIT 许可证在 Hugging Face 开放。新版以自反馈强化学习提升从零建项目能力，DeepSWE v1.1 通过率 77%，高于 GPT-6 Astra 的 74%，单任务约 1—2 元，并针对 Harness、CodeBuddy 等框架优化。自研 Search/Fetch API 均 5 元/千次，经 Harness、Claude Code、Codex 的服务端调用自 11 月 1 日起计费。【值得关注】MIT 权重加约 0.2 美元/任务，把开源编码模型的性价比推高；搜索转计费后 agent 检索开销也开始进账单。",
+    "sourceName": "新智元",
+    "sourceUrl": "https://www.163.com/dy/article/L9F75EAI0511ABV6.html",
+    "publishedAt": "2026-10-17T09:23:00.000Z"
+  },
+  {
+    "title": "Claude Code 2.1.302：fork 子代理默认开启，claude -p 默认权限模式变更",
+    "summary": "Claude Code v2.1.302 于 10 月 17 日凌晨（北京时间）发布。fork 子代理原先只在终端默认开启，现在 claude -p、Agent SDK、桌面端与 VS Code 也默认启用，可用 CLAUDE_CODE_FORK_SUBAGENT=0 关闭。另一处变化是：未指定权限模式的 claude -p 与 Agent SDK 会话，在第三方供应商或关闭遥测时以 default 启动，须显式 --permission-mode auto 才保持。另修 Read 工具把超大图片读入内存的问题。【值得关注】无人值守任务会同时受两条默认值影响：子代理变多推高 token，权限收紧可能让 CI 停在确认环节。",
+    "summaryFull": "Claude Code v2.1.302 于 10 月 17 日凌晨（北京时间）发布。fork 子代理原先只在终端默认开启，现在 claude -p、Agent SDK、桌面端与 VS Code 也默认启用，可用 CLAUDE_CODE_FORK_SUBAGENT=0 关闭。另一处变化是：未指定权限模式的 claude -p 与 Agent SDK 会话，在第三方供应商或关闭遥测时以 default 启动，须显式 --permission-mode auto 才保持。另修 Read 工具把超大图片读入内存的问题。【值得关注】无人值守任务会同时受两条默认值影响：子代理变多推高 token，权限收紧可能让 CI 停在确认环节。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.302",
+    "publishedAt": "2026-10-16T20:53:06.000Z"
+  },
+  {
+    "title": "Cursor 云端 Agent 支持交互式 Canvas：看板报告生成链接分享团队",
+    "summary": "Cursor 10 月 17 日凌晨宣布，云端 Agent 现在能在执行任务时搭建交互式 Canvas：可以让它顺手做看板或报告，完成后把 Canvas 以链接分享给团队，队友在浏览器里打开即可查看。Canvas 今年 4 月随 Cursor 3.1 推出，此前只在本地 Agents Window 与编辑器里；它基于 React 组件库，支持分区、数据卡片、表格、图表和代码改动对比，结果会保存，可用新数据重跑。云端 Agent 跑在独立虚拟机里，仓库与依赖已配好。【值得关注】把 agent 产出从 Markdown 表格变成可分享页面，相当于给「做完即交付」补上评审环节；但 Canvas 由模型生成，数据口径仍需人工核对。",
+    "summaryFull": "Cursor 10 月 17 日凌晨宣布，云端 Agent 现在能在执行任务时搭建交互式 Canvas：可以让它顺手做看板或报告，完成后把 Canvas 以链接分享给团队，队友在浏览器里打开即可查看。Canvas 今年 4 月随 Cursor 3.1 推出，此前只在本地 Agents Window 与编辑器里；它基于 React 组件库，支持分区、数据卡片、表格、图表和代码改动对比，结果会保存，可用新数据重跑。云端 Agent 跑在独立虚拟机里，仓库与依赖已配好。【值得关注】把 agent 产出从 Markdown 表格变成可分享页面，相当于给「做完即交付」补上评审环节；但 Canvas 由模型生成，数据口径仍需人工核对。",
+    "sourceName": "科技区角",
+    "sourceUrl": "https://www.x-techcon.com/article/198964.html",
+    "publishedAt": "2026-10-17T00:07:11.000Z"
+  },
+  {
+    "title": "Replit 把 Agent 默认模型换成 OpenAI：Claude 仍可选",
+    "summary": "TechCrunch Disrupt 上，Replit CEO Amjad Masad 称已不再与 Anthropic 合作，理由是成本、性能与伙伴关系，并直言「ChatGPT 现在更好」；会后澄清 Claude 等模型仍可选，只是 Replit Agent 默认模型换成 OpenAI 的 ChatGPT，而多数用户不会改默认值。Replit 此前是 Anthropic 前五大客户，Masad 称基准显示 Sol、Astra 在从零构建 vibe-coding 应用上更强；熟悉合作的人士则称合作仍在。【值得关注】默认模型等于事实上的采购决定；在意模型锁定的团队应在管理台限制可选模型，并重测此前在 Claude 上跑通的结果。",
+    "summaryFull": "TechCrunch Disrupt 上，Replit CEO Amjad Masad 称已不再与 Anthropic 合作，理由是成本、性能与伙伴关系，并直言「ChatGPT 现在更好」；会后澄清 Claude 等模型仍可选，只是 Replit Agent 默认模型换成 OpenAI 的 ChatGPT，而多数用户不会改默认值。Replit 此前是 Anthropic 前五大客户，Masad 称基准显示 Sol、Astra 在从零构建 vibe-coding 应用上更强；熟悉合作的人士则称合作仍在。【值得关注】默认模型等于事实上的采购决定；在意模型锁定的团队应在管理台限制可选模型，并重测此前在 Claude 上跑通的结果。",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/",
+    "publishedAt": "2026-10-17T18:48:00.000Z"
+  }
+]

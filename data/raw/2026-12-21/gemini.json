@@ -1,0 +1,42 @@
+[
+  {
+    "title": "谷歌发布 Gemini Helium：默认档输出 Token 减 40%，xhigh 编程速度最高 2 倍",
+    "summary": "CNMO 12月20日报道，谷歌北京时间19日凌晨发布轻量模型 Gemini Helium，距 Hydrogen 仅36天，并设为新版 Gemini Agent 默认模型。谷歌称10项测试中 Helium 9项第一；默认档即达 Hydrogen 最高档成绩，输出 Token 减少40%以上，最高档下内部单轮编程速度最高2倍。支持100万 Token 上下文，API 定价持平，每百万输入1.5美元、输出7.5美元，已上线 Gemini API、AI Studio、Antigravity 与 Gemini App。【值得关注】同价换更少输出 Token 与更快编程，轻量模型竞争转向单位任务成本，但成绩多为谷歌自测，仍待第三方验证。",
+    "summaryFull": "CNMO 12月20日报道，谷歌北京时间19日凌晨发布轻量模型 Gemini Helium，距 Hydrogen 仅36天，并设为新版 Gemini Agent 默认模型。谷歌称10项测试中 Helium 9项第一；默认档即达 Hydrogen 最高档成绩，输出 Token 减少40%以上，最高档下内部单轮编程速度最高2倍。支持100万 Token 上下文，API 定价持平，每百万输入1.5美元、输出7.5美元，已上线 Gemini API、AI Studio、Antigravity 与 Gemini App。【值得关注】同价换更少输出 Token 与更快编程，轻量模型竞争转向单位任务成本，但成绩多为谷歌自测，仍待第三方验证。",
+    "sourceName": "CNMO科技",
+    "sourceUrl": "https://ai.cnmo.com/news/824970.html",
+    "publishedAt": "2026-12-20T07:28:56.000Z"
+  },
+  {
+    "title": "Artificial Analysis 实测 Gemini Helium：55 分追平 Claude Opus 5.5，单任务3.8美元",
+    "summary": "IT之家12月19日报道，Artificial Analysis 当日公布 Gemini Helium 评测：智能指数 v5.1 的 xhigh 档得55分，比 Hydrogen 高5分，与 Claude Opus 5.5 持平；单任务成本3.80美元，约为 Opus 11.99美元的三分之一。默认高档得50分，成本较 Hydrogen 最高档低约37%；Terminal-Bench 4.1 得62%。但幻觉率由 Hydrogen 的8%升至18%，准确率提高6个百分点，最低 minimal 档幻觉率达59%。【值得关注】性价比已逼近旗舰，但幻觉率随思考档下调明显上升，准确率敏感场景不宜为省成本选最低档。",
+    "summaryFull": "IT之家12月19日报道，Artificial Analysis 当日公布 Gemini Helium 评测：智能指数 v5.1 的 xhigh 档得55分，比 Hydrogen 高5分，与 Claude Opus 5.5 持平；单任务成本3.80美元，约为 Opus 11.99美元的三分之一。默认高档得50分，成本较 Hydrogen 最高档低约37%；Terminal-Bench 4.1 得62%。但幻觉率由 Hydrogen 的8%升至18%，准确率提高6个百分点，最低 minimal 档幻觉率达59%。【值得关注】性价比已逼近旗舰，但幻觉率随思考档下调明显上升，准确率敏感场景不宜为省成本选最低档。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/044/395.htm",
+    "publishedAt": "2026-12-19T02:15:56.000Z"
+  },
+  {
+    "title": "谷歌工程师回应 Gemini 命名争议：明确 Helium/Neon/Carbon/Titanium 分工",
+    "summary": "IT之家12月20日报道，谷歌 DeepMind 工程师 Philipp Schmid 12月19日在 X 发文说明 Gemini 系列分工：Helium 用于快速处理日常智能体任务与聊天，Neon 面向编程及复杂工作，Carbon 用于需要长时间深入调试的任务，Titanium 专攻前沿网络安全并由 Fairwind 提供。因谷歌连续以化学元素命名且无排列规律，部分开发者吐槽难以判断哪个模型更强或更便宜。Schmid 称，为让名称更简洁，Helium 特意去掉了“4”，公司正调整命名逻辑，后续将更易理解。【值得关注】模型阵容越铺越宽，命名与分工说明正成为选型信息的一部分，官方明确场景有助减少误选，但元素名是否更换仍未确定。",
+    "summaryFull": "IT之家12月20日报道，谷歌 DeepMind 工程师 Philipp Schmid 12月19日在 X 发文说明 Gemini 系列分工：Helium 用于快速处理日常智能体任务与聊天，Neon 面向编程及复杂工作，Carbon 用于需要长时间深入调试的任务，Titanium 专攻前沿网络安全并由 Fairwind 提供。因谷歌连续以化学元素命名且无排列规律，部分开发者吐槽难以判断哪个模型更强或更便宜。Schmid 称，为让名称更简洁，Helium 特意去掉了“4”，公司正调整命名逻辑，后续将更易理解。【值得关注】模型阵容越铺越宽，命名与分工说明正成为选型信息的一部分，官方明确场景有助减少误选，但元素名是否更换仍未确定。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.163.com/dy/article/LEK2QMKI0511B8LM.html",
+    "publishedAt": "2026-12-20T10:02:32.000Z"
+  },
+  {
+    "title": "Antigravity 2.42.0 上线自定义 UI 主题，Remote Agents 向免费/Plus/Pro 试用开放",
+    "summary": "9to5Google 12月20日报道，谷歌 Antigravity 2.42.0 新增自定义 UI 主题：在提示框输入 /theme，描述情绪、配色、明暗模式及是否使用 Home 或 Chat 壁纸，代理即可搭建、预览并打包主题插件。同时 Remote Agents 向所有免费、Plus 及 Pro 试用用户开放，可在云端创建绑定 Google Drive 文件夹或 GitHub 仓库的远程项目，电脑关机后仍继续运行，手机可远程控制；此前仅向付费 AI Pro 与 Ultra 提供。【值得关注】把主题生成交给代理、云端远程执行下放至免费与试用层，显示 Antigravity 正以个性化和常驻云端能力吸引 Gemini 开发者。",
+    "summaryFull": "9to5Google 12月20日报道，谷歌 Antigravity 2.42.0 新增自定义 UI 主题：在提示框输入 /theme，描述情绪、配色、明暗模式及是否使用 Home 或 Chat 壁纸，代理即可搭建、预览并打包主题插件。同时 Remote Agents 向所有免费、Plus 及 Pro 试用用户开放，可在云端创建绑定 Google Drive 文件夹或 GitHub 仓库的远程项目，电脑关机后仍继续运行，手机可远程控制；此前仅向付费 AI Pro 与 Ultra 提供。【值得关注】把主题生成交给代理、云端远程执行下放至免费与试用层，显示 Antigravity 正以个性化和常驻云端能力吸引 Gemini 开发者。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+    "publishedAt": "2026-12-20T21:28:48.000Z"
+  },
+  {
+    "title": "实测 Google 搜索可用 Nano Banana 3 改图：Lens 对话式编辑，AI 模式同步支持",
+    "summary": "Android Authority 12月20日实测，Nano Banana 3 改图能力已随近期推送进入 Google 搜索：在手机搜索栏或 Google App 打开 Lens，切到相机视图点底部 Create 选图，用自然语言描述要求即可生成，可在同一对话追问并下载或分享。Google 搜索与 AI 模式均可用，Circle to Search 也支持但作者未调通。实测去杂物、统一家具配色出色，但人像脸部失真，下载与分享版本仅约1000×800，远低于1200万像素原图。【值得关注】搜索入口让改图更易触达，但降分辨率与人像不稳使其更像草稿工具，尚难替代 Google Photos 的 Magic Editor 等精修方案。",
+    "summaryFull": "Android Authority 12月20日实测，Nano Banana 3 改图能力已随近期推送进入 Google 搜索：在手机搜索栏或 Google App 打开 Lens，切到相机视图点底部 Create 选图，用自然语言描述要求即可生成，可在同一对话追问并下载或分享。Google 搜索与 AI 模式均可用，Circle to Search 也支持但作者未调通。实测去杂物、统一家具配色出色，但人像脸部失真，下载与分享版本仅约1000×800，远低于1200万像素原图。【值得关注】搜索入口让改图更易触达，但降分辨率与人像不稳使其更像草稿工具，尚难替代 Google Photos 的 Magic Editor 等精修方案。",
+    "sourceName": "Android Authority",
+    "sourceUrl": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
+    "publishedAt": "2026-12-20T12:00:19.000Z"
+  }
+]

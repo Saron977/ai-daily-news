@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/08 Ultra 5x 前缀缓存截断在 13,361 token：6 分钟烧掉 30% 周额度",
+    "summary": "Google AI Developers Forum 12 月 8 日帖：Ultra 5x 用户在 gemini-4-carbon-high 上遭遇叠加故障——隐式前缀缓存命中率从 99.5% 跌到 2.7%，缓存读取冻结在 13,361 token，此后每轮约 47.5 万 token 历史按未缓存计费；持久化的 schedule 工具调用让 agy --hub 后台进程无人输入时继续执行。事故窗口 12 月 8 日 05:53—06:02 UTC：6 分钟耗尽 100% 五小时额度、约 30% 周额度。【值得关注】缓存计费一旦失效，额度消耗会被放大两个数量级；静默计费故障比明面限额更值得盯，它直接决定 5 小时窗口能被削多快。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/210932",
+    "publishedAt": "2026-12-08T07:02:26.450Z",
+    "summaryFull": "Google AI Developers Forum 12 月 8 日帖：Ultra 5x 用户在 gemini-4-carbon-high 上遭遇叠加故障——隐式前缀缓存命中率从 99.5% 跌到 2.7%，缓存读取冻结在 13,361 token，此后每轮约 47.5 万 token 历史按未缓存计费；持久化的 schedule 工具调用让 agy --hub 后台进程无人输入时继续执行。事故窗口 12 月 8 日 05:53—06:02 UTC：6 分钟耗尽 100% 五小时额度、约 30% 周额度。【值得关注】缓存计费一旦失效，额度消耗会被放大两个数量级；静默计费故障比明面限额更值得盯，它直接决定 5 小时窗口能被削多快。"
+  },
+  {
+    "title": "12/08 完全退出 Antigravity 后 Gemini 额度仍下滑：2 小时 17 分零使用掉 8 个百分点",
+    "summary": "Google AI Developers Forum 12 月 8 日帖：Google AI Pro 用户（macOS、Antigravity v2.38.0、UTC+8）报告完全不用应用时 Gemini 额度仍在减少——19:01 周额度剩 29%，19:13 剩 27%，19:15 剩 26%，21:18 仅剩 21%；5 小时额度在新窗口后回到 95%。同期 Claude/GPT 池始终 100%，且已彻底退出进程、无后台任务、无其他设备登录，问题仍复现（内部单号 AG-859）。【值得关注】后台静默扣额度意味着 5 小时窗口可能在用户动手前就被耗掉，这也解释了近期大量「没用过却归零」的投诉来源。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/211103",
+    "publishedAt": "2026-12-08T14:25:22.585Z",
+    "summaryFull": "Google AI Developers Forum 12 月 8 日帖：Google AI Pro 用户（macOS、Antigravity v2.38.0、UTC+8）报告完全不用应用时 Gemini 额度仍在减少——19:01 周额度剩 29%，19:13 剩 27%，19:15 剩 26%，21:18 仅剩 21%；5 小时额度在新窗口后回到 95%。同期 Claude/GPT 池始终 100%，且已彻底退出进程、无后台任务、无其他设备登录，问题仍复现（内部单号 AG-859）。【值得关注】后台静默扣额度意味着 5 小时窗口可能在用户动手前就被耗掉，这也解释了近期大量「没用过却归零」的投诉来源。"
+  },
+  {
+    "title": "12/09 Pro 用户称 12/07 宣布的额度重置未生效：周额度从 80% 降到 25%",
+    "summary": "Google AI Developers Forum 12 月 9 日帖：Google AI Pro 用户称 12 月 7 日官方宣布的 Gemini 额度重置没有落到自己账号——周额度延续上一周期继续倒计时，从昨日上午约 80% 一路降到 25%，剩余重置时间 3 天 22 小时；5 小时额度同样未刷新。发帖人已确认 Settings > Models 显示 Google AI Pro 订阅，请求官方核查重置是否未下发。【值得关注】重置一旦开始漏掉部分账号，就从普适补偿退化成抽奖；这比单纯缩额更伤信任，也会让客服和论坛申诉量继续堆积。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/211212",
+    "publishedAt": "2026-12-08T23:52:54.791Z",
+    "summaryFull": "Google AI Developers Forum 12 月 9 日帖：Google AI Pro 用户称 12 月 7 日官方宣布的 Gemini 额度重置没有落到自己账号——周额度延续上一周期继续倒计时，从昨日上午约 80% 一路降到 25%，剩余重置时间 3 天 22 小时；5 小时额度同样未刷新。发帖人已确认 Settings > Models 显示 Google AI Pro 订阅，请求官方核查重置是否未下发。【值得关注】重置一旦开始漏掉部分账号，就从普适补偿退化成抽奖；这比单纯缩额更伤信任，也会让客服和论坛申诉量继续堆积。"
+  },
+  {
+    "title": "12/09 AI Studio 显示 Free Tier，generateContent 仍 403 提示免费层不可用",
+    "summary": "Google AI Developers Forum 12 月 9 日帖：开发者报告 AI Studio 项目面板仍显示 Free Tier，未关联账单账户，也无限制提示；但 12 月 8 日用同一项目 API key 调用 gemini-3.5-flash-lite 时，取模型元数据返回 200，generateContent 却返回 403 PERMISSION_DENIED，提示「free tier is not available for this project」，请求解释面板与接口口径差异。【值得关注】面板与接口不一致说明免费层限制来自后台资格判定而非配额计数；对靠免费层做原型的开发者，这比 429 更难排查与自救。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/211152",
+    "publishedAt": "2026-12-08T17:33:08.802Z",
+    "summaryFull": "Google AI Developers Forum 12 月 9 日帖：开发者报告 AI Studio 项目面板仍显示 Free Tier，未关联账单账户，也无限制提示；但 12 月 8 日用同一项目 API key 调用 gemini-3.5-flash-lite 时，取模型元数据返回 200，generateContent 却返回 403 PERMISSION_DENIED，提示「free tier is not available for this project」，请求解释面板与接口口径差异。【值得关注】面板与接口不一致说明免费层限制来自后台资格判定而非配额计数；对靠免费层做原型的开发者，这比 429 更难排查与自救。"
+  }
+]

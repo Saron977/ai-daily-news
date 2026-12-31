@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/01 Antigravity 全量重置 Gemini 额度，3.8 Flash 与 4 Argon 同日退出选择器",
+    "summary": "IT之家 12 月 1 日消息：谷歌 Antigravity 负责人 Varun Mohan 在 X 宣布，AGY 已为所有用户重置 Gemini 模型额度；Gemini 3.8 Flash 与 Argon 同时退出 AGY，官方称为精简模型选择器、把算力集中到使用最多的 Neon。条款同步更新：允许把未经修改的 Antigravity harness 作为工具或子代理接入其他框架、以无头模式跑 AGY CLI，但禁止在第三方软件中使用其 OAuth 凭据、改造运行环境或转售个人额度。【值得关注】重置与下架同批宣布，是用一次性补额换用户迁移到 Neon，后续额度大概率继续跟着模型收敛节奏走。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.cei.cn//defaultsite/s/article/2026/12/02/4b4ff607-9d914745-01a2-34a4c7ba-2393_2026.html?referCode=gjkbbm&columnId=4028c7ca-37115425-0137-11560af5-0041",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "summaryFull": "IT之家 12 月 1 日消息：谷歌 Antigravity 负责人 Varun Mohan 在 X 宣布，AGY 已为所有用户重置 Gemini 模型额度；Gemini 3.8 Flash 与 Argon 同时退出 AGY，官方称为精简模型选择器、把算力集中到使用最多的 Neon。条款同步更新：允许把未经修改的 Antigravity harness 作为工具或子代理接入其他框架、以无头模式跑 AGY CLI，但禁止在第三方软件中使用其 OAuth 凭据、改造运行环境或转售个人额度。【值得关注】重置与下架同批宣布，是用一次性补额换用户迁移到 Neon，后续额度大概率继续跟着模型收敛节奏走。"
+  },
+  {
+    "title": "12/06 Antigravity 周活破 500 万，官方再为所有用户重置 Gemini 额度",
+    "summary": "IT之家 12 月 6 日消息：谷歌 DeepMind 工程师瓦伦·莫汉在 X 宣布，Antigravity 周活跃用户已突破 500 万，为庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，并请用户继续提供反馈。报道回顾称 AGY 已支持香港、澳门用户且不必更改账号地区；Gemini 4 Hydrogen 面向免费版与 Google AI Plus 等套餐，Gemini 4 Carbon、4 Neon 则需 Google AI Pro 或更高订阅。这是距 12 月 1 日全量重置不到 5 天的第二次全员补额。【值得关注】把重置当作增长里程碑的庆祝动作，说明重置已是 AGY 拉新留存的常规运营手段，而非故障或事故后的补偿。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.163.com/dy/article/LDFN7FFH0511B8LM.html",
+    "publishedAt": "2026-12-06T07:07:08.000Z",
+    "summaryFull": "IT之家 12 月 6 日消息：谷歌 DeepMind 工程师瓦伦·莫汉在 X 宣布，Antigravity 周活跃用户已突破 500 万，为庆祝这一里程碑，官方将为所有用户重置 Gemini 额度，并请用户继续提供反馈。报道回顾称 AGY 已支持香港、澳门用户且不必更改账号地区；Gemini 4 Hydrogen 面向免费版与 Google AI Plus 等套餐，Gemini 4 Carbon、4 Neon 则需 Google AI Pro 或更高订阅。这是距 12 月 1 日全量重置不到 5 天的第二次全员补额。【值得关注】把重置当作增长里程碑的庆祝动作，说明重置已是 AGY 拉新留存的常规运营手段，而非故障或事故后的补偿。"
+  },
+  {
+    "title": "12/03 Ultra 用户反映漏掉 12/01 全量重置：额度卡在 1%，官方称不接单账号重算",
+    "summary": "Google AI 论坛 12 月 3 日帖：用户 kouxh 称其 Google AI Ultra 账号错过 12 月 1 日 06:19 UTC 的全局 Gemini 额度重置，周额度仍停在 1%、显示 4 天后才重置，重启和重登均无效，请求手动重算。官方支持回复称无法查看单账号额度账本、也不能手动触发重置，只能确认订阅有效并在应用内 Settings→Give Feedback 提交诊断。12 月 5 日另一名付费 Ultra 用户跟帖称同样被锁，且重置把 7 天计时器推后一整周、未补回已消耗额度。【值得关注】全局重置按账号落地，但 entitlement 与计时器未同步补偿，官方又不接单账号，漏发用户只能等下一个自然周期。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/quota-sync-bug-missed-dec-1-gemini-quota-reset-requesting-resync/208945",
+    "publishedAt": "2026-12-03T13:02:36.000Z",
+    "summaryFull": "Google AI 论坛 12 月 3 日帖：用户 kouxh 称其 Google AI Ultra 账号错过 12 月 1 日 06:19 UTC 的全局 Gemini 额度重置，周额度仍停在 1%、显示 4 天后才重置，重启和重登均无效，请求手动重算。官方支持回复称无法查看单账号额度账本、也不能手动触发重置，只能确认订阅有效并在应用内 Settings→Give Feedback 提交诊断。12 月 5 日另一名付费 Ultra 用户跟帖称同样被锁，且重置把 7 天计时器推后一整周、未补回已消耗额度。【值得关注】全局重置按账号落地，但 entitlement 与计时器未同步补偿，官方又不接单账号，漏发用户只能等下一个自然周期。"
+  },
+  {
+    "title": "12/05 谷歌客服称 One Pro 家庭组成员失去 AGY 共享配额，仅剩 Gemini 4 Hydrogen",
+    "summary": "大佬说论坛 12 月 4 日晚帖（北京时间 12/5 凌晨）附客服回复截图称：谷歌客服确认 Google One Pro 账号的家庭组成员已被取消 Antigravity 共享配额与付费模型使用权，家庭组在 AGY 中只能使用 Gemini 4 Hydrogen，额度降为基本额度；跟帖补充 Gemini App 的任务模式仍按家庭成员各自独立计额度，也有人怀疑所谓基本额度就是免费档水平。该调整目前只出现在社区讨论与客服回复中，谷歌尚未发布公告。【值得关注】家庭共享从共享额度缩到只给基本模型，Google One 拼车在 AGY 上失去意义，付费模型权限正按订阅主体而非家庭成员收紧。",
+    "sourceName": "大佬说",
+    "sourceUrl": "https://www.locdd.com/t/topic/117109",
+    "publishedAt": "2026-12-04T16:52:18.000Z",
+    "summaryFull": "大佬说论坛 12 月 4 日晚帖（北京时间 12/5 凌晨）附客服回复截图称：谷歌客服确认 Google One Pro 账号的家庭组成员已被取消 Antigravity 共享配额与付费模型使用权，家庭组在 AGY 中只能使用 Gemini 4 Hydrogen，额度降为基本额度；跟帖补充 Gemini App 的任务模式仍按家庭成员各自独立计额度，也有人怀疑所谓基本额度就是免费档水平。该调整目前只出现在社区讨论与客服回复中，谷歌尚未发布公告。【值得关注】家庭共享从共享额度缩到只给基本模型，Google One 拼车在 AGY 上失去意义，付费模型权限正按订阅主体而非家庭成员收紧。"
+  }
+]

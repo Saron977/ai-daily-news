@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Devin 登陆 iPhone 与 iPad：手机可审查并合并 PR，Pro 版 25.99 美元/月",
+    "summary": "12月22日，Cognition 宣布编程智能体 Devin 登陆 iPhone 与 iPad：可用手机发起会话、接收待人工介入的推送通知，并直接审查、合并 PR。任务在云端运行，关闭 App 后仍继续；「Needs」区列出待决策事项及对应 PR，支持实时语音。iOS 版此前自 9 月 28 日限量测试，Android 版由 Devin 的智能体编写，正开放测试。App 免费，内购 Pro 25.99 美元/月、Max 259.99 美元/月；Cognition 估值 78 亿美元。【值得关注】审查与合并搬到手机，让智能体争夺「人不在电脑前」的响应窗口；但脱离上下文的移动审批更易误放行，团队需把合并权限与审查记录纳入移动端治理。",
+    "summaryFull": "12月22日，Cognition 宣布编程智能体 Devin 登陆 iPhone 与 iPad：可用手机发起会话、接收待人工介入的推送通知，并直接审查、合并 PR。任务在云端运行，关闭 App 后仍继续；「Needs」区列出待决策事项及对应 PR，支持实时语音。iOS 版此前自 9 月 28 日限量测试，Android 版由 Devin 的智能体编写，正开放测试。App 免费，内购 Pro 25.99 美元/月、Max 259.99 美元/月；Cognition 估值 78 亿美元。【值得关注】审查与合并搬到手机，让智能体争夺「人不在电脑前」的响应窗口；但脱离上下文的移动审批更易误放行，团队需把合并权限与审查记录纳入移动端治理。",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "publishedAt": "2026-12-22T16:41:00.000Z"
+  },
+  {
+    "title": "Qwen Code v0.31.0：AUTO 模式越界读取须人工确认，托管端新增 Teams、钉钉渠道",
+    "summary": "12月22日，Qwen Code 发布 v0.31.0。AUTO 审批模式下，读取工作区外路径须人工确认、隐藏「始终允许」，非交互运行直接拒绝；qwen serve --managed 新增可选 MySQL 8+，默认仍用内嵌 H2。托管渠道新增 Aone、Microsoft Teams、钉钉、GitLab 与微信适配器，另增会话全文搜索、跨工作区引用及默认关闭的实验性 MCP 事件订阅。SSE 增加读空闲看门狗与弱网断点续传。【值得关注】AUTO 模式收紧越界读取，堵住无人值守时提示注入诱使智能体外读文件的缺口；托管端补齐数据库与 IM 渠道，显示 Qwen Code 正从个人 CLI 转向团队平台，升级前应核对审批与渠道配置。",
+    "summaryFull": "12月22日，Qwen Code 发布 v0.31.0。AUTO 审批模式下，读取工作区外路径须人工确认、隐藏「始终允许」，非交互运行直接拒绝；qwen serve --managed 新增可选 MySQL 8+，默认仍用内嵌 H2。托管渠道新增 Aone、Microsoft Teams、钉钉、GitLab 与微信适配器，另增会话全文搜索、跨工作区引用及默认关闭的实验性 MCP 事件订阅。SSE 增加读空闲看门狗与弱网断点续传。【值得关注】AUTO 模式收紧越界读取，堵住无人值守时提示注入诱使智能体外读文件的缺口；托管端补齐数据库与 IM 渠道，显示 Qwen Code 正从个人 CLI 转向团队平台，升级前应核对审批与渠道配置。",
+    "sourceName": "Qwen Code 官方发布说明",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+    "publishedAt": "2026-12-22T05:41:33.000Z"
+  },
+  {
+    "title": "Kimi K3.2 Flash 上线 Kimi Code：1M 上下文，Terminal-Bench 4.1 得分 60.6",
+    "summary": "12月22日，月之暗面发布首款 Flash 小模型 K3.2 Flash，已在 Kimi Code 等上线，API 与模型权重几周内开放。支持 1M 上下文与原生图像、视频输入；Max 推理下 Terminal-Bench 4.1 得 60.6，但多数编码项目仍不及 Claude Opus 5.5 与 GPT 6.2 Sol。API 每百万输入/输出 0.30/1.20 美元；编码时由 K3.1 Pro 编排，Flash 作子智能体并行探索代码库、改码测试，已适配昇腾等国产芯片。【值得关注】Flash 以低价与国产芯片适配切入子智能体并发，而非硬拼旗舰；但复杂编码仍逊于头部模型，且易过度解释、偶会越界读取任务外目录，宜配沙箱使用。",
+    "summaryFull": "12月22日，月之暗面发布首款 Flash 小模型 K3.2 Flash，已在 Kimi Code 等上线，API 与模型权重几周内开放。支持 1M 上下文与原生图像、视频输入；Max 推理下 Terminal-Bench 4.1 得 60.6，但多数编码项目仍不及 Claude Opus 5.5 与 GPT 6.2 Sol。API 每百万输入/输出 0.30/1.20 美元；编码时由 K3.1 Pro 编排，Flash 作子智能体并行探索代码库、改码测试，已适配昇腾等国产芯片。【值得关注】Flash 以低价与国产芯片适配切入子智能体并发，而非硬拼旗舰；但复杂编码仍逊于头部模型，且易过度解释、偶会越界读取任务外目录，宜配沙箱使用。",
+    "sourceName": "超能网",
+    "sourceUrl": "https://www.163.com/dy/article/LEOV5SKE05118EDB.html",
+    "publishedAt": "2026-12-22T07:34:56.000Z"
+  },
+  {
+    "title": "Cast AI 与韩国 KT 合作：Kimchi 开发平台拟对接 KT 推理平台 Token Factory",
+    "summary": "12月22日，据 Financial News 报道，Cast AI 与 KT 达成战略合作，考虑把「Kimchi Software Factory」与 KT 推理平台「Token Factory」对接，让源码出境受限的金融、公共部门客户在韩国数据中心内使用 AI 编码。其覆盖规划到部署监控：Kimchi Coding 由独立评估模型复核智能体产出，Kimchi Auto 从 50 多个模型中选型，Remote Workspace 在隔离云环境运行智能体，并提供预算上限、访问控制、脱敏与日志。【值得关注】数据主权正成为编码智能体采购门槛，本地推理加预算与权限治理直指金融、公共部门痛点；但双方仅签合作并「考虑对接」，落地效果仍待验证。",
+    "summaryFull": "12月22日，据 Financial News 报道，Cast AI 与 KT 达成战略合作，考虑把「Kimchi Software Factory」与 KT 推理平台「Token Factory」对接，让源码出境受限的金融、公共部门客户在韩国数据中心内使用 AI 编码。其覆盖规划到部署监控：Kimchi Coding 由独立评估模型复核智能体产出，Kimchi Auto 从 50 多个模型中选型，Remote Workspace 在隔离云环境运行智能体，并提供预算上限、访问控制、脱敏与日志。【值得关注】数据主权正成为编码智能体采购门槛，本地推理加预算与权限治理直指金融、公共部门痛点；但双方仅签合作并「考虑对接」，落地效果仍待验证。",
+    "sourceName": "Financial News（韩国）",
+    "sourceUrl": "https://en.fnnews.com/news/202612220918163795",
+    "publishedAt": "2026-12-22T00:24:25.000Z"
+  },
+  {
+    "title": "Claude Code 负责人发长文：Anthropic 内部 AI 写码占比逼近 100%，Google 达 75%",
+    "summary": "12月23日，量子位编译 Claude Code 负责人 Boris Cherny 新博客。他称一年多未手写代码：Google 内部 AI 生成代码占比一年半内增至 75%，Anthropic 自 2025 年推出 Claude Code 后从个位数升至近全部；据 METR，模型独立完成任务时长从2025年3月约50分钟增至2026年底约30–40小时。他称此为「软件奇点」：瓶颈已从编码转为表达要构建什么，并坦言 Claude 曾因一处隐蔽改动「遗忘」两周，直至 Opus 4.7 才捕获。【值得关注】若 AI 写码真逼近全部，开发者稀缺能力将转向定义问题与架构验证；但比例源自企业内部自述、缺第三方审计，需以线上缺陷率与审查成本检验。",
+    "summaryFull": "12月23日，量子位编译 Claude Code 负责人 Boris Cherny 新博客。他称一年多未手写代码：Google 内部 AI 生成代码占比一年半内增至 75%，Anthropic 自 2025 年推出 Claude Code 后从个位数升至近全部；据 METR，模型独立完成任务时长从2025年3月约50分钟增至2026年底约30–40小时。他称此为「软件奇点」：瓶颈已从编码转为表达要构建什么，并坦言 Claude 曾因一处隐蔽改动「遗忘」两周，直至 Opus 4.7 才捕获。【值得关注】若 AI 写码真逼近全部，开发者稀缺能力将转向定义问题与架构验证；但比例源自企业内部自述、缺第三方审计，需以线上缺陷率与审查成本检验。",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518900.html",
+    "publishedAt": "2026-12-23T00:07:51.000Z"
+  }
+]

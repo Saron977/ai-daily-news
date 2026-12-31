@@ -1,0 +1,34 @@
+[
+  {
+    "title": "内部版 Gemini 4 攻破悬 42 年的 Cohen–Lenstra 5-挠猜想，261 页论文通过 Lean 4 验证",
+    "summary": "12 月 5 日，Google DeepMind 上传两篇合计 261 页的论文，证明 1984 年的 Cohen–Lenstra 5-挠猜想：191 页主论文证出虚二次域 5-挠子群平均大小精确等于 2，70 页姊妹篇推进二次域 3-挠上界。推演由内部版 Gemini 4 上的多 Agent 框架 Cogentic 与 Aletheia2 完成，人类合作者仅一位；主定理由 Cogentic 端到端写成 Lean 4 代码并全部通过、零自定义公理，Aletheia2 另把 7-挠平均规模上界指数压到 1.2758。【值得关注】多 Agent 加形式化验证已能独立产出可审计的数学证明，科研分工正从人类主推变成人类消化 AI 的证明。",
+    "sourceName": "36氪",
+    "sourceUrl": "https://eu.36kr.com/zh/p/4099030874768647",
+    "publishedAt": "2026-12-06T23:59:00.000Z",
+    "summaryFull": "12 月 5 日，Google DeepMind 上传两篇合计 261 页的论文，证明 1984 年的 Cohen–Lenstra 5-挠猜想：191 页主论文证出虚二次域 5-挠子群平均大小精确等于 2，70 页姊妹篇推进二次域 3-挠上界。推演由内部版 Gemini 4 上的多 Agent 框架 Cogentic 与 Aletheia2 完成，人类合作者仅一位；主定理由 Cogentic 端到端写成 Lean 4 代码并全部通过、零自定义公理，Aletheia2 另把 7-挠平均规模上界指数压到 1.2758。【值得关注】多 Agent 加形式化验证已能独立产出可审计的数学证明，科研分工正从人类主推变成人类消化 AI 的证明。"
+  },
+  {
+    "title": "Gemini 4 Neon 登 Epoch 能力指数 172 分：248 个模型中第二，反超蒸馏来源 Carbon",
+    "summary": "12 月 6 日 OrcaRouter 博客基于 Epoch AI 12 月 5 日快照分析：Gemini 4 Neon 的 Epoch 能力指数为 172，在 248 个被追踪模型中排名第二，落后榜首 1 分；其蒸馏来源 Gemini 4 Carbon 以 169 分列第四。文章认为蒸馏出的中端模型反超老师、且定价更低（输入每百万 token 3 美元对 4 美元），比排名本身更有信息量；同时谷歌本周开始向 AI Pro 与 Ultra 订阅者在搜索 AI 模式中推送 Neon。作者提醒该条目未公布参数、训练算力与置信区间，一分差距不宜过度解读。【值得关注】能力压缩正在加快，但单次榜单快照不足以支撑选型切换。",
+    "sourceName": "OrcaRouter 博客",
+    "sourceUrl": "https://www.orcarouter.ai/zh-CN/blog/gemini-4-neon-epoch-capabilities-index",
+    "publishedAt": "2026-12-06T08:39:22.370Z",
+    "summaryFull": "12 月 6 日 OrcaRouter 博客基于 Epoch AI 12 月 5 日快照分析：Gemini 4 Neon 的 Epoch 能力指数为 172，在 248 个被追踪模型中排名第二，落后榜首 1 分；其蒸馏来源 Gemini 4 Carbon 以 169 分列第四。文章认为蒸馏出的中端模型反超老师、且定价更低（输入每百万 token 3 美元对 4 美元），比排名本身更有信息量；同时谷歌本周开始向 AI Pro 与 Ultra 订阅者在搜索 AI 模式中推送 Neon。作者提醒该条目未公布参数、训练算力与置信区间，一分差距不宜过度解读。【值得关注】能力压缩正在加快，但单次榜单快照不足以支撑选型切换。"
+  },
+  {
+    "title": "Epic CEO 斯威尼称 Gemini Neon「极其聪明」，谷歌称其累计 API 调用超 100 万亿 token",
+    "summary": "12 月 5 日 cnBeta 报道，Epic Games CEO 蒂姆·斯威尼在 X 上称赞 Google Gemini Neon「极其聪明」：他用该模型处理非良基集合论与编程语言类型系统的数学构造，Neon 输出受保护递归、三范畴、拓扑斯等四种框架的结构化对比表。斯威尼称这是他使用现代模型以来首次感到瓶颈落在自己身上，需要追赶学习才能继续；他认为模型智能再提升十倍或可独立完成问题并写出技术规范。谷歌此前称 Neon 自 11 月中旬发布以来累计 API 调用量突破 100 万亿 token。【值得关注】资深程序员公开承认被模型推着走，说明旗舰模型的日常用途正从写代码扩展到理论推理。",
+    "sourceName": "cnBeta.COM",
+    "sourceUrl": "https://www.163.com/dy/article/LDDPBTGQ0511BLFD.html",
+    "publishedAt": "2026-12-05T13:06:02.000Z",
+    "summaryFull": "12 月 5 日 cnBeta 报道，Epic Games CEO 蒂姆·斯威尼在 X 上称赞 Google Gemini Neon「极其聪明」：他用该模型处理非良基集合论与编程语言类型系统的数学构造，Neon 输出受保护递归、三范畴、拓扑斯等四种框架的结构化对比表。斯威尼称这是他使用现代模型以来首次感到瓶颈落在自己身上，需要追赶学习才能继续；他认为模型智能再提升十倍或可独立完成问题并写出技术规范。谷歌此前称 Neon 自 11 月中旬发布以来累计 API 调用量突破 100 万亿 token。【值得关注】资深程序员公开承认被模型推着走，说明旗舰模型的日常用途正从写代码扩展到理论推理。"
+  },
+  {
+    "title": "DeepMind 称 Gemini 已接手自身迭代核心工作，部分算力交由 AI Agent 自主实验",
+    "summary": "12 月 5 日 GoogleWatchBlog 报道，DeepMind 负责人 Koray Kavukcuoglu 表示 Gemini 已接手自身模型迭代中的核心任务，正逼近「递归自我改进」：在研发流水线部分环节，模型会自行提出并检验假设、构建和训练测试模型、评估结果；一部分面向 Gemini 的算力已直接由 AI Agent 控制并用于自主实验，占比还将继续提高。训练中模型也会自行生成数据、探索解空间，以发现人类数据里没有的策略；他强调不会脱离人类数据，目前也不存在一键产出下一代 Gemini 的全自动流程，距闭环只差最后一道人工放行。【值得关注】自我改进的门槛已从模型能力转向验证与放行机制，治理设计将决定这条曲线跑多快。",
+    "sourceName": "GoogleWatchBlog",
+    "sourceUrl": "https://www.googlewatchblog.de/2026/12/gemini-entwickelt-sich-jetzt-selbst-googles-ki-agenten-uebernehmen-zentrale-entwickler-aufgaben-video-u/",
+    "publishedAt": "2026-12-05T10:30:13.000Z",
+    "summaryFull": "12 月 5 日 GoogleWatchBlog 报道，DeepMind 负责人 Koray Kavukcuoglu 表示 Gemini 已接手自身模型迭代中的核心任务，正逼近「递归自我改进」：在研发流水线部分环节，模型会自行提出并检验假设、构建和训练测试模型、评估结果；一部分面向 Gemini 的算力已直接由 AI Agent 控制并用于自主实验，占比还将继续提高。训练中模型也会自行生成数据、探索解空间，以发现人类数据里没有的策略；他强调不会脱离人类数据，目前也不存在一键产出下一代 Gemini 的全自动流程，距闭环只差最后一道人工放行。【值得关注】自我改进的门槛已从模型能力转向验证与放行机制，治理设计将决定这条曲线跑多快。"
+  }
+]

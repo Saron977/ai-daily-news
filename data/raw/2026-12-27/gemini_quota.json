@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/26 AI Pro 称假日重置只给 5 小时额加 1%：周额仍停在 13%，数秒再归零",
+    "summary": "Google AI Developers Forum 12 月 26 日帖：一名 AI Pro 用户称，12 月 24 日假日重置后其 Gemini 周额纹丝不动，仍为 43%，26 日当天为 40%；自己用到周额剩 13%、5 小时额为 0 后点击圣诞帽并收到重置提示，重启应用，周额仍停在 13%，5 小时额只回升 1% 并在数秒内再次耗尽。帖中附用量截图，询问重置是否应像此前一样补满，暂无官方回复。【值得关注】若读数属实，本次重置对部分账号只作用于 5 小时窗口且幅度异常，建议受影响用户保留重置前后截图与 UTC 时间向官方反馈。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218255",
+    "publishedAt": "2026-12-26T18:45:35.607Z",
+    "summaryFull": "Google AI Developers Forum 12 月 26 日帖：一名 AI Pro 用户称，12 月 24 日假日重置后其 Gemini 周额纹丝不动，仍为 43%，26 日当天为 40%；自己用到周额剩 13%、5 小时额为 0 后点击圣诞帽并收到重置提示，重启应用，周额仍停在 13%，5 小时额只回升 1% 并在数秒内再次耗尽。帖中附用量截图，询问重置是否应像此前一样补满，暂无官方回复。【值得关注】若读数属实，本次重置对部分账号只作用于 5 小时窗口且幅度异常，建议受影响用户保留重置前后截图与 UTC 时间向官方反馈。"
+  },
+  {
+    "title": "12/26 Ultra 实测 Antigravity iOS 用量页滞后约 22 分钟，周额 62% 对实时 59%",
+    "summary": "Google AI 开发者论坛 12 月 26 日帖：一名 Google AI Ultra 用户称，同一账号下 Antigravity iOS 用量页 19:51 显示 Gemini 周额 62%、5 小时额 93%；约一分钟后桌面端 v2.43.1、网页版与 CLI 显示实时 59% 与 84%，CLI 证实 5 小时倒计时剩 1 小时 37 分，iOS 却显示 1 小时 59 分，移动端读数滞后约 22 分钟。iOS 模型选择器还对 Gemini 只显示无标签的 85%，与自家用量页矛盾，并省略 Claude/GPT 池的 29% 周额。【值得关注】移动端缓存读数可能误导额度判断，核对时应以桌面端、网页版或 CLI 实时值为准。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218153",
+    "publishedAt": "2026-12-26T11:35:10.900Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 26 日帖：一名 Google AI Ultra 用户称，同一账号下 Antigravity iOS 用量页 19:51 显示 Gemini 周额 62%、5 小时额 93%；约一分钟后桌面端 v2.43.1、网页版与 CLI 显示实时 59% 与 84%，CLI 证实 5 小时倒计时剩 1 小时 37 分，iOS 却显示 1 小时 59 分，移动端读数滞后约 22 分钟。iOS 模型选择器还对 Gemini 只显示无标签的 85%，与自家用量页矛盾，并省略 Claude/GPT 池的 29% 周额。【值得关注】移动端缓存读数可能误导额度判断，核对时应以桌面端、网页版或 CLI 实时值为准。"
+  },
+  {
+    "title": "12/26 AI Pro 实测 Antigravity 2.43.1：39–145 秒间隔缓存归零，短间隔失效占 token 花费约 9%",
+    "summary": "Google AI 开发者论坛 12 月 26 日帖：一名 AI Pro 用户在 Antigravity 2.43.1 用 gemini-4-neon 实测，同会话连续请求仅隔 39–145 秒，cache_read_tokens 仍周期性归零（如 332,089→0），整段上下文被当未缓存输入重算。但 12 月 24–25 日 5 分钟内缓存归零造成的 token 花费占比约 9.0%，较 12 月 6–20 日的 3.3%–4.8% 约翻倍。他并称点圣诞帽后周额未回到 100%（84%→82%），询问假日重置是否只补 5 小时窗口，暂无官方回复。【值得关注】单用户日志分析，若缓存提前失效属实将放大额度消耗，待官方说明口径。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218112",
+    "publishedAt": "2026-12-26T08:27:03.732Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 26 日帖：一名 AI Pro 用户在 Antigravity 2.43.1 用 gemini-4-neon 实测，同会话连续请求仅隔 39–145 秒，cache_read_tokens 仍周期性归零（如 332,089→0），整段上下文被当未缓存输入重算。但 12 月 24–25 日 5 分钟内缓存归零造成的 token 花费占比约 9.0%，较 12 月 6–20 日的 3.3%–4.8% 约翻倍。他并称点圣诞帽后周额未回到 100%（84%→82%），询问假日重置是否只补 5 小时窗口，暂无官方回复。【值得关注】单用户日志分析，若缓存提前失效属实将放大额度消耗，待官方说明口径。"
+  },
+  {
+    "title": "12/26 AI Studio 用户称升 Ultra 后日限回落 1x Pro：约 300K 上下文仅 5–10 轮",
+    "summary": "Google AI 开发者论坛 12 月 26 日跟帖：一名加拿大 Google AI Ultra（5x）用户称，12 月 24 日触顶 Pro 限额后原位升级，在 AI Studio Playground 用 Gemini 4 Neon；升级当天额度明显提高，但 12 月 25、26 日每日重置后，日限回落到原 1x Pro 水平——约 300K 上下文加 Extra High 思考仅 5–10 轮，尽管 ULTRA 徽标与 Ultra 日限提示均正常。他用无痕窗口、无 VPN、单账号复现并已提交表单，暂无官方答复。【值得关注】若属实，原位升级的 5x 额度可能在次日重置后失效，升级用户应保留首日与后续用量对比并向官方反馈。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216249/6",
+    "publishedAt": "2026-12-26T15:31:36.568Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 26 日跟帖：一名加拿大 Google AI Ultra（5x）用户称，12 月 24 日触顶 Pro 限额后原位升级，在 AI Studio Playground 用 Gemini 4 Neon；升级当天额度明显提高，但 12 月 25、26 日每日重置后，日限回落到原 1x Pro 水平——约 300K 上下文加 Extra High 思考仅 5–10 轮，尽管 ULTRA 徽标与 Ultra 日限提示均正常。他用无痕窗口、无 VPN、单账号复现并已提交表单，暂无官方答复。【值得关注】若属实，原位升级的 5x 额度可能在次日重置后失效，升级用户应保留首日与后续用量对比并向官方反馈。"
+  },
+  {
+    "title": "12/27 AI Pro 被 Antigravity CLI 1.6.4 判为 Starter 额度：Helium 很快耗尽并锁至周重置",
+    "summary": "Google AI 开发者论坛 12 月 27 日帖：一名 Google AI Pro 订阅者称，在 Windows 使用 Antigravity CLI 1.6.4，Gemini 网页版同一账号正确显示「Pro」，CLI 却显示「Antigravity Starter Quota」，所用模型为 Gemini Helium（High）；额度很快耗尽并被封锁至周重置。他确认订阅与 CLI 为同一账号，退出重登 Google 账号后仍显示 Starter Quota，请求官方核查权益同步，暂无回复。【值得关注】付费 Pro 在 CLI 被降格为 Starter 会直接缩短可用额度，遇「很快耗尽」宜先比对两端套餐标签并保留版本与重登记录。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218312",
+    "publishedAt": "2026-12-27T01:37:19.286Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 27 日帖：一名 Google AI Pro 订阅者称，在 Windows 使用 Antigravity CLI 1.6.4，Gemini 网页版同一账号正确显示「Pro」，CLI 却显示「Antigravity Starter Quota」，所用模型为 Gemini Helium（High）；额度很快耗尽并被封锁至周重置。他确认订阅与 CLI 为同一账号，退出重登 Google 账号后仍显示 Starter Quota，请求官方核查权益同步，暂无回复。【值得关注】付费 Pro 在 CLI 被降格为 Starter 会直接缩短可用额度，遇「很快耗尽」宜先比对两端套餐标签并保留版本与重登记录。"
+  }
+]

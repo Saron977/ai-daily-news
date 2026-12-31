@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/28 谷歌本月第四次重置 Antigravity Gemini 配额，4pm PST 前完成",
+    "summary": "HuggingNews 12 月 28 日报道：Google 为所有 Antigravity 应用用户恢复 Gemini 用量额度，作为年终最后一轮回补，重置预计在太平洋时间 12 月 28 日下午 4 点前完成。这是 12 月内第四次全量重置，此前分别为 12 月 1 日、6 日和 25 日；该重置机制只发放额外用量，不推迟用户原本的每周刷新时间。【值得关注】连续第四次全量重置说明谷歌正用高频补偿稳住 Antigravity 活跃度，但周额刷新节奏不变，用户仍需核对重置是否真正到账。",
+    "sourceName": "HuggingNews",
+    "sourceUrl": "https://huggingnews.com/ai/update-google-resets-antigravity-gemini-quotas-for-fourth-time-in-decemb-268f676b",
+    "publishedAt": "2026-12-28T23:21:38.863Z",
+    "summaryFull": "HuggingNews 12 月 28 日报道：Google 为所有 Antigravity 应用用户恢复 Gemini 用量额度，作为年终最后一轮回补，重置预计在太平洋时间 12 月 28 日下午 4 点前完成。这是 12 月内第四次全量重置，此前分别为 12 月 1 日、6 日和 25 日；该重置机制只发放额外用量，不推迟用户原本的每周刷新时间。【值得关注】连续第四次全量重置说明谷歌正用高频补偿稳住 Antigravity 活跃度，但周额刷新节奏不变，用户仍需核对重置是否真正到账。"
+  },
+  {
+    "title": "12/28 Ultra 第三方 Agent 月度池约 18 小时耗尽 710.6M tokens",
+    "summary": "Google AI 开发者论坛 12 月 28 日帖：一名 Google AI Ultra 用户分享 OpenCode 2 上第三方编码 Agent 试点实测，调用 gemini-4-neon/carbon/hydrogen，3 个工作日约 18 个活跃小时耗 710.6M tokens，缓存命中率 92%，随后月度额度耗尽且无重置时间。其称停 3–5 分钟后近半轮次缓存全失效，1–15 分钟间隔造成 17.9M 未缓存输入，约占未缓存输入的 32%。【值得关注】200 美元/月的 Ultra 第三方池在重度多 agent 流下数日见底，且不能动用未用的 Antigravity 额度，短缓存 TTL 还会放大消耗，宜按周预留用量。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/219129",
+    "publishedAt": "2026-12-28T14:28:29.003Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 28 日帖：一名 Google AI Ultra 用户分享 OpenCode 2 上第三方编码 Agent 试点实测，调用 gemini-4-neon/carbon/hydrogen，3 个工作日约 18 个活跃小时耗 710.6M tokens，缓存命中率 92%，随后月度额度耗尽且无重置时间。其称停 3–5 分钟后近半轮次缓存全失效，1–15 分钟间隔造成 17.9M 未缓存输入，约占未缓存输入的 32%。【值得关注】200 美元/月的 Ultra 第三方池在重度多 agent 流下数日见底，且不能动用未用的 Antigravity 额度，短缓存 TTL 还会放大消耗，宜按周预留用量。"
+  },
+  {
+    "title": "12/28 误关圣诞帽弹窗后入口消失，Gemini 周额仍 14%、5 小时额 78%",
+    "summary": "Google AI 开发者论坛 12 月 28 日帖：一名 macOS 用户称在 Antigravity Desktop v2.43.1 看到 12 月 24 日假日重置的圣诞帽通知时误点了关闭，此后圣诞帽与重置按钮彻底消失、再未出现；截至太平洋时间 12 月 28 日 07:08，其 Gemini 周额仍剩 14%、5 小时额 78%，重启应用、检查 Usage 面板和 agy usage 均未恢复额度。该用户请求官方恢复重置入口或手动 resync。【值得关注】误关可能让一次性重置入口彻底消失，在官方补发前，遇到此类弹窗宜先确认关闭与领取按钮的含义再操作。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/219145",
+    "publishedAt": "2026-12-28T15:20:14.526Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 28 日帖：一名 macOS 用户称在 Antigravity Desktop v2.43.1 看到 12 月 24 日假日重置的圣诞帽通知时误点了关闭，此后圣诞帽与重置按钮彻底消失、再未出现；截至太平洋时间 12 月 28 日 07:08，其 Gemini 周额仍剩 14%、5 小时额 78%，重启应用、检查 Usage 面板和 agy usage 均未恢复额度。该用户请求官方恢复重置入口或手动 resync。【值得关注】误关可能让一次性重置入口彻底消失，在官方补发前，遇到此类弹窗宜先确认关闭与领取按钮的含义再操作。"
+  },
+  {
+    "title": "12/28 AI Pro 点圣诞帽：周额停在 10%、5 小时额 100%，Claude/GPT 周额 49%",
+    "summary": "Google AI 开发者论坛 12 月 28 日帖：一名 Google AI Pro 用户称在 Antigravity v2.43.1 点击圣诞帽假日重置后，Gemini 周额并未重置、原刷新倒计时也没变；截至 12 月 29 日 00:12 KST，Gemini 周额仅剩 10%（2 天 16 小时后刷新），5 小时额为 100%，同账号 Claude/GPT 周额 49%、5 小时额 100%。其请求官方核查 12 月 24 日假期重置权益并手动 resync。【值得关注】Gemini 周额紧、5 小时额满格，而第三方模型池读数独立，说明假期重置并未按账户整体发放；跨池对比截图有助于向官方定位权益同步问题。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/219144",
+    "publishedAt": "2026-12-28T15:17:49.002Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 28 日帖：一名 Google AI Pro 用户称在 Antigravity v2.43.1 点击圣诞帽假日重置后，Gemini 周额并未重置、原刷新倒计时也没变；截至 12 月 29 日 00:12 KST，Gemini 周额仅剩 10%（2 天 16 小时后刷新），5 小时额为 100%，同账号 Claude/GPT 周额 49%、5 小时额 100%。其请求官方核查 12 月 24 日假期重置权益并手动 resync。【值得关注】Gemini 周额紧、5 小时额满格，而第三方模型池读数独立，说明假期重置并未按账户整体发放；跨池对比截图有助于向官方定位权益同步问题。"
+  }
+]

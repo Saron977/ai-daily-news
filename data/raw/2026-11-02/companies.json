@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 路演在即：分析师给 1.5–1.8 万亿美元区间，每股约 91–110 美元",
+      "summary": "Anthropic 10 月 26 日递交 S-1 后，市场传其估值上看 2 万亿美元、募资 1000 亿美元，预计 11 月初启动海外路演、力拚 11 月底感恩节前挂牌。中国时报引述智璞执行副总林伟智测算：2 万亿只是卖方开价，对应上半年年化营收 61 倍；受 6370 亿美元照付不议算力承诺、近半营收经三大云市集认列并被收最高 35% 通路费拖累，合理区间下移至 1.5 万亿至 1.8 万亿美元，每股约 91 至 110 美元。【值得关注】Polymarket 押注首日市值破 2 万亿的概率已降至 40%，承销团或把募资压到 750 亿至 900 亿美元守住 1.8 万亿，路演询价才是这轮 AI 估值的真锚。",
+      "sourceName": "中国时报",
+      "sourceUrl": "https://www.nstock.tw/news/article_c?id=20261102-055405540000",
+      "publishedAt": "2026-11-02T00:21:20.000Z",
+      "summaryFull": "Anthropic 10 月 26 日递交 S-1 后，市场传其估值上看 2 万亿美元、募资 1000 亿美元，预计 11 月初启动海外路演、力拚 11 月底感恩节前挂牌。中国时报引述智璞执行副总林伟智测算：2 万亿只是卖方开价，对应上半年年化营收 61 倍；受 6370 亿美元照付不议算力承诺、近半营收经三大云市集认列并被收最高 35% 通路费拖累，合理区间下移至 1.5 万亿至 1.8 万亿美元，每股约 91 至 110 美元。【值得关注】Polymarket 押注首日市值破 2 万亿的概率已降至 40%，承销团或把募资压到 750 亿至 900 亿美元守住 1.8 万亿，路演询价才是这轮 AI 估值的真锚。"
+    },
+    {
+      "title": "Claude Mythos 5.5 闪现官网源码后被删，Fable 5.5 演示流出",
+      "summary": "11 月 1 日，有博主在 Anthropic 官网 HTML 源码的标题与图片 alt 中发现未公布的 Claude Mythos 5.5，共六处、正文仍停在 5.1，随后被删除。同期 Fable 5.5 线索被翻出：10 月 13 日 LiteLLM 的 Azure 价格配置出现过 azure_ai/claude-fable-5-5，传 100 万 token 上下文、12.8 万最大输出、每百万输入 10 美元输出 50 美元；11 月 1 日开发者晒出 3D 场景对比与一个提示词生成的类 Minecraft 游戏。【值得关注】若赶在路演窗口发布，等于替史上最大 IPO 添柴；但演示无提示词与调用日志，模型身份仍待官方确认。",
+      "sourceName": "36氪",
+      "sourceUrl": "https://eu.36kr.com/zh/p/4051964645331847",
+      "publishedAt": "2026-11-02T02:31:00.000Z",
+      "summaryFull": "11 月 1 日，有博主在 Anthropic 官网 HTML 源码的标题与图片 alt 中发现未公布的 Claude Mythos 5.5，共六处、正文仍停在 5.1，随后被删除。同期 Fable 5.5 线索被翻出：10 月 13 日 LiteLLM 的 Azure 价格配置出现过 azure_ai/claude-fable-5-5，传 100 万 token 上下文、12.8 万最大输出、每百万输入 10 美元输出 50 美元；11 月 1 日开发者晒出 3D 场景对比与一个提示词生成的类 Minecraft 游戏。【值得关注】若赶在路演窗口发布，等于替史上最大 IPO 添柴；但演示无提示词与调用日志，模型身份仍待官方确认。"
+    },
+    {
+      "title": "Anthropic Direct 落地：自租数据中心五年租金 1252 亿美元，已签澳加",
+      "summary": "据 TechBriefly 10 月 27 日报道，Anthropic 在 10 月 26 日公开的招股书披露「Anthropic Direct」：约 9 月 30 日起签署采购承诺与租约，五年租金合计 1252 亿美元（不计息），以降低对亚马逊、谷歌、微软等竞对云的依赖。模式为混合制——继续买云，同时直接买入 AI 加速器放进按自身规格定制、由第三方选址供电并代运营的专属设施；已在澳大利亚、加拿大签租约，部分租约长达 20 年并含年度涨价。【值得关注】截至 6 月 30 日其最高需为开发商担保或报销 8 亿美元，招股书还把数据中心禁建令与社区反对列为风险——「租壳＋自持芯片」把算力开支变成长期刚性负债。",
+      "sourceName": "TechBriefly",
+      "sourceUrl": "https://techbriefly.com/2026/10/27/anthropic-125-2-billion-data-center-leases/",
+      "publishedAt": "2026-10-27T04:00:00.000Z",
+      "summaryFull": "据 TechBriefly 10 月 27 日报道，Anthropic 在 10 月 26 日公开的招股书披露「Anthropic Direct」：约 9 月 30 日起签署采购承诺与租约，五年租金合计 1252 亿美元（不计息），以降低对亚马逊、谷歌、微软等竞对云的依赖。模式为混合制——继续买云，同时直接买入 AI 加速器放进按自身规格定制、由第三方选址供电并代运营的专属设施；已在澳大利亚、加拿大签租约，部分租约长达 20 年并含年度涨价。【值得关注】截至 6 月 30 日其最高需为开发商担保或报销 8 亿美元，招股书还把数据中心禁建令与社区反对列为风险——「租壳＋自持芯片」把算力开支变成长期刚性负债。"
+    },
+    {
+      "title": "Claude Max 改名 Ultra：200 美元档取消 5 小时限额，价格不变",
+      "summary": "Anthropic 10 月 30 日在官方 X 宣布改档名：Max 5x 变 Max（仍 100 美元/月），Max 20x 变 Ultra（仍 200 美元/月），价格不变、现有订阅自动平移。同时取消已认证 Ultra 每 5 小时重置的用量限制，多数老用户 10 月 30 日生效；新账户验证前保留临时限额以防滥用。周限额不变；Max 附 100 美元/月 API 额度，Ultra 升至 200，两档均可用 Fable 但上限为周额度一半，欧洲 90/180 欧元。【值得关注】撤掉 5 小时闸门，等于把 200 美元档从「限时高强度」改成「常驻 Agent 包月」，配合 11 月新模型传闻，订阅制正被推向长时任务场景。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/claude-ultra-max-plan-rename-five-hour-limit",
+      "publishedAt": "2026-11-01T12:54:00.000Z",
+      "summaryFull": "Anthropic 10 月 30 日在官方 X 宣布改档名：Max 5x 变 Max（仍 100 美元/月），Max 20x 变 Ultra（仍 200 美元/月），价格不变、现有订阅自动平移。同时取消已认证 Ultra 每 5 小时重置的用量限制，多数老用户 10 月 30 日生效；新账户验证前保留临时限额以防滥用。周限额不变；Max 附 100 美元/月 API 额度，Ultra 升至 200，两档均可用 Fable 但上限为周额度一半，欧洲 90/180 欧元。【值得关注】撤掉 5 小时闸门，等于把 200 美元档从「限时高强度」改成「常驻 Agent 包月」，配合 11 月新模型传闻，订阅制正被推向长时任务场景。"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 与阿布扎比签四项协议：ADNOC 成首家部署其前沿技术的能源公司",
+      "summary": "11 月 2 日，阿布扎比王储 Khaled 会见 OpenAI CEO 奥特曼，见证阿布扎比实体与 OpenAI 签署四项协议：ADNOC 联合 G42 子公司 Inception42 签约，成为能源行业首家部署 OpenAI 前沿技术的公司；阿布扎比政府与 OpenAI 启动「全球首个 AI 原生机器可读政府」计划，首试点已在 ADAFSA 食品进口审批上线；Mubadala 与 Inception42、OpenAI 合作投资分析；Inception42 另签五年协议。【值得关注】OpenAI 把「主权 AI」做成打包生意：政府、石油、主权基金与本地合资方一次绑定；美国数据中心遇阻，海湾正成为其算力与营收第二战场。",
+      "summaryFull": "11 月 2 日，阿布扎比王储 Khaled 会见 OpenAI CEO 奥特曼，见证阿布扎比实体与 OpenAI 签署四项协议：ADNOC 联合 G42 子公司 Inception42 签约，成为能源行业首家部署 OpenAI 前沿技术的公司；阿布扎比政府与 OpenAI 启动「全球首个 AI 原生机器可读政府」计划，首试点已在 ADAFSA 食品进口审批上线；Mubadala 与 Inception42、OpenAI 合作投资分析；Inception42 另签五年协议。【值得关注】OpenAI 把「主权 AI」做成打包生意：政府、石油、主权基金与本地合资方一次绑定；美国数据中心遇阻，海湾正成为其算力与营收第二战场。",
+      "sourceName": "Gulf News",
+      "sourceUrl": "https://gulfnews.com/uae/government/sheikh-khaled-meets-sam-altman-witnesses-signing-of-agreements-with-openai-1.500732283",
+      "publishedAt": "2026-11-02T05:51:00.000Z"
+    },
+    {
+      "title": "OpenAI 发布 GPT-Rosalind-6：沿用 GPT-6 Astra 权重，MedChemBench 升至 49.6%",
+      "summary": "OpenAI 于 10 月 30 日发布面向生物学与药物研发的模型 GPT-Rosalind-6，只向审核通过的机构开放，API 标识 gpt-6-rosalind，普通用户不可用。它沿用 GPT-6 Astra 权重，未新增训练数据或后训练，改动主要是放宽双重用途生物问题的拒答：MedChemBench v7 均分 49.6%（上代 28.9%）、GeneBench Pro v13 单次成功率 37.7%（16.7%）；生物化学能力评 High，网络安全仍 Critical。【值得关注】把最强权重只开给少数实验室，等于把「能力分层、访问分级」做成产品：既抢药企订单，也用准入门槛换生物安全叙事，代价是外部无法独立复现这些分数。",
+      "summaryFull": "OpenAI 于 10 月 30 日发布面向生物学与药物研发的模型 GPT-Rosalind-6，只向审核通过的机构开放，API 标识 gpt-6-rosalind，普通用户不可用。它沿用 GPT-6 Astra 权重，未新增训练数据或后训练，改动主要是放宽双重用途生物问题的拒答：MedChemBench v7 均分 49.6%（上代 28.9%）、GeneBench Pro v13 单次成功率 37.7%（16.7%）；生物化学能力评 High，网络安全仍 Critical。【值得关注】把最强权重只开给少数实验室，等于把「能力分层、访问分级」做成产品：既抢药企订单，也用准入门槛换生物安全叙事，代价是外部无法独立复现这些分数。",
+      "sourceName": "AI Chat Daily",
+      "sourceUrl": "https://www.aichatdaily.com/ai-models/openai-releases-gpt-rosalind-6-biology-model-gpt-6-astra-weights",
+      "publishedAt": "2026-10-31T18:06:00.000Z"
+    },
+    {
+      "title": "ChatGPT 分享链接漏洞可劫持账号：8 天修复，OpenAI 支付 5000 美元赏金",
+      "summary": "安全公司 Parameter 披露，ChatGPT 公开分享链接存在可劫持账号的漏洞：受害者打开链接后，恶意代码即在其已登录会话中读取从未公开的私聊并发往外部服务器。链路串起 MathLive 数学库的跨帧消息、父页面 innerHTML 写入、绕过沙箱的新 iframe，以及 CSP 放行的 YouTube oEmbed 端点回显脚本。OpenAI 10 月 18 日收到报告，21 日将评级由 P2 升为 P1，26 日确认两个前端均已修复，支付 5000 美元赏金；未发现真实利用。【值得关注】沙箱没被攻破，被攻破的是沙箱与主页面之间那条被默认信任的「桥」——聊天机器人一旦能渲染 HTML，账号安全边界就从模型转到了前端工程。",
+      "sourceName": "Ostorlab",
+      "sourceUrl": "https://blog.ostorlab.co/chatgpt-shared-link-account-takeover.html",
+      "publishedAt": "2026-10-31T14:30:00.000Z",
+      "summaryFull": "安全公司 Parameter 披露，ChatGPT 公开分享链接存在可劫持账号的漏洞：受害者打开链接后，恶意代码即在其已登录会话中读取从未公开的私聊并发往外部服务器。链路串起 MathLive 数学库的跨帧消息、父页面 innerHTML 写入、绕过沙箱的新 iframe，以及 CSP 放行的 YouTube oEmbed 端点回显脚本。OpenAI 10 月 18 日收到报告，21 日将评级由 P2 升为 P1，26 日确认两个前端均已修复，支付 5000 美元赏金；未发现真实利用。【值得关注】沙箱没被攻破，被攻破的是沙箱与主页面之间那条被默认信任的「桥」——聊天机器人一旦能渲染 HTML，账号安全边界就从模型转到了前端工程。"
+    },
+    {
+      "title": "维基媒体基金会就纽约时报诉 OpenAI 案提交意见书：训练算合理使用，RAG 须授权",
+      "summary": "10 月 30 日，维基媒体基金会向纽约南区联邦法院就 In re: OpenAI 版权侵权合并诉讼（12 起合并案件，含纽约时报诉微软与 OpenAI）提交法庭之友意见书，主张「训练」与「复述」分开：用版权内容训练出有别于原作的新模型属合理使用，无需逐一授权；而 RAG 等抓取原文原样交还用户的做法不算合理使用，须遵守各平台许可（维基为 CC BY-SA 4.0，要求署名并以同协议分享）。基金会 CEO 伯纳黛特·米汉称，裁决若不审慎，自由知识与开源技术都会受损。【值得关注】这份意见书给出了可操作的界线——模型内化知识可以，逐字替代原作不行；若被法院采纳，检索类 AI 的内容授权成本将明显上升。",
+      "summaryFull": "10 月 30 日，维基媒体基金会向纽约南区联邦法院就 In re: OpenAI 版权侵权合并诉讼（12 起合并案件，含纽约时报诉微软与 OpenAI）提交法庭之友意见书，主张「训练」与「复述」分开：用版权内容训练出有别于原作的新模型属合理使用，无需逐一授权；而 RAG 等抓取原文原样交还用户的做法不算合理使用，须遵守各平台许可（维基为 CC BY-SA 4.0，要求署名并以同协议分享）。基金会 CEO 伯纳黛特·米汉称，裁决若不审慎，自由知识与开源技术都会受损。【值得关注】这份意见书给出了可操作的界线——模型内化知识可以，逐字替代原作不行；若被法院采纳，检索类 AI 的内容授权成本将明显上升。",
+      "sourceName": "维基媒体基金会",
+      "sourceUrl": "https://wikimediafoundation.org/news/2026/10/30/wikimedia-foundation-amicus-brief-new-york-times-v-open-ai-case/",
+      "publishedAt": "2026-10-30T15:30:00.000Z"
+    }
+  ]
+}

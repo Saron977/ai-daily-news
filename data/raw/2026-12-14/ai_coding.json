@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Qwen Code 0.30.0：子会话用 worktree 隔离，单仓库并发会话上限 32→128",
+    "summary": "12 月 14 日凌晨，Qwen Code 发布 0.30.0。本地子会话可选 isolation「worktree」，按父会话已提交的 HEAD 另开 Git checkout 编辑，启动失败自动清理；qwen serve 把活跃会话分片到多个 ACP 子进程，默认每子进程 8 个；每个工作区 daemon 默认并发活会话上限从 32 提到 128。hooks 支持逐个持久禁用、会话级熔断与恢复；Web Shell 跨会话搜索改为单次流式请求。【值得关注】worktree 隔离与 ACP 分片让多会话并行不再互相踩文件，而 per-hook 熔断说明 hook 稳定性仍是长任务主要故障源。",
+    "sourceName": "GitHub Releases（Qwen Code）",
+    "sourceUrl": "https://github.com/qwenlm/qwen-code/releases/tag/v0.30.0",
+    "publishedAt": "2026-12-13T18:52:48.000Z",
+    "summaryFull": "12 月 14 日凌晨，Qwen Code 发布 0.30.0。本地子会话可选 isolation「worktree」，按父会话已提交的 HEAD 另开 Git checkout 编辑，启动失败自动清理；qwen serve 把活跃会话分片到多个 ACP 子进程，默认每子进程 8 个；每个工作区 daemon 默认并发活会话上限从 32 提到 128。hooks 支持逐个持久禁用、会话级熔断与恢复；Web Shell 跨会话搜索改为单次流式请求。【值得关注】worktree 隔离与 ACP 分片让多会话并行不再互相踩文件，而 per-hook 熔断说明 hook 稳定性仍是长任务主要故障源。"
+  },
+  {
+    "title": "GitHub Copilot 开放决策模型：一次请求答 32 道结构化题，可无头调用",
+    "summary": "12 月 13 日凌晨，GitHub 在 Copilot SDK 与全部客户端开放「决策模型」公开预览：decisions.ask 可在一次请求里对共享上下文提最多 32 道结构化问题，返回各答案概率，不占完整对话轮次；models.list 可发现 gpt-6-luna-decisions 与 microsoft-decision-1-1。也可用 copilot -p --decision 无头调用，stdin 传上下文，输出文本或 JSONL 供脚本与工作流；全 Copilot 计划可用，不进交互式模型选择器。【值得关注】把分类、路由、打分从聊天轮次拆成单发调用能省 token，但概率结果要接阈值与回退校验，不宜直接当最终决策。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "publishedAt": "2026-12-12T20:14:56.000Z",
+    "summaryFull": "12 月 13 日凌晨，GitHub 在 Copilot SDK 与全部客户端开放「决策模型」公开预览：decisions.ask 可在一次请求里对共享上下文提最多 32 道结构化问题，返回各答案概率，不占完整对话轮次；models.list 可发现 gpt-6-luna-decisions 与 microsoft-decision-1-1。也可用 copilot -p --decision 无头调用，stdin 传上下文，输出文本或 JSONL 供脚本与工作流；全 Copilot 计划可用，不进交互式模型选择器。【值得关注】把分类、路由、打分从聊天轮次拆成单发调用能省 token，但概率结果要接阈值与回退校验，不宜直接当最终决策。"
+  },
+  {
+    "title": "OpenHands 1.54.0：接自托管 GitLab，会话可设默认预算上限",
+    "summary": "12 月 13 日凌晨，开源编码 agent OpenHands 发布 1.54.0。Git 面板与聊天输入区的分支组件改用自托管 GitLab 主机，合并请求、issue 与链接都指向自建实例；ACP 接口暴露全部 SDK 侧 ACP provider，模型发现不再局限于固定清单；设置页新增 Conversation limits，可为新会话设默认预算上限，防止自动化任务失控消耗额度；另修复自定义 OpenAI 订阅模型 ID 被改写等问题。【值得关注】自托管 GitLab 与默认预算是 OpenHands 进入企业内网的两块短板，但预算只约束新会话，存量自动化仍需逐条核对。",
+    "sourceName": "GitHub Releases（OpenHands）",
+    "sourceUrl": "https://github.com/All-Hands-AI/OpenHands/releases/tag/v1.54.0",
+    "publishedAt": "2026-12-12T19:42:56.000Z",
+    "summaryFull": "12 月 13 日凌晨，开源编码 agent OpenHands 发布 1.54.0。Git 面板与聊天输入区的分支组件改用自托管 GitLab 主机，合并请求、issue 与链接都指向自建实例；ACP 接口暴露全部 SDK 侧 ACP provider，模型发现不再局限于固定清单；设置页新增 Conversation limits，可为新会话设默认预算上限，防止自动化任务失控消耗额度；另修复自定义 OpenAI 订阅模型 ID 被改写等问题。【值得关注】自托管 GitLab 与默认预算是 OpenHands 进入企业内网的两块短板，但预算只约束新会话，存量自动化仍需逐条核对。"
+  }
+]

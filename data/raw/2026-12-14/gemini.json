@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Gemini Live 改版全量推送：语音对话中可随时打字，开口即可插话",
+    "summary": "12 月 12 日起，谷歌向安卓与 iOS 全量推送 Gemini Live 改版：在 Gemini 应用里启动 Live 后，点击中央“Ask Gemini”输入框即可在语音对话中打字提问，语音通道保持待命，说完继续口述；新版界面沿用与输入框一致的胶囊容器，集中加号菜单、相机共享、麦克风静音与关闭按钮，朗读回答时可直接开口打断。【值得关注】把打字与说话合并进同一会话流，比换模型更能留住日常用户——语音助手的竞争正从“听得懂”转向“不打断思路”。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
+    "publishedAt": "2026-12-12T19:14:00.000Z",
+    "summaryFull": "12 月 12 日起，谷歌向安卓与 iOS 全量推送 Gemini Live 改版：在 Gemini 应用里启动 Live 后，点击中央“Ask Gemini”输入框即可在语音对话中打字提问，语音通道保持待命，说完继续口述；新版界面沿用与输入框一致的胶囊容器，集中加号菜单、相机共享、麦克风静音与关闭按钮，朗读回答时可直接开口打断。【值得关注】把打字与说话合并进同一会话流，比换模型更能留住日常用户——语音助手的竞争正从“听得懂”转向“不打断思路”。"
+  },
+  {
+    "title": "MBC 全社导入 Gemini Enterprise：记者 PD 用无代码自建 AI 代理",
+    "summary": "12 月 14 日谷歌云宣布，韩国 MBC 全社导入 Gemini Enterprise：先在经营支援、广告、综艺剧集、报道等部门做概念验证，记者、PD 等非开发岗用无代码 Agent Designer 和可复用 Skills 自建 AI 代理，并登记为社内公共资产；MBC 看重多模态处理、最新模型可用性与安全治理，所有 AI 产出保留人工终审。【值得关注】把代理交给一线内容人而非 IT 部门，说明企业 AI 的胜负手已从模型跑分转向“谁能把业务知识沉淀成可复用代理”。",
+    "sourceName": "Edaily",
+    "sourceUrl": "https://www.edaily.co.kr/news/read?newsid=01640006645678520&mediaCodeNo=257",
+    "publishedAt": "2026-12-14T00:27:06.000Z",
+    "summaryFull": "12 月 14 日谷歌云宣布，韩国 MBC 全社导入 Gemini Enterprise：先在经营支援、广告、综艺剧集、报道等部门做概念验证，记者、PD 等非开发岗用无代码 Agent Designer 和可复用 Skills 自建 AI 代理，并登记为社内公共资产；MBC 看重多模态处理、最新模型可用性与安全治理，所有 AI 产出保留人工终审。【值得关注】把代理交给一线内容人而非 IT 部门，说明企业 AI 的胜负手已从模型跑分转向“谁能把业务知识沉淀成可复用代理”。"
+  },
+  {
+    "title": "Gemini 4 缓存写入 2027-01-12 起加价 25%：读取仍享 95% 折扣",
+    "summary": "谷歌公布 Gemini 4 缓存新费率：2027 年 1 月 12 日起，所有 Gemini 4 模型的缓存写入按服务层级输入单价的 1.25 倍计费，换取缓存默认至少保留 5 分钟、命中仍享 95% 折扣；隐式缓存默认开启、约 4096 token 起计入，开发者可用 cache_control 关闭写入规避加价。以 Carbon 为例，写入百万 token 5 美元、复用 0.2 美元，同一上下文用两次成本从 8 美元降到 5.2 美元；Gemini 3 与批处理 API 暂不受影响。【值得关注】谷歌用“写入加价、读取打折”把缓存从免费福利变成按复用率定价的能力，反复跑长上下文的 agent 更省，一次性长文档分析反而更贵。",
+    "sourceName": "Edaily",
+    "sourceUrl": "https://www.edaily.co.kr/news/read?newsid=01220166645678520&mediaCodeNo=257",
+    "publishedAt": "2026-12-13T21:52:14.000Z",
+    "summaryFull": "谷歌公布 Gemini 4 缓存新费率：2027 年 1 月 12 日起，所有 Gemini 4 模型的缓存写入按服务层级输入单价的 1.25 倍计费，换取缓存默认至少保留 5 分钟、命中仍享 95% 折扣；隐式缓存默认开启、约 4096 token 起计入，开发者可用 cache_control 关闭写入规避加价。以 Carbon 为例，写入百万 token 5 美元、复用 0.2 美元，同一上下文用两次成本从 8 美元降到 5.2 美元；Gemini 3 与批处理 API 暂不受影响。【值得关注】谷歌用“写入加价、读取打折”把缓存从免费福利变成按复用率定价的能力，反复跑长上下文的 agent 更省，一次性长文档分析反而更贵。"
+  },
+  {
+    "title": "Gemini 应用上线三款插件：@ 调用，可查签证订机酒做经营简报",
+    "summary": "谷歌向 Gemini 应用推送插件机制：插件把一组 Connected Apps 与 Skills 打包，安装一次后可在对话中 @ 调用。首批三款为 Productivity suite（晨间简报、收件箱分诊、专注时段与周报）、Travel planning & booking（机酒搜索、逐日行程、订餐与价格提醒、签证护照核查）和 Business；目前面向 18 岁以上用户分批开放，Workspace 客户与个人版均在覆盖范围。【值得关注】插件把零散的应用连接收拢成可安装的工作流包，Gemini 的入口优势正被包装成场景化能力，留给用户的自定义成本更低。",
+    "sourceName": "AI Chat Daily",
+    "sourceUrl": "https://www.aichatdaily.com/ai-tools/google-adds-plugins-gemini-app-travel-productivity-small",
+    "publishedAt": "2026-12-12T02:14:00.000Z",
+    "summaryFull": "谷歌向 Gemini 应用推送插件机制：插件把一组 Connected Apps 与 Skills 打包，安装一次后可在对话中 @ 调用。首批三款为 Productivity suite（晨间简报、收件箱分诊、专注时段与周报）、Travel planning & booking（机酒搜索、逐日行程、订餐与价格提醒、签证护照核查）和 Business；目前面向 18 岁以上用户分批开放，Workspace 客户与个人版均在覆盖范围。【值得关注】插件把零散的应用连接收拢成可安装的工作流包，Gemini 的入口优势正被包装成场景化能力，留给用户的自定义成本更低。"
+  }
+]

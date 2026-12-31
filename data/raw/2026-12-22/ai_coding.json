@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Code 2.1.354：多数套餐默认 Opus 5.6 / Sonnet 5.6，1M 上下文，修复 worktree",
+    "summary": "12月22日凌晨，Claude Code 发布 v2.1.354。多数套餐默认 Opus/Sonnet 升至 5.6，1M 上下文，每百万 Token 输入/输出 4/20 与 2/10 美元；Enterprise 需管理员开启，默认留 Opus 5.5。新模型 effort 从 medium 起算，旧 5.5 档位不继承。新增连接器文件互传与 sandbox 路径按需放行，修复 /code-review --base 误审、claude -p 提前退出及 worktree 误改主工作区等回归。【值得关注】默认模型与单价切换直接影响团队成本与合规，Enterprise 升级前需确认管理员开关、数据留存并重设 effort 档位。",
+    "summaryFull": "12月22日凌晨，Claude Code 发布 v2.1.354。多数套餐默认 Opus/Sonnet 升至 5.6，1M 上下文，每百万 Token 输入/输出 4/20 与 2/10 美元；Enterprise 需管理员开启，默认留 Opus 5.5。新模型 effort 从 medium 起算，旧 5.5 档位不继承。新增连接器文件互传与 sandbox 路径按需放行，修复 /code-review --base 误审、claude -p 提前退出及 worktree 误改主工作区等回归。【值得关注】默认模型与单价切换直接影响团队成本与合规，Enterprise 升级前需确认管理员开关、数据留存并重设 effort 档位。",
+    "sourceName": "Anthropic Claude Code 官方发布说明",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+    "publishedAt": "2026-12-21T19:35:06.000Z"
+  },
+  {
+    "title": "Copilot CLI 1.0.130-2 预发布：权限审查上限 4.8 万字符，支持 Opus 5.6",
+    "summary": "12月22日，GitHub 发布 Copilot CLI 预发布版 v1.0.130-2，新增支持 Claude Opus 5.6 与 Sonnet 5.6。Assisted Permissions 更快放行常规操作，可审查最长 48000 字符的命令；当 shell 环境会加载无法展示的启动代码时先检查脚本，对允许目录外的脚本请求确认，审核后环境变化则中止。一次性批准不再复用，会话级批准仍有效；另修复 Entra 凭据自动续期后的重复登录，被阻断动作可经批准重试一次。【值得关注】权限审查覆盖更长命令与隐蔽启动脚本，关乎 Autopilot 少人值守下的安全；但该版属预发布，新模型可用性取决于账号与供应商，升级前应核对审批策略。",
+    "summaryFull": "12月22日，GitHub 发布 Copilot CLI 预发布版 v1.0.130-2，新增支持 Claude Opus 5.6 与 Sonnet 5.6。Assisted Permissions 更快放行常规操作，可审查最长 48000 字符的命令；当 shell 环境会加载无法展示的启动代码时先检查脚本，对允许目录外的脚本请求确认，审核后环境变化则中止。一次性批准不再复用，会话级批准仍有效；另修复 Entra 凭据自动续期后的重复登录，被阻断动作可经批准重试一次。【值得关注】权限审查覆盖更长命令与隐蔽启动脚本，关乎 Autopilot 少人值守下的安全；但该版属预发布，新模型可用性取决于账号与供应商，升级前应核对审批策略。",
+    "sourceName": "GitHub Copilot CLI 官方发布说明",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.130-2",
+    "publishedAt": "2026-12-22T00:08:04.000Z"
+  },
+  {
+    "title": "micro1 超 1 亿美元收购 OpenHands：9.5 万 Star 开源智能体平台并入 Cortex",
+    "summary": "12月21日，数据公司 micro1 宣布达成协议收购开源智能体平台 OpenHands，含留任方案交易估值超 1 亿美元。OpenHands 有逾 9.5 万 GitHub Star、逾 6000 万次下载；CEO Robert Brennan 将把 OpenHands 与 micro1 的 Cortex 合并为面向企业的智能体构建、评估与改进平台，Graham Neubig 出任 micro1 研究副总裁。现有用户体验暂不变，micro1 将向用开源智能体构建并贡献数据的开发者提供免费额度。【值得关注】开源智能体平台被数据公司收编，商业模式转向以真实部署数据换取额度与训练资源；企业接入前需核对数据训练条款与后续开源治理安排。",
+    "summaryFull": "12月21日，数据公司 micro1 宣布达成协议收购开源智能体平台 OpenHands，含留任方案交易估值超 1 亿美元。OpenHands 有逾 9.5 万 GitHub Star、逾 6000 万次下载；CEO Robert Brennan 将把 OpenHands 与 micro1 的 Cortex 合并为面向企业的智能体构建、评估与改进平台，Graham Neubig 出任 micro1 研究副总裁。现有用户体验暂不变，micro1 将向用开源智能体构建并贡献数据的开发者提供免费额度。【值得关注】开源智能体平台被数据公司收编，商业模式转向以真实部署数据换取额度与训练资源；企业接入前需核对数据训练条款与后续开源治理安排。",
+    "sourceName": "micro1 官方博客",
+    "sourceUrl": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+    "publishedAt": "2026-12-21T12:00:00.000Z"
+  },
+  {
+    "title": "Earendil 发布开源智能体平台 Pi Roam：多人协作运行长任务，获 2500 万美元种子轮",
+    "summary": "12月21日，Pi 开源编码智能体框架背后的 Earendil 发布 Pi Roam，让多名用户可共同构建、分享并远程运行长时智能体，团队已用它协调内部工单分诊，并临时生成多人协作的字体编辑器；同时宣布由 USV、Accel 与 Balderton 领投的 2500 万美元种子轮。Earendil 称 Pi Durable 每周下载 240 万次，另推出付费推理与基础设施服务 Radius，Pi 本体保持免费开源。【值得关注】Pi Roam 试图把开源编码 harness 变成多人共享的智能体操作系统，以开源软件加付费推理变现；但协作权限与远程隔离尚需实战检验，长期成本也取决于其推理服务定价。",
+    "summaryFull": "12月21日，Pi 开源编码智能体框架背后的 Earendil 发布 Pi Roam，让多名用户可共同构建、分享并远程运行长时智能体，团队已用它协调内部工单分诊，并临时生成多人协作的字体编辑器；同时宣布由 USV、Accel 与 Balderton 领投的 2500 万美元种子轮。Earendil 称 Pi Durable 每周下载 240 万次，另推出付费推理与基础设施服务 Radius，Pi 本体保持免费开源。【值得关注】Pi Roam 试图把开源编码 harness 变成多人共享的智能体操作系统，以开源软件加付费推理变现；但协作权限与远程隔离尚需实战检验，长期成本也取决于其推理服务定价。",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "publishedAt": "2026-12-21T17:00:00.000Z"
+  }
+]

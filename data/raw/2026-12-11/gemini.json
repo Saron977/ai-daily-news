@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Search Live 用上 Gemini 4 Live：语音对话实时出可视化结果，全球上线",
+    "summary": "12 月 10 日谷歌搜索产品经理 Tejas Mehta 宣布，Search Live 借新 Gemini 4 Live 模型在语音对话中实时生成可视化回复：在 Android 与 iOS 的 Google 应用点 Live 图标、开启摄像头后提问，屏幕上会同步出现要点文字、图片与可点开的网页链接，覆盖比价、本地结果和分步操作等场景。该更新已在全部支持 AI Mode 的地区与语言上线。12 月 2 日发布的 Gemini 4 Live 称首音时延从 1 秒以上降到 0.39 秒，比 3.8 Live 快 3 倍以上。【值得关注】语音搜索正从「只说不看」变成边说边给可核对的画面，入口之争转为谁能在对话里直接交付结果。",
+    "sourceName": "Google 博客",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "summaryFull": "12 月 10 日谷歌搜索产品经理 Tejas Mehta 宣布，Search Live 借新 Gemini 4 Live 模型在语音对话中实时生成可视化回复：在 Android 与 iOS 的 Google 应用点 Live 图标、开启摄像头后提问，屏幕上会同步出现要点文字、图片与可点开的网页链接，覆盖比价、本地结果和分步操作等场景。该更新已在全部支持 AI Mode 的地区与语言上线。12 月 2 日发布的 Gemini 4 Live 称首音时延从 1 秒以上降到 0.39 秒，比 3.8 Live 快 3 倍以上。【值得关注】语音搜索正从「只说不看」变成边说边给可核对的画面，入口之争转为谁能在对话里直接交付结果。"
+  },
+  {
+    "title": "Gemini 应用已接入 70+ 互联应用：any.do、Calm、Cost Plus Drugs 即日可用",
+    "summary": "12 月 10 日谷歌 Gemini 应用产品经理 Mai Lowe 宣布，Gemini 迄今已接入 70 多个互联应用，即日起按类别再上线一批：效率与工作有 any.do 日历待办、ReadAI 会议纪要；商业与创意有 GoDaddy 域名查询、Hublocal 门店洞察；住房有 Realtor.com 找房；健康有 Calm 助眠与 Cost Plus Drugs 药价比较。Apple Health 等健康应用将陆续接入 Gemini 应用与搜索。用户可在设置中连接，或在对话里用 @ 提及、把应用名写进提示词。【值得关注】互联应用数量已过 70，Gemini 的竞争点从模型能力转向能否替用户在原有工具里把待办真正办完。",
+    "sourceName": "Google 博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "publishedAt": "2026-12-10T17:30:00.000Z",
+    "summaryFull": "12 月 10 日谷歌 Gemini 应用产品经理 Mai Lowe 宣布，Gemini 迄今已接入 70 多个互联应用，即日起按类别再上线一批：效率与工作有 any.do 日历待办、ReadAI 会议纪要；商业与创意有 GoDaddy 域名查询、Hublocal 门店洞察；住房有 Realtor.com 找房；健康有 Calm 助眠与 Cost Plus Drugs 药价比较。Apple Health 等健康应用将陆续接入 Gemini 应用与搜索。用户可在设置中连接，或在对话里用 @ 提及、把应用名写进提示词。【值得关注】互联应用数量已过 70，Gemini 的竞争点从模型能力转向能否替用户在原有工具里把待办真正办完。"
+  },
+  {
+    "title": "Chrome 版 Gemini 三项技能更新：可加参考文件、对话建技能、自动套用",
+    "summary": "12 月 10 日谷歌 Chrome 产品经理 Hafsah Ismail 宣布 Gemini in Chrome 技能更新，面向桌面版逐步推送：技能可附加参考文件（风格指南、检查清单、写作范例），运行时自动读取其中上下文；可直接用对话描述需求，由 Gemini 追问补全后生成技能；已存技能在匹配当前网页与任务时自动套用，也可按项关闭。技能支持 SKILL.md 导入导出，导入时会扫描病毒、提示词注入与钓鱼风险，发送邮件等敏感操作仍需用户确认。【值得关注】技能从手动调用变成按场景自动触发，浏览器助手开始承担流程判断，误触发与权限边界将成新的使用门槛。",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "publishedAt": "2026-12-10T18:00:00.000Z",
+    "summaryFull": "12 月 10 日谷歌 Chrome 产品经理 Hafsah Ismail 宣布 Gemini in Chrome 技能更新，面向桌面版逐步推送：技能可附加参考文件（风格指南、检查清单、写作范例），运行时自动读取其中上下文；可直接用对话描述需求，由 Gemini 追问补全后生成技能；已存技能在匹配当前网页与任务时自动套用，也可按项关闭。技能支持 SKILL.md 导入导出，导入时会扫描病毒、提示词注入与钓鱼风险，发送邮件等敏感操作仍需用户确认。【值得关注】技能从手动调用变成按场景自动触发，浏览器助手开始承担流程判断，误触发与权限边界将成新的使用门槛。"
+  },
+  {
+    "title": "谷歌发布 Gemini Transcribe 1 与 Live 1：8 小时录音转写，提速 30%",
+    "summary": "12 月 11 日谷歌宣布推出两款语音转文字模型。Gemini Transcribe 1 面向长音频：一次性处理最长 8 小时录音，速度较上一代提升约 30%，支持逐词时间戳，15 分钟以内录音可识别并区分最多 8 名说话者。Gemini Transcribe Live 1 面向实时语音 AI 智能体与电话客服，针对噪声与低采样率音频优化。两款模型分别支持 88 种和 93 种语言，已通过 Gemini API 与 AI Studio 开放，消费端已用于 Gemini 应用及 YouTube 自动字幕。【值得关注】转写质量与长音频成本直接决定语音 agent 能否进客服等生产环节，这块能力正从「能用」转向「可计费交付」。",
+    "sourceName": "手机中国",
+    "sourceUrl": "https://phone.cnmo.com/news/824374.html",
+    "publishedAt": "2026-12-11T00:08:00.000Z",
+    "summaryFull": "12 月 11 日谷歌宣布推出两款语音转文字模型。Gemini Transcribe 1 面向长音频：一次性处理最长 8 小时录音，速度较上一代提升约 30%，支持逐词时间戳，15 分钟以内录音可识别并区分最多 8 名说话者。Gemini Transcribe Live 1 面向实时语音 AI 智能体与电话客服，针对噪声与低采样率音频优化。两款模型分别支持 88 种和 93 种语言，已通过 Gemini API 与 AI Studio 开放，消费端已用于 Gemini 应用及 YouTube 自动字幕。【值得关注】转写质量与长音频成本直接决定语音 agent 能否进客服等生产环节，这块能力正从「能用」转向「可计费交付」。"
+  }
+]

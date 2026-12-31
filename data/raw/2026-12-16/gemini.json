@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌发布 Gemini Decision 2：决策指数 79 分并列第一，延迟降至 120–170ms",
+    "summary": "12 月 15 日谷歌发布 Gemini Decision 2：Artificial Analysis 决策指数得 79 分、较上代升 13 分并列第一，API 延迟降至 120–170 毫秒，原生支持文本、图像、音频、视频与 PDF。它不逐字输出，而是一次性对数百个是/否、多选或量表题返回概率分数。定价不变：每百万输入 token 0.10 美元、输出不计费，即日上线 Google AI Studio 的 Decisions API 与 Gemini for business 公开预览；官方称上线一月已处理逾 300 亿次决策。【值得关注】把「判断」拆成只给概率的低延迟调用，有望成为代理路由、RAG 重排与合规审核的低成本底座。",
+    "summaryFull": "12 月 15 日谷歌发布 Gemini Decision 2：Artificial Analysis 决策指数得 79 分、较上代升 13 分并列第一，API 延迟降至 120–170 毫秒，原生支持文本、图像、音频、视频与 PDF。它不逐字输出，而是一次性对数百个是/否、多选或量表题返回概率分数。定价不变：每百万输入 token 0.10 美元、输出不计费，即日上线 Google AI Studio 的 Decisions API 与 Gemini for business 公开预览；官方称上线一月已处理逾 300 亿次决策。【值得关注】把「判断」拆成只给概率的低延迟调用，有望成为代理路由、RAG 重排与合规审核的低成本底座。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "publishedAt": "2026-12-15T21:00:00.000Z"
+  },
+  {
+    "title": "Gemini 桌面端更新：Mac 电脑操作转免费，Windows 新增 Alt+G 迷你对话",
+    "summary": "12 月 15 日谷歌推送 Gemini 桌面端更新：Mac 版原生接入苹果邮件、备忘录、提醒事项、日历与信息，可起草行动计划和待审阅邮件回复（限美国英语用户）；新增文档转换标签页，可把文件夹、笔记与纯文本转成文档、PDF、幻灯片、表格或交互网页应用，支持原生预览与 Docs/Sheets 实时编辑，全球可用。订阅专属的「电脑操作」向美、印、日、韩英语用户免费开放，可后台填表、批量修图、做演示，不占用主屏幕与鼠标。Windows 版新增 Alt+G，可在任意应用唤起迷你聊天，并连接本地文件夹在沙箱中整理文件。【值得关注】电脑操作免费下放并直连系统原生应用，说明 Gemini 的桌面之争已从问答入口升级为接管工作流的默认助手。",
+    "summaryFull": "12 月 15 日谷歌推送 Gemini 桌面端更新：Mac 版原生接入苹果邮件、备忘录、提醒事项、日历与信息，可起草行动计划和待审阅邮件回复（限美国英语用户）；新增文档转换标签页，可把文件夹、笔记与纯文本转成文档、PDF、幻灯片、表格或交互网页应用，支持原生预览与 Docs/Sheets 实时编辑，全球可用。订阅专属的「电脑操作」向美、印、日、韩英语用户免费开放，可后台填表、批量修图、做演示，不占用主屏幕与鼠标。Windows 版新增 Alt+G，可在任意应用唤起迷你聊天，并连接本地文件夹在沙箱中整理文件。【值得关注】电脑操作免费下放并直连系统原生应用，说明 Gemini 的桌面之争已从问答入口升级为接管工作流的默认助手。",
+    "sourceName": "Android Authority",
+    "sourceUrl": "https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
+    "publishedAt": "2026-12-15T19:47:24.000Z"
+  },
+  {
+    "title": "谷歌云：Gemini 4 Neon/Hydrogen 上线首四日 token 量达 Gemini 3 Pro 的 2.8/2.37 倍",
+    "summary": "12 月 16 日 IT Brief 报道，谷歌云披露 Gemini 4 Neon/Hydrogen 数据：上线后前四日，Neon token 用量达 Gemini 3 Pro 同期的 2.8 倍，Hydrogen 为 2.37 倍；Neon 80%、Hydrogen 75% 的请求启用工具调用。覆盖多步代理、软件工程、安全与多模态知识任务，埃森哲已投产；谷歌云称 Neon 单任务成本比对手前沿模型低约 50%–80%，Hydrogen 比 Gemini 3.8 Flash 快 2.5 倍。【值得关注】token 量与工具调用率齐升，说明企业正把 Gemini 4 用进真实多步流程；但倍率与成本优势系谷歌云自报，仍需独立评测验证。",
+    "summaryFull": "12 月 16 日 IT Brief 报道，谷歌云披露 Gemini 4 Neon/Hydrogen 数据：上线后前四日，Neon token 用量达 Gemini 3 Pro 同期的 2.8 倍，Hydrogen 为 2.37 倍；Neon 80%、Hydrogen 75% 的请求启用工具调用。覆盖多步代理、软件工程、安全与多模态知识任务，埃森哲已投产；谷歌云称 Neon 单任务成本比对手前沿模型低约 50%–80%，Hydrogen 比 Gemini 3.8 Flash 快 2.5 倍。【值得关注】token 量与工具调用率齐升，说明企业正把 Gemini 4 用进真实多步流程；但倍率与成本优势系谷歌云自报，仍需独立评测验证。",
+    "sourceName": "IT Brief New Zealand",
+    "sourceUrl": "https://itbrief.co.nz/story/google-cloud-says-gemini-4-gains-traction-in-enterprise",
+    "publishedAt": "2026-12-15T19:24:00.000Z"
+  },
+  {
+    "title": "Gemini 4 加速科研：逾万名学者接入 Antigravity，蛋白质预测 TM-score 0.66 升至 0.84",
+    "summary": "12 月 15 日谷歌 DeepMind 公布科学家用 Gemini 4 与 Antigravity 的成果：10 月启动的免费试点从约 5 万份申请中接纳逾 1 万名研究者。斯坦福教授 Patrick Hayden 借 Gemini 证明三维被动量子存储器可行并完成 Lean 4 验证；15 个 CASP17 靶点上，Gemini 辅助 AlphaFold 3 将平均 TM-score 从 0.66 提至 0.84，近实验精度靶点由 5 个增至 10 个；还设计并湿实验测试逾 800 种酶，提速 9/10 个高被引开源仿真引擎。【值得关注】重点不在新模型，而在用形式化证明、基准与湿实验交付结果，为 AI 科研立下可验证标准。",
+    "summaryFull": "12 月 15 日谷歌 DeepMind 公布科学家用 Gemini 4 与 Antigravity 的成果：10 月启动的免费试点从约 5 万份申请中接纳逾 1 万名研究者。斯坦福教授 Patrick Hayden 借 Gemini 证明三维被动量子存储器可行并完成 Lean 4 验证；15 个 CASP17 靶点上，Gemini 辅助 AlphaFold 3 将平均 TM-score 从 0.66 提至 0.84，近实验精度靶点由 5 个增至 10 个；还设计并湿实验测试逾 800 种酶，提速 9/10 个高被引开源仿真引擎。【值得关注】重点不在新模型，而在用形式化证明、基准与湿实验交付结果，为 AI 科研立下可验证标准。",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "publishedAt": "2026-12-15T17:30:00.000Z"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "2.1.309 一次修 62 项：Claude Code 封堵沙箱与 MCP 配置绕过",
+    "summary": "Claude Code 北京时间 10 月 23 日 06:18 发布 2.1.309，80 条更新中 62 条为修复，集中在沙箱与权限判定：macOS/Linux 沙箱内 Bash 会先执行 shell 启动文件；符号链接下 denyWrite 规则失效；沙箱命令与自动接受的编辑可改写 --mcp-config 指定的 MCP 配置；worktree 会话仍接受带 locale 前缀和 zsh 算术的危险命令；Windows 缺 Git for Windows 时钩子 fail-open 也被修。【值得关注】风险已从提示注入下沉到沙箱实现细节，把 agent 放进 CI 或共享开发机的团队应优先升级。",
+    "sourceName": "GitHub",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.309",
+    "publishedAt": "2026-10-22T22:18:57.000Z",
+    "summaryFull": "Claude Code 北京时间 10 月 23 日 06:18 发布 2.1.309，80 条更新中 62 条为修复，集中在沙箱与权限判定：macOS/Linux 沙箱内 Bash 会先执行 shell 启动文件；符号链接下 denyWrite 规则失效；沙箱命令与自动接受的编辑可改写 --mcp-config 指定的 MCP 配置；worktree 会话仍接受带 locale 前缀和 zsh 算术的危险命令；Windows 缺 Git for Windows 时钩子 fail-open 也被修。【值得关注】风险已从提示注入下沉到沙箱实现细节，把 agent 放进 CI 或共享开发机的团队应优先升级。"
+  },
+  {
+    "title": "讯飞星火 X2.6：293B-A30B、百万上下文，SWE Pro 登顶、定价低于 DeepSeek",
+    "summary": "科大讯飞 10 月 22 日在 1024 开发者节发布端云一体星火 X2.6：云端 293B-A30B MoE、100 万 token 上下文，端侧 X2.6-4B 同步开源。输入 0.9 元/百万 token、输出 3.6 元，官方称输入与输出价均低于 DeepSeek-V4.1-Flash-1017。自测 SWE Pro、SWE Multilingual 列第一，SWE Verified 仅次于后者；2000B、256K 数据训练时间由 4.5 个月缩到 1.2 个月，KV Cache 命中率 63%→95.7%。【值得关注】国产算力首次在代码基准公开对标并压低价格，为合规受限团队添了新选项，但成绩多为厂商自测。",
+    "sourceName": "智东西",
+    "sourceUrl": "https://www.163.com/dy/article/L9SHRLIK051180F7.html",
+    "publishedAt": "2026-10-22T13:40:00.000Z",
+    "summaryFull": "科大讯飞 10 月 22 日在 1024 开发者节发布端云一体星火 X2.6：云端 293B-A30B MoE、100 万 token 上下文，端侧 X2.6-4B 同步开源。输入 0.9 元/百万 token、输出 3.6 元，官方称输入与输出价均低于 DeepSeek-V4.1-Flash-1017。自测 SWE Pro、SWE Multilingual 列第一，SWE Verified 仅次于后者；2000B、256K 数据训练时间由 4.5 个月缩到 1.2 个月，KV Cache 命中率 63%→95.7%。【值得关注】国产算力首次在代码基准公开对标并压低价格，为合规受限团队添了新选项，但成绩多为厂商自测。"
+  },
+  {
+    "title": "GitHub Copilot 全局默认策略落地：未配置功能与 MCP 按企业默认值开关",
+    "summary": "GitHub 10 月 22 日起逐步执行 Copilot 全局默认策略，10 月 26 日前覆盖全部企业：正式商用的 Copilot 功能与受支持客户端能力，管理员未显式配置的将按企业全局默认（启用、禁用或交由组织决定）一次性落定，范围含 Features & clients 与 MCP servers in Copilot；已显式设置的与预览功能不受影响，入口在 AI Controls → Copilot → Default policy for new features。【值得关注】「没配过」不再等于「关着」，agent 模式与 MCP 可能被默认打开，合规团队需这几天核对默认值和允许清单。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-10-22-global-default-for-copilot-features-generally-available",
+    "publishedAt": "2026-10-22T20:44:28.000Z",
+    "summaryFull": "GitHub 10 月 22 日起逐步执行 Copilot 全局默认策略，10 月 26 日前覆盖全部企业：正式商用的 Copilot 功能与受支持客户端能力，管理员未显式配置的将按企业全局默认（启用、禁用或交由组织决定）一次性落定，范围含 Features & clients 与 MCP servers in Copilot；已显式设置的与预览功能不受影响，入口在 AI Controls → Copilot → Default policy for new features。【值得关注】「没配过」不再等于「关着」，agent 模式与 MCP 可能被默认打开，合规团队需这几天核对默认值和允许清单。"
+  },
+  {
+    "title": "Qwen Code 0.26：托管 Agent 加部署自检，产物文件自动记录",
+    "summary": "Qwen Code 北京时间 10 月 22 日 07:20 发布 v0.26.0：托管 Agent 加只读 --check 部署预检（输出 PASS/WARN/FAIL/SKIP，失败退出非零）、本地与 SSH 工作区文件引用、附件上限提到 8 MiB，并附单机部署 systemd 单元与凭证引导；Hosted Turn 恢复改为向 Runtime Broker 取执行证据，无法证明的结果标 unknown 而非当瞬时故障重试；另加产物记录（自动登记 agent 创建或修改的文件）与按模型的 TTFT、输出速度展示。官方称无已知破坏性变更。【值得关注】开源 CLI 正在补齐企业托管的运维面，这是它从个人工具走向团队基础设施的一步。",
+    "sourceName": "GitHub",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.26.0",
+    "publishedAt": "2026-10-21T23:20:53.000Z",
+    "summaryFull": "Qwen Code 北京时间 10 月 22 日 07:20 发布 v0.26.0：托管 Agent 加只读 --check 部署预检（输出 PASS/WARN/FAIL/SKIP，失败退出非零）、本地与 SSH 工作区文件引用、附件上限提到 8 MiB，并附单机部署 systemd 单元与凭证引导；Hosted Turn 恢复改为向 Runtime Broker 取执行证据，无法证明的结果标 unknown 而非当瞬时故障重试；另加产物记录（自动登记 agent 创建或修改的文件）与按模型的 TTFT、输出速度展示。官方称无已知破坏性变更。【值得关注】开源 CLI 正在补齐企业托管的运维面，这是它从个人工具走向团队基础设施的一步。"
+  }
+]

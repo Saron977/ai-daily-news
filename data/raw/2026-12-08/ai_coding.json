@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Copilot Fusion 全 Copilot 计划可用：Coding Agent 指数第一，单任务成本省 67%",
+    "summary": "12 月 7 日，GitHub 把 Project HydraFusion 转正的 Copilot Fusion 开放给全部 Copilot 计划：用户只选 Standard、High、Max 三档，每轮由 Fusion 自选模型与推理深度。官方称其在 Artificial Analysis 编码 agent 指数 v2.1 的 17 个 agent 中居首（60 分、单任务 4.13 美元），比 Claude Code 配 Opus 5.5（max）省 67% 成本；Terminal-Bench 4.1 以 71.2% 第一，领先 5.4 个百分点。【值得关注】按轮路由压成本后，选型不能只看分数，要比单任务成本和权限边界。",
+    "sourceName": "GitHub Blog",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "publishedAt": "2026-12-07T16:54:29.000Z",
+    "summaryFull": "12 月 7 日，GitHub 把 Project HydraFusion 转正的 Copilot Fusion 开放给全部 Copilot 计划：用户只选 Standard、High、Max 三档，每轮由 Fusion 自选模型与推理深度。官方称其在 Artificial Analysis 编码 agent 指数 v2.1 的 17 个 agent 中居首（60 分、单任务 4.13 美元），比 Claude Code 配 Opus 5.5（max）省 67% 成本；Terminal-Bench 4.1 以 71.2% 第一，领先 5.4 个百分点。【值得关注】按轮路由压成本后，选型不能只看分数，要比单任务成本和权限边界。"
+  },
+  {
+    "title": "Claude Code 2.1.339：/model 在 Bedrock、Vertex、Foundry 可选 Haiku 5.5",
+    "summary": "12 月 7 日，Anthropic 发布 Claude Code 2.1.339。经 Amazon Bedrock、Vertex AI 或 Microsoft Foundry 接入时，/model 新增 Haiku 5.5；会话若要在与开始时不同的账号或组织续接，终端先要求选择退出、切换登录或用副本继续，可勾选不再询问，也能用 CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 关闭。发布说明还警告 auto 模式内置安全检查即将结束，依赖它拦截的 hooks 需提前调整。【值得关注】跨账号续接先确认，把会话归属变成显式决策；共用账号的团队应先定好约定。",
+    "sourceName": "Anthropic Claude Code 官方发布说明",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+    "publishedAt": "2026-12-07T21:23:46.000Z",
+    "summaryFull": "12 月 7 日，Anthropic 发布 Claude Code 2.1.339。经 Amazon Bedrock、Vertex AI 或 Microsoft Foundry 接入时，/model 新增 Haiku 5.5；会话若要在与开始时不同的账号或组织续接，终端先要求选择退出、切换登录或用副本继续，可勾选不再询问，也能用 CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 关闭。发布说明还警告 auto 模式内置安全检查即将结束，依赖它拦截的 hooks 需提前调整。【值得关注】跨账号续接先确认，把会话归属变成显式决策；共用账号的团队应先定好约定。"
+  },
+  {
+    "title": "Hugging Face 公开 harness adapter 配方：Pi 上 Terminal-Bench 2.1 达 70.8%",
+    "summary": "12 月 7 日，Hugging Face 公开 harness adapter 训练配方：用 LoRA 让开源权重模型更会用某个 agent 的工具循环。团队为 Inkling 2 Mini 训了 Pi、Hermes Agent、Codex CLI、Oh My Pi、OpenCode、DeepSeek Harness 六个外壳的适配器；Terminal-Bench 2.1 的 89 题三次至少一次通过率，Pi 适配器 70.8%、基础 56.2%；Hermes Agent 在 SWE-bench Pro 解出 42/50（基础 36）。【值得关注】同模型换外壳成绩就变，榜单是模型加 harness 的合体，团队可自己补差距。",
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+    "publishedAt": "2026-12-07T00:00:00.783Z",
+    "summaryFull": "12 月 7 日，Hugging Face 公开 harness adapter 训练配方：用 LoRA 让开源权重模型更会用某个 agent 的工具循环。团队为 Inkling 2 Mini 训了 Pi、Hermes Agent、Codex CLI、Oh My Pi、OpenCode、DeepSeek Harness 六个外壳的适配器；Terminal-Bench 2.1 的 89 题三次至少一次通过率，Pi 适配器 70.8%、基础 56.2%；Hermes Agent 在 SWE-bench Pro 解出 42/50（基础 36）。【值得关注】同模型换外壳成绩就变，榜单是模型加 harness 的合体，团队可自己补差距。"
+  },
+  {
+    "title": "Anthropic 公开企业 agent 到生产的 5 阶段 13 步流程",
+    "summary": "12 月 7 日，Anthropic 在 Notes from the Field 公开前向部署工程师带企业客户把 agent 推上生产的方法，共 5 个阶段、13 个步骤：用例排序、发现与设计、构建并评测、上线决策、持续运营。文章称原型几天就能搭出来，但到生产的时间大多花在 agent 之外——系统读写权限、业务专家复核、风险合规签字；缺方法时常出现数据权限缺口、验收标准中途上移、上线前一周才做安全审查。阴影模式运行、按信任度递减人工复核是关键动作。【值得关注】流程把周边准备前置成显式阶段，排期应按阶段分摊人力，而不是用原型进度估上线时间。",
+    "sourceName": "Anthropic Notes from the Field",
+    "sourceUrl": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "summaryFull": "12 月 7 日，Anthropic 在 Notes from the Field 公开前向部署工程师带企业客户把 agent 推上生产的方法，共 5 个阶段、13 个步骤：用例排序、发现与设计、构建并评测、上线决策、持续运营。文章称原型几天就能搭出来，但到生产的时间大多花在 agent 之外——系统读写权限、业务专家复核、风险合规签字；缺方法时常出现数据权限缺口、验收标准中途上移、上线前一周才做安全审查。阴影模式运行、按信任度递减人工复核是关键动作。【值得关注】流程把周边准备前置成显式阶段，排期应按阶段分摊人力，而不是用原型进度估上线时间。"
+  }
+]

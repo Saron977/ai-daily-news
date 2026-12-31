@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 人才并购 Opaque：拿下机密计算，标的估值曾达 3 亿美元",
+      "summary": "10 月 13 日 Constellation Research 披露，Anthropic 以「人才并购」方式接手机密计算与 AI 公司 Opaque：获得其技术授权并吸纳部分团队，交易金额未披露。Opaque 曾与英伟达、英特尔、微软、谷歌合作机密计算，B 轮融资 2400 万美元、估值 3 亿美元，近月推进主权 AI 与本地部署开放标准；CEO Aaron Fulkerson 已发博客确认新协议。【值得关注】这是 Anthropic 争夺「主权 AI / 本地部署」大客户的补强：机密计算直接决定金融、政府能否把 Claude 放进自有环境，比多一个模型跑分更能撬动高价值订单。",
+      "sourceName": "Digital Today",
+      "sourceUrl": "https://www.digitaltoday.co.kr/en/view/114331/anthropic-effectively-acquires-opaque-confidential-computing-ai-startup",
+      "publishedAt": "2026-10-14T01:30:00.000Z",
+      "summaryFull": "10 月 13 日 Constellation Research 披露，Anthropic 以「人才并购」方式接手机密计算与 AI 公司 Opaque：获得其技术授权并吸纳部分团队，交易金额未披露。Opaque 曾与英伟达、英特尔、微软、谷歌合作机密计算，B 轮融资 2400 万美元、估值 3 亿美元，近月推进主权 AI 与本地部署开放标准；CEO Aaron Fulkerson 已发博客确认新协议。【值得关注】这是 Anthropic 争夺「主权 AI / 本地部署」大客户的补强：机密计算直接决定金融、政府能否把 Claude 放进自有环境，比多一个模型跑分更能撬动高价值订单。"
+    },
+    {
+      "title": "Anthropic 申请全员重审：不服上诉法院 2:1 维持供应链风险认定",
+      "summary": "据彭博社报道，Anthropic 于当地时间 10 月 13 日向哥伦比亚特区巡回上诉法院申请由全体法官复核 9 月 25 日三人合议庭 2:1 的裁决，该裁决维持了特朗普政府将其认定为「危害美国国家安全供应链风险主体」的决定。Anthropic 主张多数意见误读法律，允许国防部在没有预先认定流程的情况下行动，且已有证据显示该认定是对其公开谈论 AI 安全的报复。今年 3 月国防部作出认定；加州同类诉讼中 Anthropic 胜诉，法官 Rita F. Lin 8 月下令解除禁令；案号 26-01049。【值得关注】争的是 AI 安全护栏由谁掌控：上诉若失败，Claude 将被长期挡在联邦与国防采购之外。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://it.ithome.com/archiver/1/012/630.htm",
+      "publishedAt": "2026-10-13T23:07:38.000Z",
+      "summaryFull": "据彭博社报道，Anthropic 于当地时间 10 月 13 日向哥伦比亚特区巡回上诉法院申请由全体法官复核 9 月 25 日三人合议庭 2:1 的裁决，该裁决维持了特朗普政府将其认定为「危害美国国家安全供应链风险主体」的决定。Anthropic 主张多数意见误读法律，允许国防部在没有预先认定流程的情况下行动，且已有证据显示该认定是对其公开谈论 AI 安全的报复。今年 3 月国防部作出认定；加州同类诉讼中 Anthropic 胜诉，法官 Rita F. Lin 8 月下令解除禁令；案号 26-01049。【值得关注】争的是 AI 安全护栏由谁掌控：上诉若失败，Claude 将被长期挡在联邦与国防采购之外。"
+    },
+    {
+      "title": "NTT Data 拟为 Anthropic 建日本首个数据中心：或投 1 万亿日元、500MW",
+      "summary": "The Next Web 10 月 13 日引日经亚洲报道：NTT Data 接近与 Anthropic 达成大阪数据中心协议，将是日本首个专为 Anthropic 建设的站点。仅建设成本最高 1 万亿日元（约 63 亿美元），加上大量 GPU 服务器后总投入将达数万亿日元；用电规模最高 500 兆瓦，属日本最大级别之一。双方目标 2027 年 3 月底签约，最早 2028 年部分投运；因电网取电慢，前期考虑自发电与燃料电池。Anthropic 在日本已有基础：5 月日立同意向约 29 万员工铺开 Claude。【值得关注】继 IREN 云协议后，Anthropic 把算力自建延伸到海外，用电力与落地国换推理成本和合规筹码。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/ntt-data-anthropic-osaka-data-centre",
+      "publishedAt": "2026-10-13T06:12:00.000Z",
+      "summaryFull": "The Next Web 10 月 13 日引日经亚洲报道：NTT Data 接近与 Anthropic 达成大阪数据中心协议，将是日本首个专为 Anthropic 建设的站点。仅建设成本最高 1 万亿日元（约 63 亿美元），加上大量 GPU 服务器后总投入将达数万亿日元；用电规模最高 500 兆瓦，属日本最大级别之一。双方目标 2027 年 3 月底签约，最早 2028 年部分投运；因电网取电慢，前期考虑自发电与燃料电池。Anthropic 在日本已有基础：5 月日立同意向约 29 万员工铺开 Claude。【值得关注】继 IREN 云协议后，Anthropic 把算力自建延伸到海外，用电力与落地国换推理成本和合规筹码。"
+    },
+    {
+      "title": "Anthropic 今日首次披露 Q3 财务：Pre-IPO 投资者日登场",
+      "summary": "10 月 14 日，Anthropic 在旧金山总部举行 Pre-IPO 投资者日，首次向潜在机构投资者披露第三季度财务数据（彭博最先报道会议安排，CNBC 10 月 13 日跟进）。公司年初已向 SEC 秘密递交材料但尚未公开 S-1，路透社称计划 11 月上市，估值目标最高 2 万亿美元。投资人关注的核心是营收口径是否计入云伙伴分成——上周 OpenAI 把营收修正为 500 亿美元、低于市场流传的 700 亿，正是这一口径引发芯片股与纳指波动。【值得关注】私募 AI 公司的财务口径已成为公开市场的定价变量：若沿用不计伙伴收入的口径，2 万亿美元估值要接受更严格的营收检验。",
+      "sourceName": "财联社·科创板日报",
+      "sourceUrl": "https://www.cls.cn/detail/2504057",
+      "publishedAt": "2026-10-14T01:10:18.000Z",
+      "summaryFull": "10 月 14 日，Anthropic 在旧金山总部举行 Pre-IPO 投资者日，首次向潜在机构投资者披露第三季度财务数据（彭博最先报道会议安排，CNBC 10 月 13 日跟进）。公司年初已向 SEC 秘密递交材料但尚未公开 S-1，路透社称计划 11 月上市，估值目标最高 2 万亿美元。投资人关注的核心是营收口径是否计入云伙伴分成——上周 OpenAI 把营收修正为 500 亿美元、低于市场流传的 700 亿，正是这一口径引发芯片股与纳指波动。【值得关注】私募 AI 公司的财务口径已成为公开市场的定价变量：若沿用不计伙伴收入的口径，2 万亿美元估值要接受更严格的营收检验。"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI一名工程师涉嫌在会议室私装录音设备被捕，最高5年监禁",
+      "summary": "美国司法部10月13日（当地时间）指控OpenAI工程师Abdulrahman Alfozan在旧金山总部一间高管会议室电视背面USB口私装精密录音设备，设备以卫生纸包裹藏匿、9月30日被发现，该35岁沙特籍员工上周五被捕、已被解雇，首次出庭后定于10月19日再开庭，罪名是非法截取口头通信，最高可判5年。OpenAI称用自家模型分析设备锁定安装者，尚无证据显示模型权重、源代码或客户数据被不当访问或外泄；FBI局长称其意图窃取公司超智能技术的敏感对话。【值得关注】前沿实验室的内部人风险已从「论文泄露」升级为物理窃听，而OpenAI用自家模型做取证，等于把模型能力第一次公开用于内部安全调查。",
+      "summaryFull": "美国司法部10月13日（当地时间）指控OpenAI工程师Abdulrahman Alfozan在旧金山总部一间高管会议室电视背面USB口私装精密录音设备，设备以卫生纸包裹藏匿、9月30日被发现，该35岁沙特籍员工上周五被捕、已被解雇，首次出庭后定于10月19日再开庭，罪名是非法截取口头通信，最高可判5年。OpenAI称用自家模型分析设备锁定安装者，尚无证据显示模型权重、源代码或客户数据被不当访问或外泄；FBI局长称其意图窃取公司超智能技术的敏感对话。【值得关注】前沿实验室的内部人风险已从「论文泄露」升级为物理窃听，而OpenAI用自家模型做取证，等于把模型能力第一次公开用于内部安全调查。",
+      "sourceName": "美联社（The Canadian Press 转载）",
+      "sourceUrl": "https://www.thecanadianpressnews.ca/science/employee-arrested-after-listening-device-found-in-openai-conference-room-fbi-and-the-company-say/article_2d54cb2b-b077-52d6-b29e-5c6c9bc46a5c.html",
+      "publishedAt": "2026-10-13T20:36:00.000Z"
+    },
+    {
+      "title": "苹果诉OpenAI窃密案：法院令5天内交招聘材料，LINE私聊取证获批",
+      "summary": "加州北区联邦地区法院法官Edward Davila于10月13日裁定，苹果可就7月提起的商业秘密诉讼快速调取OpenAI招聘材料，范围为OpenAI面试前苹果员工（应聘消费硬件与机器人部门）的记录，可能含面试清单、指引、手册、脚本、技术演示及面试提及苹果技术或零部件的记录。OpenAI须5天内移交已整理材料、14天内补齐其余材料；法院同时批准调取涉案人员的LINE私聊记录。但金属表面处理、电源管理等特定研发资料及更广硬件研究资料的申请被驳回，苹果可缩小范围重提。【值得关注】取证直插招聘环节，挖角流程本身成了商业秘密战场，OpenAI首款硬件量产前的合规成本与人事流程摩擦将同步上升。",
+      "summaryFull": "加州北区联邦地区法院法官Edward Davila于10月13日裁定，苹果可就7月提起的商业秘密诉讼快速调取OpenAI招聘材料，范围为OpenAI面试前苹果员工（应聘消费硬件与机器人部门）的记录，可能含面试清单、指引、手册、脚本、技术演示及面试提及苹果技术或零部件的记录。OpenAI须5天内移交已整理材料、14天内补齐其余材料；法院同时批准调取涉案人员的LINE私聊记录。但金属表面处理、电源管理等特定研发资料及更广硬件研究资料的申请被驳回，苹果可缩小范围重提。【值得关注】取证直插招聘环节，挖角流程本身成了商业秘密战场，OpenAI首款硬件量产前的合规成本与人事流程摩擦将同步上升。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/10/13/judge-orders-openai-to-turn-over-hiring-records-in-apple-trade-secrets-case/",
+      "publishedAt": "2026-10-13T20:36:00.000Z"
+    },
+    {
+      "title": "OpenAI洽谈收购安全公司Trail of Bits，约40名工程师",
+      "summary": "The Information于10月13日报道，OpenAI正就收购纽约网络安全公司Trail of Bits进行初步谈判，交易规模未披露，双方均未公开确认。该公司2012年成立、约40名工程师，专长挖掘并修复开源软件漏洞，曾为Uniswap、Aave等项目做安全审计；2026年6月已与OpenAI合作「Patch the Planet」开源安全计划，用Codex等模型把原本数周的补丁工作压缩到一天，累计发现数百个漏洞、合并数十个补丁。OpenAI近期还从谷歌旗下Wiz挖来高管出任首席营收官。【值得关注】OpenAI把安全从合规成本变成产品线，既应对AI被用于攻击的趋势，也在模型API价格战之外开辟网络安全收入。",
+      "summaryFull": "The Information于10月13日报道，OpenAI正就收购纽约网络安全公司Trail of Bits进行初步谈判，交易规模未披露，双方均未公开确认。该公司2012年成立、约40名工程师，专长挖掘并修复开源软件漏洞，曾为Uniswap、Aave等项目做安全审计；2026年6月已与OpenAI合作「Patch the Planet」开源安全计划，用Codex等模型把原本数周的补丁工作压缩到一天，累计发现数百个漏洞、合并数十个补丁。OpenAI近期还从谷歌旗下Wiz挖来高管出任首席营收官。【值得关注】OpenAI把安全从合规成本变成产品线，既应对AI被用于攻击的趋势，也在模型API价格战之外开辟网络安全收入。",
+      "sourceName": "韩联社（引述 The Information）",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261014042500009",
+      "publishedAt": "2026-10-14T00:51:00.000Z"
+    },
+    {
+      "title": "ChatGPT的dots登陆iOS与Android，可用语音直接指挥Codex",
+      "summary": "据PC Watch 10月13日报道，OpenAI于10月10日宣布常驻式AI智能体dots支持在手机端创建，iOS与Android最新版ChatGPT应用即可使用。dots搭载GPT-6 Astra，属云端常驻型代理，电脑关机后仍能继续执行任务；此前移动端只能调用预先设好的dots，本次更新后可直接创建与配置，并结合ChatGPT对话与既有Codex线程，启动新的Codex任务、延续旧线程，或编辑ChatGPT Work的已排程任务。【值得关注】代理入口从桌面搬到手机、以语音为主操作，OpenAI正面竞争Meta常驻助手Muse，争夺「碎片时间能否转化为代理执行时长」。",
+      "summaryFull": "据PC Watch 10月13日报道，OpenAI于10月10日宣布常驻式AI智能体dots支持在手机端创建，iOS与Android最新版ChatGPT应用即可使用。dots搭载GPT-6 Astra，属云端常驻型代理，电脑关机后仍能继续执行任务；此前移动端只能调用预先设好的dots，本次更新后可直接创建与配置，并结合ChatGPT对话与既有Codex线程，启动新的Codex任务、延续旧线程，或编辑ChatGPT Work的已排程任务。【值得关注】代理入口从桌面搬到手机、以语音为主操作，OpenAI正面竞争Meta常驻助手Muse，争夺「碎片时间能否转化为代理执行时长」。",
+      "sourceName": "PC Watch",
+      "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2147525.html",
+      "publishedAt": "2026-10-13T03:03:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "AWS 首次让 Claude 可本地部署：AI Factory 交付，Nitro v7 隔离数据",
+      "summary": "AWS 与 Anthropic 在 AWS 年度大会 2026 上宣布，Claude 首次支持部署到企业自有数据中心。企业可通过 AI Factory（AWS 在客户机房交付并运维的私有云方案）和 Amazon Bedrock 使用 Claude，两家公司同时发布面向 Bedrock 的 Claude Managed Agent。方案基于 Nitro v7，提示词、模型回复与上传文件对 AWS 和 Anthropic 均不可见，双方也无法将其用于模型训练。【值得关注】这是 Claude 首次允许私有化部署，Anthropic 由此能进入过去难以覆盖的强监管与大型企业机房，但也会削弱其对模型运行环境的直接管控。",
+      "sourceName": "Digital Today（引 TechCrunch）",
+      "sourceUrl": "https://www.digitaltoday.co.kr/cn/view/133444/claude-available-on-premises-not-just-cloud-aws-anthropic-alliance",
+      "publishedAt": "2026-12-01T21:43:28.000Z",
+      "summaryFull": "AWS 与 Anthropic 在 AWS 年度大会 2026 上宣布，Claude 首次支持部署到企业自有数据中心。企业可通过 AI Factory（AWS 在客户机房交付并运维的私有云方案）和 Amazon Bedrock 使用 Claude，两家公司同时发布面向 Bedrock 的 Claude Managed Agent。方案基于 Nitro v7，提示词、模型回复与上传文件对 AWS 和 Anthropic 均不可见，双方也无法将其用于模型训练。【值得关注】这是 Claude 首次允许私有化部署，Anthropic 由此能进入过去难以覆盖的强监管与大型企业机房，但也会削弱其对模型运行环境的直接管控。"
+    },
+    {
+      "title": "Claude Mythos 5.2 首入 AWS GovCloud，早期计划累计发现 12.9 万漏洞",
+      "summary": "IT 时代网 12 月 1 日报道，Anthropic 网络安全模型 Claude Mythos 5.2 已通过 Amazon Bedrock 接入 AWS GovCloud 美国政府云区域，这是 Mythos 首次进入该区域，获批客户可处理受《国际武器贸易条例》约束的工作负载。2026 年 4 月至 7 月的有限访问计划中，参与机构报告累计发现至少 12.9 万个已确认漏洞（机构自行核实、未经第三方审计）。访问须通过网安验证计划审核，该计划此前已覆盖 Opus 5.5 与 Sonnet 5.5。【值得关注】把攻防模型放进政府云，等于让同一家模型厂商审阅最敏感的漏洞数据，安全护栏与第三方审计要求会被同步抬高。",
+      "sourceName": "IT 时代网",
+      "sourceUrl": "https://www.itsdw.cn/news/55380.html",
+      "publishedAt": "2026-12-01T00:20:25.000Z",
+      "summaryFull": "IT 时代网 12 月 1 日报道，Anthropic 网络安全模型 Claude Mythos 5.2 已通过 Amazon Bedrock 接入 AWS GovCloud 美国政府云区域，这是 Mythos 首次进入该区域，获批客户可处理受《国际武器贸易条例》约束的工作负载。2026 年 4 月至 7 月的有限访问计划中，参与机构报告累计发现至少 12.9 万个已确认漏洞（机构自行核实、未经第三方审计）。访问须通过网安验证计划审核，该计划此前已覆盖 Opus 5.5 与 Sonnet 5.5。【值得关注】把攻防模型放进政府云，等于让同一家模型厂商审阅最敏感的漏洞数据，安全护栏与第三方审计要求会被同步抬高。"
+    },
+    {
+      "title": "摩根大通预计 Anthropic 12 月纳入纳斯达克 100，带来约 127 亿美元被动买入",
+      "summary": "路透社 12 月 1 日报道，摩根大通在当日报告中预计，新上市的 Anthropic（ANT）将在纳斯达克 12 月 11 日的年度成分股调整中纳入纳斯达克 100 指数，按 830 亿美元指数调仓总规模测算，将带来约 127 亿美元被动资金买入；纳斯达克 12 月 11 日公布结果、12 月 18 日生效，CoreWeave 可能被移出。Anthropic 11 月完成 935 亿美元 IPO，股价一度跌破 83 美元发行价，近日已回升至发行价上方。【值得关注】被动纳入带来确定性买盘，但决定权重的还是解禁后的自由流通市值，12 月 15 日锁定期到期与 18 日生效只隔三天，波动可能被放大。",
+      "sourceName": "CNBC TV18（路透社）",
+      "sourceUrl": "https://www.cnbctv18.com/technology/anthropic-seen-joining-nasdaq-100-in-annual-reshuffle-jp-morgan-says-20045790.htm",
+      "publishedAt": "2026-12-01T15:08:00.000Z",
+      "summaryFull": "路透社 12 月 1 日报道，摩根大通在当日报告中预计，新上市的 Anthropic（ANT）将在纳斯达克 12 月 11 日的年度成分股调整中纳入纳斯达克 100 指数，按 830 亿美元指数调仓总规模测算，将带来约 127 亿美元被动资金买入；纳斯达克 12 月 11 日公布结果、12 月 18 日生效，CoreWeave 可能被移出。Anthropic 11 月完成 935 亿美元 IPO，股价一度跌破 83 美元发行价，近日已回升至发行价上方。【值得关注】被动纳入带来确定性买盘，但决定权重的还是解禁后的自由流通市值，12 月 15 日锁定期到期与 18 日生效只隔三天，波动可能被放大。"
+    },
+    {
+      "title": "Anthropic 拟售 Claude Science 并求购药企数据，遭生物科技公司抵制",
+      "summary": "新浪科技 12 月 1 日报道，Anthropic CEO 达里奥·阿莫代称 AI 将攻克绝大多数疾病；公司计划向生物科技公司售卖新的 Claude Science 模型，并向药企求购科研数据授权，但成熟药企与初创公司正形成联合抵制。DCVC 投资人杰森·庞廷建议创始人不要出售数据，Noetik CEO 罗恩·阿尔法直言「把数据授权给 Anthropic，我们公司存在的意义是什么」。此前 Anthropic 已收购 Coefficient Bio 与 Mithril Medicine 搭建生命科学部门。【值得关注】卖模型同时买数据，Anthropic 既是客户又是潜在竞争者，药企授权意愿取决于数据边界与竞业条款，而不是报价高低。",
+      "sourceName": "北方网（新浪科技）",
+      "sourceUrl": "https://it.enorth.com.cn/system/2026/12/01/060053532.shtml",
+      "publishedAt": "2026-12-01T08:29:52.000Z",
+      "summaryFull": "新浪科技 12 月 1 日报道，Anthropic CEO 达里奥·阿莫代称 AI 将攻克绝大多数疾病；公司计划向生物科技公司售卖新的 Claude Science 模型，并向药企求购科研数据授权，但成熟药企与初创公司正形成联合抵制。DCVC 投资人杰森·庞廷建议创始人不要出售数据，Noetik CEO 罗恩·阿尔法直言「把数据授权给 Anthropic，我们公司存在的意义是什么」。此前 Anthropic 已收购 Coefficient Bio 与 Mithril Medicine 搭建生命科学部门。【值得关注】卖模型同时买数据，Anthropic 既是客户又是潜在竞争者，药企授权意愿取决于数据边界与竞业条款，而不是报价高低。"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 发布 GPT-6.2 Cyber：主打网络安全，词元使用效率更高",
+      "summary": "当地时间 12 月 1 日，OpenAI 正式发布面向网络安全的 GPT-6.2 Cyber，称其具备前所未有的安全能力、词元使用效率更高。符合条件的客户可通过 OpenAI API 与 Codex 提前使用，Amazon Bedrock 版本即将上线；Bedrock 目前已通过 Daybreak Red 提供 GPT-6 Cyber，通过 Daybreak Blue 提供 GPT-6 Sol 与 Luna。【值得关注】把前沿模型按安全任务拆成独立产品线，意味着 OpenAI 正用垂直模型直接争夺企业安全预算，而不只是拼通用能力。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.163.com/dy/article/LD4QKM1P0511B8LM.html",
+      "publishedAt": "2026-12-02T01:35:08.000Z",
+      "summaryFull": "当地时间 12 月 1 日，OpenAI 正式发布面向网络安全的 GPT-6.2 Cyber，称其具备前所未有的安全能力、词元使用效率更高。符合条件的客户可通过 OpenAI API 与 Codex 提前使用，Amazon Bedrock 版本即将上线；Bedrock 目前已通过 Daybreak Red 提供 GPT-6 Cyber，通过 Daybreak Blue 提供 GPT-6 Sol 与 Luna。【值得关注】把前沿模型按安全任务拆成独立产品线，意味着 OpenAI 正用垂直模型直接争夺企业安全预算，而不只是拼通用能力。"
+    },
+    {
+      "title": "OpenAI 扩大与 AWS 合作：Cyber 模型上 Bedrock，发放最多 2500 万美元积分",
+      "summary": "12 月 1 日 re:Invent 期间，OpenAI 宣布扩大与 AWS 合作：GPT-6.2 Cyber 即将登陆 Amazon Bedrock，现有 GPT-6 Cyber、GPT-6 Sol/Luna 分别经 Daybreak Red/Blue 提供；符合条件客户可获 OpenAI 出资的 AWS 积分，上限 2500 万美元。OpenAI 称模型登陆 Bedrock 不足 6 个月增速已超其他供应商，AWS Continuum 的漏洞证据也将接入 Codex 辅助优先修复。【值得关注】从卖算力到卖安全模型通道，AWS 用积分与联合工程把 OpenAI 企业采购绑进自家云，Bedrock 正成为其企业侧最快增长渠道。",
+      "sourceName": "OpenAI 官方博客",
+      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "summaryFull": "12 月 1 日 re:Invent 期间，OpenAI 宣布扩大与 AWS 合作：GPT-6.2 Cyber 即将登陆 Amazon Bedrock，现有 GPT-6 Cyber、GPT-6 Sol/Luna 分别经 Daybreak Red/Blue 提供；符合条件客户可获 OpenAI 出资的 AWS 积分，上限 2500 万美元。OpenAI 称模型登陆 Bedrock 不足 6 个月增速已超其他供应商，AWS Continuum 的漏洞证据也将接入 Codex 辅助优先修复。【值得关注】从卖算力到卖安全模型通道，AWS 用积分与联合工程把 OpenAI 企业采购绑进自家云，Bedrock 正成为其企业侧最快增长渠道。"
+    },
+    {
+      "title": "OpenAI 推迟 IPO 至 2027 年上半年：Q3 经营亏损 135 亿美元",
+      "summary": "据《金融时报》12 月 1 日报道，OpenAI 已将 IPO 从年内推迟至 2027 年上半年。目标估值降至 1.25 万亿美元、融资额缩至 200 亿美元后投资者认购仍疲软，认购期限被迫延长；2026 年第三季度计入股权激励后经营亏损约 135 亿美元，月现金消耗数十亿美元。OpenAI 回应称 Q3 年化收入增速超 70%、企业业务年化收入翻倍，现有 12 亿周活与近 1 亿付费用户，预计 2026 年营收 350 亿美元、2027 年 1050 亿美元。【值得关注】上市推迟等于把 350 亿至 1050 亿美元的营收跳升押给公开市场检验，1.25 万亿估值暂时只能靠私募与债务续命。",
+      "sourceName": "金融界",
+      "sourceUrl": "https://m.jrj.com.cn/rss/sohu/2026/12/1/59337230.shtml",
+      "publishedAt": "2026-12-01T06:33:00.000Z",
+      "summaryFull": "据《金融时报》12 月 1 日报道，OpenAI 已将 IPO 从年内推迟至 2027 年上半年。目标估值降至 1.25 万亿美元、融资额缩至 200 亿美元后投资者认购仍疲软，认购期限被迫延长；2026 年第三季度计入股权激励后经营亏损约 135 亿美元，月现金消耗数十亿美元。OpenAI 回应称 Q3 年化收入增速超 70%、企业业务年化收入翻倍，现有 12 亿周活与近 1 亿付费用户，预计 2026 年营收 350 亿美元、2027 年 1050 亿美元。【值得关注】上市推迟等于把 350 亿至 1050 亿美元的营收跳升押给公开市场检验，1.25 万亿估值暂时只能靠私募与债务续命。"
+    },
+    {
+      "title": "欧盟 AI 水印条款 12 月 2 日生效：OpenAI 已为欧洲用户上线隐形文本水印",
+      "summary": "欧盟《人工智能法案》中源自 7 月 8 日 omnibus 的两项条款于 12 月 2 日生效：生成式 AI 服务商须对 AI 生成的文字、图像、音频与视频做机器可读标注，2026 年 8 月 2 日前已部署模型的宽限期同日结束。OpenAI 已在 10 月为欧洲用户上线不可见文本水印，其自测显示 400 词文本检出率 95%，每 10 个词替换 1 个同义词即降至 66%；目前 Google SynthID Detector 可读取 OpenAI 签名，但尚无覆盖全市场的通用读取器。【值得关注】水印由自愿承诺变成法定义务，66% 的鲁棒性却说明合规底线与可信溯源之间还有明显差距。",
+      "sourceName": "ZDNet 法国",
+      "sourceUrl": "https://www.zdnet.fr/actualites/ai-act-des-mercredi-chatgpt-claude-ou-encore-gemini-passent-au-filigrane-obligatoire-en-europe-508979.htm",
+      "publishedAt": "2026-12-01T09:00:35.000Z",
+      "summaryFull": "欧盟《人工智能法案》中源自 7 月 8 日 omnibus 的两项条款于 12 月 2 日生效：生成式 AI 服务商须对 AI 生成的文字、图像、音频与视频做机器可读标注，2026 年 8 月 2 日前已部署模型的宽限期同日结束。OpenAI 已在 10 月为欧洲用户上线不可见文本水印，其自测显示 400 词文本检出率 95%，每 10 个词替换 1 个同义词即降至 66%；目前 Google SynthID Detector 可读取 OpenAI 签名，但尚无覆盖全市场的通用读取器。【值得关注】水印由自愿承诺变成法定义务，66% 的鲁棒性却说明合规底线与可信溯源之间还有明显差距。"
+    }
+  ]
+}

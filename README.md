@@ -21,19 +21,33 @@
 ```
 news/
 ├── tools/
-│   ├── newspipe.py     # 主工具：new / assemble / validate / render / index / check-links / all
+│   ├── newspipe.py     # 主工具：new / assemble / validate / render / index / check-links / all / path
 │   ├── template.html   # 单文件报告模板（占位符 __DATA__ / __TITLE__ / __DESC__ / __BUILD__）
 │   ├── selftest.js     # 渲染产物自检：桩 DOM 执行 JS + 结构 + 新鲜度断言
 │   ├── readurl.py      # curl 抓网页抽正文（核实来源；沙箱里 web_fetch 常被 DNS 拦）
-│   ├── daily.sh        # 一条命令跑完当日流程（拼装→校验渲染→自检）
-│   └── publish.sh      # 生成 + 提交 + 推送（GitHub 归档）
+│   ├── brief.py        # 单板块检索简报（窗口/字段/去重/边界/成本约束）
+│   ├── finalize.py     # 体检 → 归档 → 合并 _parts → 出报告（幂等）
+│   ├── reorg.py        # 把根目录旧报告归位到 archive/（幂等）
+│   ├── shot.sh         # 可选：headless 截图做排版 QA
+│   ├── daily.sh        # 拼装 → 校验渲染 → 自检
+│   └── publish.sh      # finalize → 提交 → 推送（GitHub 归档）
+├── archive/            # 报告产物，按「年-月-周」归档
+│   ├── 2026-11-W4/AI新闻速览_2026-11-23.html
+│   └── …               # 每月 1–7 日 W1、8–14 日 W2、15–21 日 W3、22–28 日 W4、29 日起 W5
 ├── data/
 │   ├── YYYY-MM-DD.json # 每日内容（唯一需要人/LLM 写的文件）
-│   └── raw/            # 检索原始产出（assemble 的输入，可留档）
+│   └── raw/            # 检索原始产出（assemble 的输入）+ 按期留档 raw/<date>/
 ├── _scratch/           # 回归用样例，不参与渲染
-├── AI新闻速览_YYYY-MM-DD.html   # 产物，单文件、可离线、可直接发
-├── index.html          # 归档索引（按月份分组）
+├── index.html          # 归档索引（按周分组，链接指向 archive/）
 └── feed.xml            # RSS 2.0
+```
+
+产物路径统一由 `newspipe.py path --date YYYY-MM-DD` 计算，脚本里不要硬编码报告路径：
+
+```bash
+python3 tools/newspipe.py path --date 2026-11-23
+# archive/2026-11-W4/AI新闻速览_2026-11-23.html
+python3 tools/reorg.py --dry-run   # 查看待归位的旧报告
 ```
 
 ## 用法
@@ -71,6 +85,50 @@ python3 tools/readurl.py "<url>" --grep "关键词"             # 核实来源
 ```
 
 退出码：`0` 通过、`1` 校验有错误、`2` 数据缺陷或渲染被拒——方便挂到 CI / 定时任务上。
+
+### 低成本流程（推荐，2026-11 起）
+
+把「查重 / 校验 / 合并 / 渲染」全部下沉到脚本，提示词里只留板块名：
+
+```bash
+# 1) 每个板块一个检索 agent，提示词两行：
+#    先跑 python3 tools/brief.py --date <date> --section <slug>
+#    产出写 data/raw/_parts/<slug>.json
+python3 tools/brief.py --date 2026-11-26 --section ai_coding          # 先看简报
+python3 tools/brief.py --date 2026-11-26 --prompt --section ai_coding # 直接产出提示词
+
+# 2) 主线 5 行写进 data/raw/_parts/highlights.txt
+
+# 3) 一条命令：体检 → 归档上期 raw → 合并 → 校验 → 渲染 → 索引 → 自检
+python3 tools/finalize.py --date 2026-11-26
+python3 tools/finalize.py --date 2026-11-26 --open      # 顺带打开浏览器
+python3 tools/finalize.py --date 2026-11-26 --links     # 顺带并发探活
+python3 tools/finalize.py --date 2026-11-26 --dry-run   # 只体检，不写任何文件
+```
+
+`brief.py` 现场生成：时间窗口（焦点 3 天 / 一般 7 天）、空档天数、字段与长度规则、
+**近 7 天同板块已用标题**、**板块边界（不写什么）**、成本约束（≤4 次 search、≤7 次 readurl）。
+`finalize.py` 在合并前拦截：标题超长、摘要字数越界、缺【值得关注】、首页链接、跨板块同链接；
+跨期同链接与标题相似度由 `newspipe.py validate` 兜底。
+
+成本模型（对比 2026-11 之前的手工做法）：
+
+| 环节 | 旧 | 新 |
+|---|---|---|
+| 6 份板块提示词 | 每份约 1.1k token，去重清单靠手抄 | 每份约 60 token，简报由脚本现场生成 |
+| 来源核对 | 每条 2–3 个来源交叉验证 | 每条 1 个关键来源 + 工具链查重/查新 |
+| 合并 raw、写 highlights、归档 | 手写约 40 行 Python | 一条 `finalize.py` |
+| 排版 QA | 每期 headless 截图再读图 | 默认跳过，改版时 `tools/shot.sh` 截一次 |
+| 对话交付 | 全文 25+ 条贴进对话（约 9k token） | 主线 + 标题清单（约 1.5k token） |
+
+编队选择（`brief.py --plan`）：
+
+- **6 路（默认）**：`ai_coding | embodied | weekly | anthropic | openai | tibo`，wall clock 最短。
+- **4 路**：`ai_coding | embodied | weekly+tibo | anthropic+openai`，省两份固定开销，
+  但一般板块要写 8–9 条，wall clock 约 +40%，适合不赶时间的补刊。
+
+经验值：单期 token 约降一半，wall clock 从 13–15 分钟降到 7 分钟（6 路）；
+`check-links` 并发化后从 ~40 秒降到 ~4 秒，全量覆盖不抽样。
 
 ### raw 约定（`data/raw/`）
 
@@ -133,8 +191,13 @@ python3 tools/readurl.py "<url>" --grep "关键词"             # 核实来源
 }
 ```
 
-`total` 不需要手填（会被重算）。板块与顺序默认对齐 6 板块骨架：
-AI Coding / 具身智能 / 一周大事 / Anthropic（A社）/ OpenAI / Tibo · Codex 额度重置信号。
+`total` 不需要手填（会被重算）。板块与顺序默认对齐 8 板块骨架：
+AI Coding / 具身智能 / 一周大事 / Anthropic（A社）/ OpenAI / Gemini（谷歌）/
+Gemini · 额度与重置信号 / Tibo · Codex 额度重置信号。
+
+> 2026-12 起新增两个 Gemini 板块：`gemini`（模型能力与产品）与 `gemini_quota`
+> （额度/限流/重置信号，规格对齐 Tibo 栏）。原始产出分别是
+> `data/raw/gemini.json` 与 `data/raw/gemini_quota.json`。
 
 ## validate 会检查什么
 

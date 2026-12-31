@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/24 Antigravity v2.43.0 预埋圣诞重置界面：预留 1 次免费重置，待服务器开启",
+    "summary": "蓝点网 12 月 24 日报道，Antigravity 桌面版 v2.43.0 前端已预埋圣诞主题的 Gemini 额度重置界面，通过特殊启动参数可提前看到圣诞帽与弹窗，文案称将赠送 1 次免费重置，副标题为「你的 Gemini 用量上限已经重置」，点击后变为「享受重置，节日愉快」。但该功能由服务端指令控制，尚未调用重置接口，当前点击无效，需等谷歌开放；是否面向所有用户、何时开启均未官宣，文章推测或在 12 月 25 日 0 时（UTC）上线。【值得关注】重置目前只是待服务端开关的前端预埋，官方未承诺全员与具体日期，额度较多者不必为传言赶在圣诞节前空耗。",
+    "sourceName": "蓝点网",
+    "sourceUrl": "https://www.landian.news/archives/156474.html",
+    "publishedAt": "2026-12-24T00:30:00.000Z",
+    "summaryFull": "蓝点网 12 月 24 日报道，Antigravity 桌面版 v2.43.0 前端已预埋圣诞主题的 Gemini 额度重置界面，通过特殊启动参数可提前看到圣诞帽与弹窗，文案称将赠送 1 次免费重置，副标题为「你的 Gemini 用量上限已经重置」，点击后变为「享受重置，节日愉快」。但该功能由服务端指令控制，尚未调用重置接口，当前点击无效，需等谷歌开放；是否面向所有用户、何时开启均未官宣，文章推测或在 12 月 25 日 0 时（UTC）上线。【值得关注】重置目前只是待服务端开关的前端预埋，官方未承诺全员与具体日期，额度较多者不必为传言赶在圣诞节前空耗。"
+  },
+  {
+    "title": "12/23 新订 Ultra 20x 四小时周额仅余 0.08%，论坛支持称重订后周期归属无文档",
+    "summary": "Google AI Developers Forum 12 月 23 日帖：Ultra 用户称 12 月 22 日旧订阅到期后 17:36 重订，经 972 次生成、231.5M 输入 token（缓存命中 96.2%），22:02 即报 429、周额仅余 0.08%；倒计时指向 12 月 27 日 05:52，周期始于重订前的 12 月 20 日。论坛支持 Rebbanpalli_Naveen 称，文档未规定旧周期在过期重激活后是否延续，无法确认是否结转，不能核对逐账号用量或重置额度，仅建议重登并交 /feedback。【值得关注】重订后周期归属无明文，旧周期携带风险未排除，重订前宜核对倒计时并留 429 与用量快照。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/217163",
+    "publishedAt": "2026-12-23T12:50:12.158Z",
+    "summaryFull": "Google AI Developers Forum 12 月 23 日帖：Ultra 用户称 12 月 22 日旧订阅到期后 17:36 重订，经 972 次生成、231.5M 输入 token（缓存命中 96.2%），22:02 即报 429、周额仅余 0.08%；倒计时指向 12 月 27 日 05:52，周期始于重订前的 12 月 20 日。论坛支持 Rebbanpalli_Naveen 称，文档未规定旧周期在过期重激活后是否延续，无法确认是否结转，不能核对逐账号用量或重置额度，仅建议重登并交 /feedback。【值得关注】重订后周期归属无明文，旧周期携带风险未排除，重订前宜核对倒计时并留 429 与用量快照。"
+  },
+  {
+    "title": "12/24 AI Pro 学生用户：token 仅增 16%，周额消耗却增 3.9 倍（37.7M 耗 34.7%）",
+    "summary": "Google AI Developers Forum 12 月 23 日帖：Antigravity CLI 1.6.3 的 AI Pro 学生优惠用户称，12 月 13–14 日 32.6M token（94.7% 缓存）耗周额 8.9%，12 月 19–20 日 37.7M token（93.1% 缓存）却耗 34.7%；token 增 16%，周额消耗增 3.9 倍。首笔账单在 12 月 18 日，怀疑权益或计量异常，并称 12 月 3–5 日同档 Neon 100M token 仅耗 24.9%，请官方核查。【值得关注】仅为单一用户本地日志，但 token 仅增 16% 而周额消耗增 3.9 倍，官方应核对计量口径与权益。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/217401",
+    "publishedAt": "2026-12-23T22:36:02.534Z",
+    "summaryFull": "Google AI Developers Forum 12 月 23 日帖：Antigravity CLI 1.6.3 的 AI Pro 学生优惠用户称，12 月 13–14 日 32.6M token（94.7% 缓存）耗周额 8.9%，12 月 19–20 日 37.7M token（93.1% 缓存）却耗 34.7%；token 增 16%，周额消耗增 3.9 倍。首笔账单在 12 月 18 日，怀疑权益或计量异常，并称 12 月 3–5 日同档 Neon 100M token 仅耗 24.9%，请官方核查。【值得关注】仅为单一用户本地日志，但 token 仅增 16% 而周额消耗增 3.9 倍，官方应核对计量口径与权益。"
+  },
+  {
+    "title": "12/24 Ultra 20x 用户称 AI Studio 日限收紧：约 100K 上下文 60–80 轮即耗尽",
+    "summary": "Google AI Developers Forum 12 月 23 日帖：Google AI Ultra 20x 用户 Balinor 称，AI Studio 日额度自 12 月 18 日前后骤降，在约 100K token 上下文下约 60 至 80 轮对话即耗尽日限，此前可支撑整晚重度使用。其抱怨官方未公告实际数字，也未说明是后端故障还是静默限缩，并抗议 Gemini 4 Argon 下架等创作模型问题，@ 多位版主与支持人员但暂无回复。【值得关注】这是单一大额付费用户的体感口径，尚无官方确认；Ultra 用户在 AI Studio 长上下文多轮场景应按 60–80 轮预留余量，保存 usage 截图并等待官方口径。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/217402",
+    "publishedAt": "2026-12-23T22:39:25.192Z",
+    "summaryFull": "Google AI Developers Forum 12 月 23 日帖：Google AI Ultra 20x 用户 Balinor 称，AI Studio 日额度自 12 月 18 日前后骤降，在约 100K token 上下文下约 60 至 80 轮对话即耗尽日限，此前可支撑整晚重度使用。其抱怨官方未公告实际数字，也未说明是后端故障还是静默限缩，并抗议 Gemini 4 Argon 下架等创作模型问题，@ 多位版主与支持人员但暂无回复。【值得关注】这是单一大额付费用户的体感口径，尚无官方确认；Ultra 用户在 AI Studio 长上下文多轮场景应按 60–80 轮预留余量，保存 usage 截图并等待官方口径。"
+  }
+]

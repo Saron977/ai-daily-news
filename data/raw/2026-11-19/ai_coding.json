@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Gemini 4 Neon 发布：Terminal-Bench 4.1 达 65.2%，API $3/$15",
+    "summary": "谷歌发布 Gemini 4 Neon，定位 Carbon 与 Hydrogen 之间的复杂编码与企业工作流模型，支持 100 万 token 上下文。官方称其 Terminal-Bench 4.1 得 65.2%，SWE-sweep 在 Antigravity 环境升至 39.0%，单任务成本比 Carbon 低 32%；定价每百万输入 3 美元、缓存 0.15 美元、输出 15 美元。已上线 Gemini API、AI Studio、Antigravity 与 Gemini 应用。【值得关注】Neon 把前沿编码能力与更低单任务成本放在同一档，团队应先用自家仓库重跑终端类任务，再决定是否替换 Carbon。",
+    "summaryFull": "谷歌发布 Gemini 4 Neon，定位 Carbon 与 Hydrogen 之间的复杂编码与企业工作流模型，支持 100 万 token 上下文。官方称其 Terminal-Bench 4.1 得 65.2%，SWE-sweep 在 Antigravity 环境升至 39.0%，单任务成本比 Carbon 低 32%；定价每百万输入 3 美元、缓存 0.15 美元、输出 15 美元。已上线 Gemini API、AI Studio、Antigravity 与 Gemini 应用。【值得关注】Neon 把前沿编码能力与更低单任务成本放在同一档，团队应先用自家仓库重跑终端类任务，再决定是否替换 Carbon。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "publishedAt": "2026-11-18T21:00:00.000Z"
+  },
+  {
+    "title": "微软 MAI Code 2 进 Copilot：Terminal-Bench 2.1 84.6%，单任务 $0.31（促销价）",
+    "summary": "微软在 Ignite 2026 发布 MAI Code 2 与 MAI Code 2 Flash，接入 GitHub Copilot 多个入口。对比四项基准：MAI Code 2 的 DeepSWE 1.1 为 73.2%、Terminal-Bench 2.1 为 84.6%、SWE-Atlas 43.1%、FrontierCode v1.1 52%，均值 63.2%，略低于 GPT-6.1 Sol 的 64.1% 与 Opus 5.5 的 65.3%。单任务成本 0.309 美元，对比 0.761 与 6.306 美元，按五折促销价计算。【值得关注】微软用价格换份额，但均值仍落后，采购时应把促销到期后的单价与基准差距一起算。",
+    "summaryFull": "微软在 Ignite 2026 发布 MAI Code 2 与 MAI Code 2 Flash，接入 GitHub Copilot 多个入口。对比四项基准：MAI Code 2 的 DeepSWE 1.1 为 73.2%、Terminal-Bench 2.1 为 84.6%、SWE-Atlas 43.1%、FrontierCode v1.1 52%，均值 63.2%，略低于 GPT-6.1 Sol 的 64.1% 与 Opus 5.5 的 65.3%。单任务成本 0.309 美元，对比 0.761 与 6.306 美元，按五折促销价计算。【值得关注】微软用价格换份额，但均值仍落后，采购时应把促销到期后的单价与基准差距一起算。",
+    "sourceName": "InfoWorld",
+    "sourceUrl": "https://www.infoworld.com/article/4250152/microsoft-launches-mai-code-2-models-to-challenge-openai-and-anthropic-in-ai-coding.html",
+    "publishedAt": "2026-11-18T06:06:55.000Z"
+  },
+  {
+    "title": "GitHub Copilot Fusion 登 Terminal-Bench 4.1：71.2%，比 Fable 5.2 便宜 88%",
+    "summary": "GitHub 更新 Copilot Fusion：Fusion Max 在 Terminal-Bench 4.1 公开榜取得 71.2% 解决率，比 Opus 5.5 与 Fable 5.2 高 5.4 个百分点，成本比 Fable 5.2 低 88%、比 Opus 5.5 低 57%。Fusion 扩展到 github.com、Visual Studio 与 GitHub Mobile 测试版，模型池新增 Claude Sonnet 5.5、GPT-6.1 Terra 与 MAI-Code-2。【值得关注】多模型路由开始用公开终端基准和单任务成本说话，团队应核对 Fusion 在自家技术栈的通过率，而不是只看聚合分数。",
+    "summaryFull": "GitHub 更新 Copilot Fusion：Fusion Max 在 Terminal-Bench 4.1 公开榜取得 71.2% 解决率，比 Opus 5.5 与 Fable 5.2 高 5.4 个百分点，成本比 Fable 5.2 低 88%、比 Opus 5.5 低 57%。Fusion 扩展到 github.com、Visual Studio 与 GitHub Mobile 测试版，模型池新增 Claude Sonnet 5.5、GPT-6.1 Terra 与 MAI-Code-2。【值得关注】多模型路由开始用公开终端基准和单任务成本说话，团队应核对 Fusion 在自家技术栈的通过率，而不是只看聚合分数。",
+    "sourceName": "GitHub 官方更新日志",
+    "sourceUrl": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models",
+    "publishedAt": "2026-11-17T18:04:48.000Z"
+  },
+  {
+    "title": "Kiro 1.4.236 加入权限请求钩子：审批前跑脚本，支持 GitLab 装扩展",
+    "summary": "Kiro 发布 IDE 1.4.236：新增 Permission Request Hook，可在弹出审批前运行脚本，让无人值守会话自动回答常规权限请求；Pre Tool Use Hook 还能替换工具调用入参，审批框会显示最终参数。同版支持用公开 GitLab URL 安装 power 或导入 skill（自建实例需先加入 trustedGitLabHosts），并让组织内 HTTP MCP 服务器共用一次身份提供商登录。另有侧边栏/编辑区聊天迁移与 Memory 设置入口。【值得关注】把审批交给脚本等于把安全边界前移到 Hook，团队应把放行规则纳入代码审查与审计，而不是只图省事。",
+    "summaryFull": "Kiro 发布 IDE 1.4.236：新增 Permission Request Hook，可在弹出审批前运行脚本，让无人值守会话自动回答常规权限请求；Pre Tool Use Hook 还能替换工具调用入参，审批框会显示最终参数。同版支持用公开 GitLab URL 安装 power 或导入 skill（自建实例需先加入 trustedGitLabHosts），并让组织内 HTTP MCP 服务器共用一次身份提供商登录。另有侧边栏/编辑区聊天迁移与 Memory 设置入口。【值得关注】把审批交给脚本等于把安全边界前移到 Hook，团队应把放行规则纳入代码审查与审计，而不是只图省事。",
+    "sourceName": "Kiro 官方更新日志",
+    "sourceUrl": "https://kiro.dev/changelog/ide/1-4-236/",
+    "publishedAt": "2026-11-18T02:00:00.000Z"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/13 AI Pro 重置后零使用被扣额度：周额度 100%→74%、5 小时 100%→1%",
+    "summary": "Google AI Developers Forum 12 月 13 日帖（工单号 AG-859）：Google AI Pro 用户在 Antigravity 2.40.0（Windows）刚过额度重置、未发任何提示，Gemini 周额度即从 100% 掉到 74%（约 6 天 23 小时后刷新）、5 小时额度掉到 1%，Claude/GPT 周额度也为 0%；本地日志确认重置后零次 streamGenerateContent 调用，仅剩后台轮询，跟帖称家庭组共享使用池。【值得关注】重置已发生但空账号额度仍被后台扣减，扣费在服务端计量或资格层，用户既无法凭本地日志自证，也难在重置后确认自己拿到完整额度。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/213086",
+    "publishedAt": "2026-12-13T05:06:25.298Z",
+    "summaryFull": "Google AI Developers Forum 12 月 13 日帖（工单号 AG-859）：Google AI Pro 用户在 Antigravity 2.40.0（Windows）刚过额度重置、未发任何提示，Gemini 周额度即从 100% 掉到 74%（约 6 天 23 小时后刷新）、5 小时额度掉到 1%，Claude/GPT 周额度也为 0%；本地日志确认重置后零次 streamGenerateContent 调用，仅剩后台轮询，跟帖称家庭组共享使用池。【值得关注】重置已发生但空账号额度仍被后台扣减，扣费在服务端计量或资格层，用户既无法凭本地日志自证，也难在重置后确认自己拿到完整额度。"
+  },
+  {
+    "title": "12/13 Pro 周限额倒计时回跳 24 小时：4 小时变 1 天 4 小时，Ultra 同现",
+    "summary": "Google AI Developers Forum 12 月 13 日帖：Google AI Pro 用户称前一天周额度刷新倒计时只剩 4 小时，当天却回跳到 1 天 4 小时（Claude 与 GPT 为 1 天 7 小时），同期无重度使用；界面自相矛盾——快捷菜单显示 5 小时额度剩 100%，详情页却写已触周上限、5 小时限制不适用，并提示支持付费计划可用 AI 积分过渡。Ultra 用户跟帖确认原定当天重置也被推到次日。【值得关注】重置时间随首次使用漂移，会直接打乱按周排产的付费用户预期，也解释了「重置日」为何在界面上反复后移。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/213182",
+    "publishedAt": "2026-12-13T10:05:47.702Z",
+    "summaryFull": "Google AI Developers Forum 12 月 13 日帖：Google AI Pro 用户称前一天周额度刷新倒计时只剩 4 小时，当天却回跳到 1 天 4 小时（Claude 与 GPT 为 1 天 7 小时），同期无重度使用；界面自相矛盾——快捷菜单显示 5 小时额度剩 100%，详情页却写已触周上限、5 小时限制不适用，并提示支持付费计划可用 AI 积分过渡。Ultra 用户跟帖确认原定当天重置也被推到次日。【值得关注】重置时间随首次使用漂移，会直接打乱按周排产的付费用户预期，也解释了「重置日」为何在界面上反复后移。"
+  },
+  {
+    "title": "12/13 Ultra 5x 单个 5 小时窗口吃掉 25% 周额度：4 轮即整周锁死",
+    "summary": "Google AI Developers Forum 12 月 13 日帖：Google AI Ultra（5x）用户耗尽一个 5 小时窗口后，面板显示 5 小时额度剩 1%（5 分钟后刷新）、周额度剩 75%（6 天 10 小时后刷新），即单个 5 小时窗口约吃掉 25% 周额度，再跑 3 轮就会整周用尽；发帖人请官方澄清该燃烧率是否符合当前额度标定，并建议提高周额度或每周重置两次。跟帖称升级 Ultra 两天后 Gemini 与 Claude 额度均已耗尽。【值得关注】5x 档实际只剩约 4 个满窗的周余量，周额度与 5 小时窗口的换算仍偏向按窗口切分，重度代理式工作流最先被锁死。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/213230",
+    "publishedAt": "2026-12-13T13:09:08.781Z",
+    "summaryFull": "Google AI Developers Forum 12 月 13 日帖：Google AI Ultra（5x）用户耗尽一个 5 小时窗口后，面板显示 5 小时额度剩 1%（5 分钟后刷新）、周额度剩 75%（6 天 10 小时后刷新），即单个 5 小时窗口约吃掉 25% 周额度，再跑 3 轮就会整周用尽；发帖人请官方澄清该燃烧率是否符合当前额度标定，并建议提高周额度或每周重置两次。跟帖称升级 Ultra 两天后 Gemini 与 Claude 额度均已耗尽。【值得关注】5x 档实际只剩约 4 个满窗的周余量，周额度与 5 小时窗口的换算仍偏向按窗口切分，重度代理式工作流最先被锁死。"
+  },
+  {
+    "title": "12/13 付 ₹1,000 Gemini API 预付费仍显示 Free Tier：项目状态 Payment required",
+    "summary": "Google AI Developers Forum 12 月 13 日帖：用户称 12 月 12 日成功购买 ₹1,000 Gemini API 预付费额度，AI Studio 计费页显示预付余额 ₹1,000、备注「12 月 12 日已充值」、自动续费关闭，但 Projects 下默认 Gemini 项目的计费等级仍是 Free Tier、状态为 Payment required，Usage 页也继续显示 Free Tier，等待同步后仍未生效，请求核查激活步骤。【值得关注】预付额度到账不等于付费层激活，付费层的速率与配额要等计费状态同步后才放开，先充值再压测的团队会在这段真空期继续吃免费层限流。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/213232",
+    "publishedAt": "2026-12-13T13:13:22.465Z",
+    "summaryFull": "Google AI Developers Forum 12 月 13 日帖：用户称 12 月 12 日成功购买 ₹1,000 Gemini API 预付费额度，AI Studio 计费页显示预付余额 ₹1,000、备注「12 月 12 日已充值」、自动续费关闭，但 Projects 下默认 Gemini 项目的计费等级仍是 Free Tier、状态为 Payment required，Usage 页也继续显示 Free Tier，等待同步后仍未生效，请求核查激活步骤。【值得关注】预付额度到账不等于付费层激活，付费层的速率与配额要等计费状态同步后才放开，先充值再压测的团队会在这段真空期继续吃免费层限流。"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Claude Code Projects 可跨项目互发消息：首次须授权，仅限 Pro/Max/Ultra",
+    "summary": "12月24日凌晨，Anthropic 宣布 Claude Code 的 Projects 可跨项目互发消息：在 claude.ai/code、桌面或手机端对 Claude 说明要转告的决定、要问的问题或要交办的活，它便向目标项目发消息并把回复带回当前对话。首次发送会展示原文，让用户选允许一次、始终允许或拒绝；项目设置可关闭，互发内容会保留在两个项目中。该功能仅限 Pro、Max、Ultra，终端与 IDE 插件不支持，仍属测试版，官方提醒 Projects 更易触发用量上限。【值得关注】跨项目传话减少人工搬运上下文，但每次放行都可能把敏感信息留在两个项目里，团队应明确哪些项目可互发并配合用量与权限治理。",
+    "sourceName": "新智元",
+    "sourceUrl": "https://www.163.com/dy/article/LEUODJUM0511ABV6.html",
+    "publishedAt": "2026-12-24T13:32:16.000Z",
+    "summaryFull": "12月24日凌晨，Anthropic 宣布 Claude Code 的 Projects 可跨项目互发消息：在 claude.ai/code、桌面或手机端对 Claude 说明要转告的决定、要问的问题或要交办的活，它便向目标项目发消息并把回复带回当前对话。首次发送会展示原文，让用户选允许一次、始终允许或拒绝；项目设置可关闭，互发内容会保留在两个项目中。该功能仅限 Pro、Max、Ultra，终端与 IDE 插件不支持，仍属测试版，官方提醒 Projects 更易触发用量上限。【值得关注】跨项目传话减少人工搬运上下文，但每次放行都可能把敏感信息留在两个项目里，团队应明确哪些项目可互发并配合用量与权限治理。"
+  },
+  {
+    "title": "GLM-5.4 权重放出：754B 参数、780GB，MaaS 年营收超 10 亿美元须过安全审查",
+    "summary": "12月23日深夜，智谱将 GLM-5.4 权重上传 Hugging Face 与魔搭：总参数 754B，采用 Loop Transformer，MXFP8 版 780.25GB，vLLM、SGLang 等四套框架 day-0 支持，推荐 8×B300 起步。许可为自定义 GLM-5.4 License：对外提供推理或微调服务的 MaaS 企业，若企业及关联方连续 12 个月聚合营收超 10 亿美元，商用前须通过 Z.AI 安全审查；该门槛发布当天由 100 亿美元下调至 10 亿美元。【值得关注】780GB 权重与会变动的营收红线说明「开放权重」不等于可随意商用，自托管前应把许可文本连同 commit hash 存档并评估合规。",
+    "sourceName": "阿里云开发者社区",
+    "sourceUrl": "https://developer.aliyun.com/article/1804990",
+    "publishedAt": "2026-12-24T08:11:21.000Z",
+    "summaryFull": "12月23日深夜，智谱将 GLM-5.4 权重上传 Hugging Face 与魔搭：总参数 754B，采用 Loop Transformer，MXFP8 版 780.25GB，vLLM、SGLang 等四套框架 day-0 支持，推荐 8×B300 起步。许可为自定义 GLM-5.4 License：对外提供推理或微调服务的 MaaS 企业，若企业及关联方连续 12 个月聚合营收超 10 亿美元，商用前须通过 Z.AI 安全审查；该门槛发布当天由 100 亿美元下调至 10 亿美元。【值得关注】780GB 权重与会变动的营收红线说明「开放权重」不等于可随意商用，自托管前应把许可文本连同 commit hash 存档并评估合规。"
+  },
+  {
+    "title": "腾讯混元开源 Hy4.1 flash：API 输入 0.5 元/百万 Tokens，OSWorld 2.1 达 74.9%",
+    "summary": "12月24日，腾讯混元发布并开源 Hy4.1 flash，重点提升前端「许愿式」编程与 Computer Use，并称在 SVG、2D 动画等任务上超过上代。API 价格持平：每百万 Tokens 输入 0.5 元、输出 2 元。模型将 WorkBuddy Harness 引入强化学习训练，OSWorld 2.1 任务成功率 74.9%；公测自愿反馈称提速 25%、总 Token 消耗减少 30% 以上。已上线 OpenCode、OpenRouter，vLLM、SGLang 完成适配。【值得关注】低价加前端与电脑操作强化，适合高频轻量编码与办公自动化；但性能数据多来自官方及自愿反馈，跨页面复杂工程仍应先用自有仓库验证。",
+    "sourceName": "央广网",
+    "sourceUrl": "https://tech.cnr.cn/techgd/20261224/t20261224_527914494.shtml",
+    "publishedAt": "2026-12-24T05:43:40.000Z",
+    "summaryFull": "12月24日，腾讯混元发布并开源 Hy4.1 flash，重点提升前端「许愿式」编程与 Computer Use，并称在 SVG、2D 动画等任务上超过上代。API 价格持平：每百万 Tokens 输入 0.5 元、输出 2 元。模型将 WorkBuddy Harness 引入强化学习训练，OSWorld 2.1 任务成功率 74.9%；公测自愿反馈称提速 25%、总 Token 消耗减少 30% 以上。已上线 OpenCode、OpenRouter，vLLM、SGLang 完成适配。【值得关注】低价加前端与电脑操作强化，适合高频轻量编码与办公自动化；但性能数据多来自官方及自愿反馈，跨页面复杂工程仍应先用自有仓库验证。"
+  },
+  {
+    "title": "上海交大发布 vHarness：1.4 万行 Rust 微内核经 Verus 验证，DSH 验证版拦下 63 个故障场景",
+    "summary": "12月24日，上海交大 IPADS 团队与华为发布首个经形式化验证的 Agent 微内核 vHarness，并基于 DeepSeek Harness 做出 veriDSH。设计把异步安全相关状态收进 Rust + Verus 内核：1.4 万行 Rust 内核与 2.4 万行证明代码通过验证，仅引入占原代码量 3.0% 的薄兼容层。团队称 63 个真实故障复现场景全部拦截，规避 846 个历史状态类 Bug 的 52.0%，每轮额外延迟约 1 毫秒、端到端开销低于 0.5%。【值得关注】把微内核与形式化验证引入 Harness，直指中断、插话、热重载下的越权与上下文错乱；但这是论文团队自评且为预印本，仍需第三方复现与真实仓库检验。",
+    "sourceName": "机器之心",
+    "sourceUrl": "https://www.163.com/dy/article/LEUSIO070511AQHO.html",
+    "publishedAt": "2026-12-24T14:45:00.000Z",
+    "summaryFull": "12月24日，上海交大 IPADS 团队与华为发布首个经形式化验证的 Agent 微内核 vHarness，并基于 DeepSeek Harness 做出 veriDSH。设计把异步安全相关状态收进 Rust + Verus 内核：1.4 万行 Rust 内核与 2.4 万行证明代码通过验证，仅引入占原代码量 3.0% 的薄兼容层。团队称 63 个真实故障复现场景全部拦截，规避 846 个历史状态类 Bug 的 52.0%，每轮额外延迟约 1 毫秒、端到端开销低于 0.5%。【值得关注】把微内核与形式化验证引入 Harness，直指中断、插话、热重载下的越权与上下文错乱；但这是论文团队自评且为预印本，仍需第三方复现与真实仓库检验。"
+  },
+  {
+    "title": "Fidian 审计 20 个前沿 Agent 基准：判分器误拒 31% 有效解，造成 39 次硬排名翻转",
+    "summary": "12月24日，i10X News 报道 Fidian 团队 73 页预印本《The Goodhart mirage》（arXiv:2612.39507）：审计 20 个前沿 Agent 基准、约 5 万次 rollout。对照约 94% 准确的人工校准 Oracle，官方判分器拒绝 31% 的有效解（宏平均召回 68.7%），放过 20% 的无效解（精确率 79.8%）；仅 5/20 基准通过三项可靠性门槛，误差造成 39 次硬排名翻转，令测试时扩展沦为幻象。【值得关注】编码 Agent 选型不能只看单榜分数，应抽检失败轨迹并自建验证集；该报告尚未同行评审、未公开代码与完整数据，且作者从事 Agent 验证业务，结论仍需独立复现。",
+    "sourceName": "i10X News",
+    "sourceUrl": "https://i10x.ai/news/ai-agent-benchmarks-verifier-errors-goodhart-mirage-study",
+    "publishedAt": "2026-12-24T09:54:12.000Z",
+    "summaryFull": "12月24日，i10X News 报道 Fidian 团队 73 页预印本《The Goodhart mirage》（arXiv:2612.39507）：审计 20 个前沿 Agent 基准、约 5 万次 rollout。对照约 94% 准确的人工校准 Oracle，官方判分器拒绝 31% 的有效解（宏平均召回 68.7%），放过 20% 的无效解（精确率 79.8%）；仅 5/20 基准通过三项可靠性门槛，误差造成 39 次硬排名翻转，令测试时扩展沦为幻象。【值得关注】编码 Agent 选型不能只看单榜分数，应抽检失败轨迹并自建验证集；该报告尚未同行评审、未公开代码与完整数据，且作者从事 Agent 验证业务，结论仍需独立复现。"
+  }
+]

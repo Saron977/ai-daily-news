@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Code 2.1.312：网关支持 Entra ID oid，修复超大 CLAUDE.md 被覆盖",
+    "summary": "Claude Code 发布 v2.1.312：Claude apps gateway 新增 oidc.user_id_claim，可用 sub 之外的 id_token claim 识别用户，例如 Microsoft Entra ID 的 oid；全屏下点击排队消息的 to send now 提示即可立即发送。修复从 VS Code 扩展登录后托管设置与组织策略在本次会话剩余时间不再拉取，以及 Claude 只读到超大 CLAUDE.md、rules 或 @ 引用文件开头就整体覆盖，Write 现在要求读全或原地编辑。【值得关注】组织策略掉线与大文件被覆盖都属合规与数据风险，受管环境应优先升级。",
+    "summaryFull": "Claude Code 发布 v2.1.312：Claude apps gateway 新增 oidc.user_id_claim，可用 sub 之外的 id_token claim 识别用户，例如 Microsoft Entra ID 的 oid；全屏下点击排队消息的 to send now 提示即可立即发送。修复从 VS Code 扩展登录后托管设置与组织策略在本次会话剩余时间不再拉取，以及 Claude 只读到超大 CLAUDE.md、rules 或 @ 引用文件开头就整体覆盖，Write 现在要求读全或原地编辑。【值得关注】组织策略掉线与大文件被覆盖都属合规与数据风险，受管环境应优先升级。",
+    "sourceName": "GitHub",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.312",
+    "publishedAt": "2026-10-27T20:24:20.000Z"
+  },
+  {
+    "title": "GitHub Copilot 辅助权限 GA：安全命令免确认，企业可单独禁用",
+    "summary": "GitHub 10 月 26 日宣布 Copilot 辅助权限在 Copilot CLI、Copilot app 与 VS Code 全面可用：Copilot 请求执行命令、访问文件路径或打开 URL 时由大模型评估，判定明显安全的自动放行，其余仍需人工批准。CLI 用 /permissions 选 assisted。企业管理员可用托管设置禁止 Allow All 而保留 Assisted，或单独关闭 Assisted，并可设定新会话默认权限模式；默认被策略禁止时回落到手动批准。【值得关注】安全判定从静态规则转向模型判断，打断变少但边界交给模型，企业应显式锁定默认模式与禁止项。",
+    "summaryFull": "GitHub 10 月 26 日宣布 Copilot 辅助权限在 Copilot CLI、Copilot app 与 VS Code 全面可用：Copilot 请求执行命令、访问文件路径或打开 URL 时由大模型评估，判定明显安全的自动放行，其余仍需人工批准。CLI 用 /permissions 选 assisted。企业管理员可用托管设置禁止 Allow All 而保留 Assisted，或单独关闭 Assisted，并可设定新会话默认权限模式；默认被策略禁止时回落到手动批准。【值得关注】安全判定从静态规则转向模型判断，打断变少但边界交给模型，企业应显式锁定默认模式与禁止项。",
+    "sourceName": "GitHub Changelog",
+    "sourceUrl": "https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available",
+    "publishedAt": "2026-10-26T22:31:30.000Z"
+  },
+  {
+    "title": "网易智企 CodeWave SDD：按内部标准达 L4，称产能提升 3—5 倍",
+    "summary": "网易智企 10 月 26 日发布 CodeWave SDD「AI 软件交付团队」，按网易内部《AI 落地成熟度标准》达到 L4 全自主 Agent，常规 AI Coding 工具被其归为 L2：人类只出现在提交需求与验收两端，良品率即测试用例一次通过率不低于 90%，全程无人工修改才计良品，官方称企业整体产能可提升 3—5 倍，已通过 100 多家企业实操验证。底层是跑在企业集群上的 Harness 环境，上层为需求分析、设计、架构、前后端等角色 Agent，用 EARS 语法把 PRD 转成无歧义规格。【值得关注】把工具卖成「交付团队」意味着验收口径要写进合同，采购前应要求可复现执行记录与代码可接管。",
+    "summaryFull": "网易智企 10 月 26 日发布 CodeWave SDD「AI 软件交付团队」，按网易内部《AI 落地成熟度标准》达到 L4 全自主 Agent，常规 AI Coding 工具被其归为 L2：人类只出现在提交需求与验收两端，良品率即测试用例一次通过率不低于 90%，全程无人工修改才计良品，官方称企业整体产能可提升 3—5 倍，已通过 100 多家企业实操验证。底层是跑在企业集群上的 Harness 环境，上层为需求分析、设计、架构、前后端等角色 Agent，用 EARS 语法把 PRD 转成无歧义规格。【值得关注】把工具卖成「交付团队」意味着验收口径要写进合同，采购前应要求可复现执行记录与代码可接管。",
+    "sourceName": "智东西",
+    "sourceUrl": "https://www.zhidx.com/p/604393.html",
+    "publishedAt": "2026-10-26T02:51:45.000Z"
+  },
+  {
+    "title": "Cline v4.1.26：本地与云模型分开设，默认换 Kimi K3.1 Pro",
+    "summary": "Cline v4.1.26 把云会话模型与本地拆开：设置里新增 Local | Cloud 切换，云端任务单独选模型并单独保存；未选模型时 Cline 自家 provider 重新默认 Claude Sonnet 5.5。模型请求最多重试 3 次（原 5 次）。模型目录同时换血：新增 CommandCode、Reflection、Liquid Inference、Munito AI，移除 CrofAI、iFlow、Llama，ClinePass 默认改为 Kimi K3.1 Pro。【值得关注】默认模型与供给商大面积换血，会让未固定模型的团队静默换供应商，升级前应 pin 模型并复核成本与限流。",
+    "summaryFull": "Cline v4.1.26 把云会话模型与本地拆开：设置里新增 Local | Cloud 切换，云端任务单独选模型并单独保存；未选模型时 Cline 自家 provider 重新默认 Claude Sonnet 5.5。模型请求最多重试 3 次（原 5 次）。模型目录同时换血：新增 CommandCode、Reflection、Liquid Inference、Munito AI，移除 CrofAI、iFlow、Llama，ClinePass 默认改为 Kimi K3.1 Pro。【值得关注】默认模型与供给商大面积换血，会让未固定模型的团队静默换供应商，升级前应 pin 模型并复核成本与限流。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/cline/cline/releases/tag/v4.1.26",
+    "publishedAt": "2026-10-26T09:06:51.000Z"
+  }
+]

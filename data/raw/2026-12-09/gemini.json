@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌发布 Nano Banana 3：图片可拆图层、出透明背景，登陆 Gemini App 与搜索",
+    "summary": "12 月 8 日，谷歌发布图像模型 Nano Banana 3：可点选、圈选或文字指定单个物体修改，把一张图拆成多个可复用图层，支持透明背景，并可通过 API 导出带可编辑文字的分层 SVG。模型已登陆 Gemini App、Google Search、Antigravity 与 Gemini Notebook，Pro/Ultra 可在 Pics、Docs、Slides 使用，API 与 Adobe、Figma、Comfy、虚幻引擎同步接入，输出带 SynthID 水印；该系列累计生成超 500 亿张。【值得关注】生图从「重画一张」变成「只改一个对象」，但价值取决于图层可编辑性与跨轮一致性在真实物料中是否稳定。",
+    "summaryFull": "12 月 8 日，谷歌发布图像模型 Nano Banana 3：可点选、圈选或文字指定单个物体修改，把一张图拆成多个可复用图层，支持透明背景，并可通过 API 导出带可编辑文字的分层 SVG。模型已登陆 Gemini App、Google Search、Antigravity 与 Gemini Notebook，Pro/Ultra 可在 Pics、Docs、Slides 使用，API 与 Adobe、Figma、Comfy、虚幻引擎同步接入，输出带 SynthID 水印；该系列累计生成超 500 亿张。【值得关注】生图从「重画一张」变成「只改一个对象」，但价值取决于图层可编辑性与跨轮一致性在真实物料中是否稳定。",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "publishedAt": "2026-12-08T17:00:00.000Z"
+  },
+  {
+    "title": "Nano Banana 3 一句话做分割/深度/法线：DIS-VD 88.7%，超 HQ-SAM 66.2%",
+    "summary": "12 月 9 日，AITOP AI热报援引宝玉推文，谷歌把 Vision Banana 的视觉感知能力集成进 Nano Banana 3：用约定颜色规则输出逐像素对齐 PNG 再换算结果，用一个生图模型完成分割、深度估计与表面法线三类任务。谷歌称 15 项公开基准全部零样本：DIS-VD 抠图 88.7% 对 HQ-SAM 66.2%；Cityscapes 76.6% 对 ActiveSAM 73.0%。谷歌也承认偶有不按约定配色、直接测距误差大（1.25 倍内像素仅 36%~66%）、速度慢且成本高。【值得关注】一句话指挥视觉任务变得可行，但深度精度与实时性短板说明它短期更适合离线标注、拆件与打光。",
+    "summaryFull": "12 月 9 日，AITOP AI热报援引宝玉推文，谷歌把 Vision Banana 的视觉感知能力集成进 Nano Banana 3：用约定颜色规则输出逐像素对齐 PNG 再换算结果，用一个生图模型完成分割、深度估计与表面法线三类任务。谷歌称 15 项公开基准全部零样本：DIS-VD 抠图 88.7% 对 HQ-SAM 66.2%；Cityscapes 76.6% 对 ActiveSAM 73.0%。谷歌也承认偶有不按约定配色、直接测距误差大（1.25 倍内像素仅 36%~66%）、速度慢且成本高。【值得关注】一句话指挥视觉任务变得可行，但深度精度与实时性短板说明它短期更适合离线标注、拆件与打光。",
+    "sourceName": "AITOP AI热报",
+    "sourceUrl": "https://airebao.com/item/70366",
+    "publishedAt": "2026-12-09T00:05:44.000Z"
+  },
+  {
+    "title": "Gemini Notebook 支持漫画生成：基于 Nano Banana 3，可选画风、语言与篇幅",
+    "summary": "12 月 8 日，谷歌宣布 Gemini Notebook（原 NotebookLM）可把笔记或资料生成多格漫画：在 Studio 面板选 Comic，指定画风、语言、格式与篇幅即可生成，成品能讲完整故事，也能用漫画解释核心概念；不满意可点 Revise 逐页提出修改并重新生成，支持链接分享、下载分发，移动端竖屏可逐页阅读。该功能在网页版与 Android/iOS 提供，由同日发布的 Nano Banana 3 驱动，生成次数受按计算量计的用量上限约束。【值得关注】笔记转漫画把「解释概念」从摘要升级成叙事，适合教学与培训，但细节压缩难以避免，分镜与事实仍需人工校对。",
+    "summaryFull": "12 月 8 日，谷歌宣布 Gemini Notebook（原 NotebookLM）可把笔记或资料生成多格漫画：在 Studio 面板选 Comic，指定画风、语言、格式与篇幅即可生成，成品能讲完整故事，也能用漫画解释核心概念；不满意可点 Revise 逐页提出修改并重新生成，支持链接分享、下载分发，移动端竖屏可逐页阅读。该功能在网页版与 Android/iOS 提供，由同日发布的 Nano Banana 3 驱动，生成次数受按计算量计的用量上限约束。【值得关注】笔记转漫画把「解释概念」从摘要升级成叙事，适合教学与培训，但细节压缩难以避免，分镜与事实仍需人工校对。",
+    "sourceName": "窓の杜",
+    "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2163038.html",
+    "publishedAt": "2026-12-08T22:05:00.000Z"
+  },
+  {
+    "title": "Nano Banana 3 企业版 API GA：1K 图 0.034 美元，与上代同价并支持预留吞吐",
+    "summary": "12 月 8 日，谷歌宣布 Nano Banana 3 已通过 API 在企业版 Gemini for business 正式可用，并陆续向部分 agent 与 Google Pics 订阅用户推出。企业可把它嵌进商品目录、营销素材、虚拟试穿等流程：支持按量付费、Provisioned Throughput、Batch 与上下文缓存；价格与上代相同，1K 图 0.034 美元。Interactions API 把多轮编辑会话留在服务端，输出带不可见 SynthID 水印与 C2PA 内容凭证，早期客户已在广告与零售平台试用。【值得关注】同价升级叠加企业级吞吐与内容凭证，图像模型采购的竞争点正从单价转向合规、可追溯与批量稳定性。",
+    "summaryFull": "12 月 8 日，谷歌宣布 Nano Banana 3 已通过 API 在企业版 Gemini for business 正式可用，并陆续向部分 agent 与 Google Pics 订阅用户推出。企业可把它嵌进商品目录、营销素材、虚拟试穿等流程：支持按量付费、Provisioned Throughput、Batch 与上下文缓存；价格与上代相同，1K 图 0.034 美元。Interactions API 把多轮编辑会话留在服务端，输出带不可见 SynthID 水印与 C2PA 内容凭证，早期客户已在广告与零售平台试用。【值得关注】同价升级叠加企业级吞吐与内容凭证，图像模型采购的竞争点正从单价转向合规、可追溯与批量稳定性。",
+    "sourceName": "Google Cloud Blog",
+    "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+    "publishedAt": "2026-12-08T17:00:00.000Z"
+  }
+]

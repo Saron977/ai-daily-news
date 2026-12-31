@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/18 Ultra 20x 同机 A/B：轻载 Neon 周额 100%→1%，另一号重载仍余 18%",
+    "summary": "Google AI Developers Forum 12 月 18 日帖：用户称在同一机器用两个 Google AI Ultra（30 TB、20x）账号对照。较新订阅的对照号跑 5–7 路重负载 Carbon High 仍余 18%；受影响的主号只跑更少、更轻的 Neon High，周额度却从 100% 跌至 1%，此时 5 小时额度仍余 91%、距重置 2 天，页面显示套餐为 Google AI Ultra，疑为账号级配额桶或扣减倍率异常。【值得关注】同机同档对照把问题从模型消耗缩小到账号级计量；若较重的对照号更耐用，受影响者应保留两账号的套餐页、模型与百分比读数要求审计，而非继续降档或加购。",
+    "summaryFull": "Google AI Developers Forum 12 月 18 日帖：用户称在同一机器用两个 Google AI Ultra（30 TB、20x）账号对照。较新订阅的对照号跑 5–7 路重负载 Carbon High 仍余 18%；受影响的主号只跑更少、更轻的 Neon High，周额度却从 100% 跌至 1%，此时 5 小时额度仍余 91%、距重置 2 天，页面显示套餐为 Google AI Ultra，疑为账号级配额桶或扣减倍率异常。【值得关注】同机同档对照把问题从模型消耗缩小到账号级计量；若较重的对照号更耐用，受影响者应保留两账号的套餐页、模型与百分比读数要求审计，而非继续降档或加购。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/215388",
+    "publishedAt": "2026-12-17T22:36:01.165Z"
+  },
+  {
+    "title": "12/18 Pro 用户估 Gemini 每周仅约 3 个满窗口：用满 5 小时约占周额 30%",
+    "summary": "Google AI Developers Forum 12 月 18 日帖：一位 Google AI Pro 用户估算，在 Antigravity 用 Gemini 4 Neon 与 Hydrogen 时，用满 5 小时窗口约耗周额度 30%，整周仅约 3 个满窗口；作为对照，Claude Opus 的 5 小时窗口只占约 11%、约可跑 9 个。其称 5 小时额度尚余就可能撞周限，提议把 Gemini 周池提至 5 小时窗口的约 6–7 倍、改善超额缓冲，并允许转入 Gemini Web 未用额度。【值得关注】这是用户个人估算，并非官方倍率；按 30% 换算周池仅约 3.3 个满窗口，重载用户更应关注周限读数而非 5 小时剩余。",
+    "summaryFull": "Google AI Developers Forum 12 月 18 日帖：一位 Google AI Pro 用户估算，在 Antigravity 用 Gemini 4 Neon 与 Hydrogen 时，用满 5 小时窗口约耗周额度 30%，整周仅约 3 个满窗口；作为对照，Claude Opus 的 5 小时窗口只占约 11%、约可跑 9 个。其称 5 小时额度尚余就可能撞周限，提议把 Gemini 周池提至 5 小时窗口的约 6–7 倍、改善超额缓冲，并允许转入 Gemini Web 未用额度。【值得关注】这是用户个人估算，并非官方倍率；按 30% 换算周池仅约 3.3 个满窗口，重载用户更应关注周限读数而非 5 小时剩余。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/215383",
+    "publishedAt": "2026-12-17T22:05:42.870Z"
+  },
+  {
+    "title": "12/18 Pro 升级 5 TB→10 TB 后仍被拦：Antigravity CLI 周额卡 0%",
+    "summary": "Google AI Developers Forum 12 月 18 日帖：一位 Google AI Pro 用户称，Antigravity CLI 报 Individual quota reached 后，当天将套餐从 5 TB 升至 10 TB，但每条提示词仍立即报同一错误，周额度卡在 0%；其称已于欧洲中部时间 17 日约 23:30 经 /feedback 提交诊断日志，询问能否触发 entitlement resync，以免等旧周计时器数日后重置。【值得关注】若升级确已生效，账单档位提升却未刷新 CLI 的周配额桶，继续试错只会等到旧计时器重置；应保存升级前后套餐页与错误原文，并尽快要求人工 resync。",
+    "summaryFull": "Google AI Developers Forum 12 月 18 日帖：一位 Google AI Pro 用户称，Antigravity CLI 报 Individual quota reached 后，当天将套餐从 5 TB 升至 10 TB，但每条提示词仍立即报同一错误，周额度卡在 0%；其称已于欧洲中部时间 17 日约 23:30 经 /feedback 提交诊断日志，询问能否触发 entitlement resync，以免等旧周计时器数日后重置。【值得关注】若升级确已生效，账单档位提升却未刷新 CLI 的周配额桶，继续试错只会等到旧计时器重置；应保存升级前后套餐页与错误原文，并尽快要求人工 resync。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/215390",
+    "publishedAt": "2026-12-17T22:59:49.216Z"
+  },
+  {
+    "title": "12/18 Gemini 视频生成余 22% 额度仍被拦：10 秒约耗 5 小时窗口 20%",
+    "summary": "Google AI Developers Forum 12 月 18 日帖：一位 Google AI 订阅用户称，Gemini App 视频生成中 10 秒视频约耗 5 小时窗口 20%、15 秒约耗 25%；其读数已用 78%、余 22%，再生成 10 秒却被拦截，且界面无手动时长选择，要求 5 秒仍由模型决定最终长度，余额只能等到 5 小时重置时作废。【值得关注】单次 20% 的消耗与剩余 22% 看似足够却仍失败，可能涉及整档预留或最低余量校验；显示百分比不等于可继续生成，应把单次实测消耗与拦截读数一起留证。",
+    "summaryFull": "Google AI Developers Forum 12 月 18 日帖：一位 Google AI 订阅用户称，Gemini App 视频生成中 10 秒视频约耗 5 小时窗口 20%、15 秒约耗 25%；其读数已用 78%、余 22%，再生成 10 秒却被拦截，且界面无手动时长选择，要求 5 秒仍由模型决定最终长度，余额只能等到 5 小时重置时作废。【值得关注】单次 20% 的消耗与剩余 22% 看似足够却仍失败，可能涉及整档预留或最低余量校验；显示百分比不等于可继续生成，应把单次实测消耗与拦截读数一起留证。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/215403",
+    "publishedAt": "2026-12-18T00:43:16.879Z"
+  }
+]

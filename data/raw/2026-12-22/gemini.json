@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌 Antigravity 登陆 Android 与 iPhone：手机端可管理代理并接收推送",
+    "summary": "9to5Google 12月21日报道，谷歌已在 Google Play 与 App Store 上线 Antigravity 移动端应用，替代原远程网页版。手机端提供统一仪表盘，可查看代理运行、等待输入和已完成状态，仅在代理受阻或完成时推送，并查看代码差异、测试结果及审批终端命令；也能加密远程控制桌面端与 CLI，或使用云端 Remote Agents 无需电脑开机。Android 端支持个人及合资格 Workspace 账号，Gemini Enterprise 暂不支持，iOS 稍后推出。【值得关注】把代理任务延伸到手机，让编码代理从连续编码转向随时审批与关键节点决策，但移动端更适合监督放行，而非完整开发。",
+    "summaryFull": "9to5Google 12月21日报道，谷歌已在 Google Play 与 App Store 上线 Antigravity 移动端应用，替代原远程网页版。手机端提供统一仪表盘，可查看代理运行、等待输入和已完成状态，仅在代理受阻或完成时推送，并查看代码差异、测试结果及审批终端命令；也能加密远程控制桌面端与 CLI，或使用云端 Remote Agents 无需电脑开机。Android 端支持个人及合资格 Workspace 账号，Gemini Enterprise 暂不支持，iOS 稍后推出。【值得关注】把代理任务延伸到手机，让编码代理从连续编码转向随时审批与关键节点决策，但移动端更适合监督放行，而非完整开发。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+    "publishedAt": "2026-12-21T16:52:53.000Z"
+  },
+  {
+    "title": "Gemini for Home 更新：Ask Home 支持联网来源与 Google 日历",
+    "summary": "9to5Google 12月21日报道，Google Home 最新更新为 Gemini for Home 的 Ask Home 带来两项能力：可回答天气、体育、本地资讯等智能家居之外的常识问题，并附来源链接；也可查看 Google 日历、设提醒并更新笔记和清单。同次更新中，Home 自动化编辑器新增「Help me create」，可用自然语言对话创建并细化自动化，面向 Google Home Premium 订阅者；Nest Cam 与门铃视频稳定性也获改进。【值得关注】Ask Home 从控制设备扩展到生活问答与日程事务，Gemini for Home 正把语音助手升级为家庭信息入口，但联网答案准确性仍取决于来源质量。",
+    "summaryFull": "9to5Google 12月21日报道，Google Home 最新更新为 Gemini for Home 的 Ask Home 带来两项能力：可回答天气、体育、本地资讯等智能家居之外的常识问题，并附来源链接；也可查看 Google 日历、设提醒并更新笔记和清单。同次更新中，Home 自动化编辑器新增「Help me create」，可用自然语言对话创建并细化自动化，面向 Google Home Premium 订阅者；Nest Cam 与门铃视频稳定性也获改进。【值得关注】Ask Home 从控制设备扩展到生活问答与日程事务，Gemini for Home 正把语音助手升级为家庭信息入口，但联网答案准确性仍取决于来源质量。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
+    "publishedAt": "2026-12-21T19:15:00.000Z"
+  },
+  {
+    "title": "Gemini Notebook 沉浸式音频概览开测：可自定义配乐、音效与多讲述者",
+    "summary": "超能网12月21日报道，谷歌为 Gemini Notebook 推出「沉浸式音频概览」测试版，新增背景音乐、音效、不同语言口音与多位讲述者设置，原有 Deep Dive、Brief 格式保留。报道称该平台已生成超2.5亿条音频概览；Gemini Notebook 会按上传材料推荐音频格式，也可自行定制，例如把词汇笔记变语言课、密集报告变简洁解说、课堂笔记变纪录片。该功能将在未来数周通过网页和移动端向消费者、Workspace 及教育账户的18岁以上用户推送。【值得关注】把音频概览从固定单人口播升级为可定制的多声部节目，显示学习类 AI 产品正用声效与叙事结构提升长内容吸收率，但实际效果仍待检验。",
+    "summaryFull": "超能网12月21日报道，谷歌为 Gemini Notebook 推出「沉浸式音频概览」测试版，新增背景音乐、音效、不同语言口音与多位讲述者设置，原有 Deep Dive、Brief 格式保留。报道称该平台已生成超2.5亿条音频概览；Gemini Notebook 会按上传材料推荐音频格式，也可自行定制，例如把词汇笔记变语言课、密集报告变简洁解说、课堂笔记变纪录片。该功能将在未来数周通过网页和移动端向消费者、Workspace 及教育账户的18岁以上用户推送。【值得关注】把音频概览从固定单人口播升级为可定制的多声部节目，显示学习类 AI 产品正用声效与叙事结构提升长内容吸收率，但实际效果仍待检验。",
+    "sourceName": "超能网",
+    "sourceUrl": "https://www.163.com/dy/article/LEMC1N4805118EDB.html",
+    "publishedAt": "2026-12-21T07:22:08.000Z"
+  },
+  {
+    "title": "Gemini 网页版开始合并 Chat 与 Task 模式：无需手动切换，模型自动处理",
+    "summary": "Android Authority 12月21日报道，谷歌已在 Gemini 网页版开始合并 Chat 与 Task 模式。有 Reddit 用户发现界面弹出通知称：「聊天与任务现已合并到一处，无需再切换，直接提问，Gemini 会自行处理。」此前用户需切到 Task 模式才能让 Gemini 深度研究、创建文档或在后台执行事务；合并后仍可在设置中手动选择模式，并可为任务选择不同模型与思考档位。谷歌尚未说明该体验的推送范围及何时登陆移动端。【值得关注】由模型自行判断何时对话、何时执行任务，降低了用户选择成本，也呼应 Gemini 新版主动代理的方向，但自主升格任务可能带来时延与资源消耗的不确定性。",
+    "summaryFull": "Android Authority 12月21日报道，谷歌已在 Gemini 网页版开始合并 Chat 与 Task 模式。有 Reddit 用户发现界面弹出通知称：「聊天与任务现已合并到一处，无需再切换，直接提问，Gemini 会自行处理。」此前用户需切到 Task 模式才能让 Gemini 深度研究、创建文档或在后台执行事务；合并后仍可在设置中手动选择模式，并可为任务选择不同模型与思考档位。谷歌尚未说明该体验的推送范围及何时登陆移动端。【值得关注】由模型自行判断何时对话、何时执行任务，降低了用户选择成本，也呼应 Gemini 新版主动代理的方向，但自主升格任务可能带来时延与资源消耗的不确定性。",
+    "sourceName": "Android Authority",
+    "sourceUrl": "https://www.androidauthority.com/google-gemini-chat-task-modes-merge-3748668/",
+    "publishedAt": "2026-12-21T12:10:17.000Z"
+  }
+]

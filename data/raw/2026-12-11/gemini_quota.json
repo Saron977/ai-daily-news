@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/10 谷歌文档写明 Antigravity 等 AI 开发者工具配额：7 天周期从首条提示起算",
+    "summary": "谷歌 Gemini Enterprise 文档 12 月 10 日更新，首次给出配额重置时间表：除 AI 开发者工具外其余功能按太平洋时间每日午夜重置；Google Antigravity 等 AI 开发者工具为每 7 天一轮，且「从首次向 AI 开发者工具发送提示或请求时」起算，举例说明周三 14:00 PT 发出首个提示、下周同一时间才重置。【值得关注】官方把周窗口锚定在首次使用而非自然周，等于确认此前社区实测的「倒计时从首条提示起算」，也意味着闲置账号的重置时间会被继续顺延。",
+    "sourceName": "Google Cloud Documentation",
+    "sourceUrl": "https://docs.cloud.google.com/gemini/enterprise/docs/feature-usage",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "summaryFull": "谷歌 Gemini Enterprise 文档 12 月 10 日更新，首次给出配额重置时间表：除 AI 开发者工具外其余功能按太平洋时间每日午夜重置；Google Antigravity 等 AI 开发者工具为每 7 天一轮，且「从首次向 AI 开发者工具发送提示或请求时」起算，举例说明周三 14:00 PT 发出首个提示、下周同一时间才重置。【值得关注】官方把周窗口锚定在首次使用而非自然周，等于确认此前社区实测的「倒计时从首条提示起算」，也意味着闲置账号的重置时间会被继续顺延。"
+  },
+  {
+    "title": "12/10 Ultra 20x 周额度提前耗尽实测：令牌量降 33.5% 仍报 79 次 429",
+    "summary": "Google AI Developers Forum 12 月 10 日帖：Ultra 20x 用户逐日解析本地 transcript.jsonl，12 月 4—10 日周期内周额度提前耗尽并报 79 次 HTTP 429；未缓存输入 399.87M、缓存输入 5.68B、输出与思考 55.55M，按发帖人加权口径比 11 月 29 日—12 月 3 日低 33.5%，而上周期同等工作量未触顶。同一账号另有 177 次间隔不足 40 秒、cache_read_tokens 归零的掉缓存，重复计费 37.19M 未缓存输入。【值得关注】消耗量下降却更早撞墙，问题更像缓存命中与配额权重而非用得多；这类本地日志对自证申诉最有用。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/211998",
+    "publishedAt": "2026-12-10T11:19:55.502Z",
+    "summaryFull": "Google AI Developers Forum 12 月 10 日帖：Ultra 20x 用户逐日解析本地 transcript.jsonl，12 月 4—10 日周期内周额度提前耗尽并报 79 次 HTTP 429；未缓存输入 399.87M、缓存输入 5.68B、输出与思考 55.55M，按发帖人加权口径比 11 月 29 日—12 月 3 日低 33.5%，而上周期同等工作量未触顶。同一账号另有 177 次间隔不足 40 秒、cache_read_tokens 归零的掉缓存，重复计费 37.19M 未缓存输入。【值得关注】消耗量下降却更早撞墙，问题更像缓存命中与配额权重而非用得多；这类本地日志对自证申诉最有用。"
+  },
+  {
+    "title": "12/10 Pro 12/9 扣费续订成功，Antigravity、Gemini、Colab 额度均未重置",
+    "summary": "Google AI Developers Forum 12 月 10 日帖：Google AI Pro 用户称订阅 12 月 9 日已成功续订并扣款，但 Antigravity、Gemini 应用与 Colab 的用量额度都没有刷新，询问是否存在订购权益同步故障；跟帖用户称同一天续订后周额度仍从约 8% 降到 5%，Antigravity 反而提示放缓重任务、等下次额度重置。【值得关注】续费与额度周期已经解耦，续订成功不等于额度重置；对按周排产的付费用户，账单日不再是可用容量的恢复日。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/212010",
+    "publishedAt": "2026-12-10T12:08:50.808Z",
+    "summaryFull": "Google AI Developers Forum 12 月 10 日帖：Google AI Pro 用户称订阅 12 月 9 日已成功续订并扣款，但 Antigravity、Gemini 应用与 Colab 的用量额度都没有刷新，询问是否存在订购权益同步故障；跟帖用户称同一天续订后周额度仍从约 8% 降到 5%，Antigravity 反而提示放缓重任务、等下次额度重置。【值得关注】续费与额度周期已经解耦，续订成功不等于额度重置；对按周排产的付费用户，账单日不再是可用容量的恢复日。"
+  },
+  {
+    "title": "12/10 Pro 额度未用仍持续 429：5 小时剩 100%、周额度剩 93%",
+    "summary": "Google AI Developers Forum 12 月 10 日帖：Google AI Pro 用户在 Windows 版 Antigravity 2.39 上所有模型（含 Claude）每次提示都进重试循环，报 HTTP 429 RESOURCE_EXHAUSTED，而账户 5 小时额度仍为 100%、周额度仍剩 93%；发帖人附轨迹 ID 与 12 月 9、10 日两枚 TraceID，已清空自定义规则、重置 ~/.gemini 与 %APPDATA%\\Antigravity 并重装，仍复现。【值得关注】额度条满格却 429，说明拦截发生在资格或后端层而非计数层，用户已无法靠自查额度判断还能不能干活。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/212039",
+    "publishedAt": "2026-12-10T13:36:39.972Z",
+    "summaryFull": "Google AI Developers Forum 12 月 10 日帖：Google AI Pro 用户在 Windows 版 Antigravity 2.39 上所有模型（含 Claude）每次提示都进重试循环，报 HTTP 429 RESOURCE_EXHAUSTED，而账户 5 小时额度仍为 100%、周额度仍剩 93%；发帖人附轨迹 ID 与 12 月 9、10 日两枚 TraceID，已清空自定义规则、重置 ~/.gemini 与 %APPDATA%\\Antigravity 并重装，仍复现。【值得关注】额度条满格却 429，说明拦截发生在资格或后端层而非计数层，用户已无法靠自查额度判断还能不能干活。"
+  },
+  {
+    "title": "12/11 Gemini Enterprise 按量付费仍 429 LLM_OVERLOADED：Gemini 4 全系不可用",
+    "summary": "Google AI Developers Forum 12 月 11 日帖：Gemini Enterprise 按量付费用户称余额充足、agy CLI 可选 Gemini 4 Neon，但只有「hi」这类短首条提示能回复，之后全报 Model unavailable，日志为 429 RESOURCE_EXHAUSTED；Gemini 4 全系复现，Gemini 3.8 Flash 正常，agy CLI、VS Code 扩展与 Gemini 应用三端一致、已持续数日，同事的 Standard 订阅正常。【值得关注】按量付费账户被 429 卡住说明限流不按余额走，企业采购前应确认模型级容量而非只看配额。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/212153",
+    "publishedAt": "2026-12-10T21:33:51.360Z",
+    "summaryFull": "Google AI Developers Forum 12 月 11 日帖：Gemini Enterprise 按量付费用户称余额充足、agy CLI 可选 Gemini 4 Neon，但只有「hi」这类短首条提示能回复，之后全报 Model unavailable，日志为 429 RESOURCE_EXHAUSTED；Gemini 4 全系复现，Gemini 3.8 Flash 正常，agy CLI、VS Code 扩展与 Gemini 应用三端一致、已持续数日，同事的 Standard 订阅正常。【值得关注】按量付费账户被 429 卡住说明限流不按余额走，企业采购前应确认模型级容量而非只看配额。"
+  }
+]

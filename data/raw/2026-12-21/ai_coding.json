@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Google Cloud 开源 SpannerCG 代码图：官方称最多省 50% Token、少 65% 工具调用",
+    "summary": "12月19日，Google Cloud 开源代码图索引器与 MCP 工具 SpannerCG，将语法结构、符号调用与跨仓依赖索引到 Spanner。官方称，开源仓库的 A/B 测试中，编码智能体最多少用 50% Token、少 65% 工具调用；可接入 Claude Code、Google Antigravity 与 OpenAI Codex，源码不出本地，图元数据存私有 Spanner 实例。团队需在 CI/CD 索引同步并配置 Spanner Enterprise，个人可试用 Spanner Omni 90 天。【值得关注】图查询替代全文扫读切中上下文成本痛点，但数据源于特定开源仓库测试，企业仍需按自有代码库核算索引与托管开销。",
+    "summaryFull": "12月19日，Google Cloud 开源代码图索引器与 MCP 工具 SpannerCG，将语法结构、符号调用与跨仓依赖索引到 Spanner。官方称，开源仓库的 A/B 测试中，编码智能体最多少用 50% Token、少 65% 工具调用；可接入 Claude Code、Google Antigravity 与 OpenAI Codex，源码不出本地，图元数据存私有 Spanner 实例。团队需在 CI/CD 索引同步并配置 Spanner Enterprise，个人可试用 Spanner Omni 90 天。【值得关注】图查询替代全文扫读切中上下文成本痛点，但数据源于特定开源仓库测试，企业仍需按自有代码库核算索引与托管开销。",
+    "sourceName": "Google Cloud 官方博客",
+    "sourceUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "publishedAt": "2026-12-19T05:34:03.000Z"
+  },
+  {
+    "title": "OpenCode v2.6.6：实验性 GUI 插件支持 Web 与远程服务器，桌面端渲染提速",
+    "summary": "12月20日，OpenCode 发布 v2.6.6。实验性 GUI 插件现可在 OpenCode Web 及桌面端连接的远程服务器上运行，插件发现、密钥、热刷新与重连同步按服务器隔离，同时保留宿主服务器已加载插件；桌面端媒体面板改为无限滚动，每次加载 48 个文件并缓存已读页。新版本还重构可折叠的 Pinned/Projects 侧栏，优化启动与滚动、缩放等渲染性能并降低后台 GPU 占用。【值得关注】插件从本机扩展到远端、渲染转向按需，有助于 OpenCode 承载多服务器与大会话；但 GUI 插件仍属实验功能，跨服务器使用前应核对包体限制与隔离边界。",
+    "summaryFull": "12月20日，OpenCode 发布 v2.6.6。实验性 GUI 插件现可在 OpenCode Web 及桌面端连接的远程服务器上运行，插件发现、密钥、热刷新与重连同步按服务器隔离，同时保留宿主服务器已加载插件；桌面端媒体面板改为无限滚动，每次加载 48 个文件并缓存已读页。新版本还重构可折叠的 Pinned/Projects 侧栏，优化启动与滚动、缩放等渲染性能并降低后台 GPU 占用。【值得关注】插件从本机扩展到远端、渲染转向按需，有助于 OpenCode 承载多服务器与大会话；但 GUI 插件仍属实验功能，跨服务器使用前应核对包体限制与隔离边界。",
+    "sourceName": "OpenCode 官方发布说明",
+    "sourceUrl": "https://github.com/sst/opencode/releases/tag/v2.6.6",
+    "publishedAt": "2026-12-20T07:28:46.000Z"
+  },
+  {
+    "title": "Qwen Code v0.30.9：预热工作池将交接中位时延降至 13.2 毫秒，新增钉钉登录",
+    "summary": "12月21日凌晨，Qwen Code 发布 v0.30.9。qwen serve 新增内置钉钉 OAuth 2.0 登录，含 Web Shell 桌面与移动端登录门禁及 401 重登提示；本地进程托管智能体可选预热工作池，官方称就绪交接中位时延降至 13.2 毫秒，冷启动 780 毫秒。Live Web Preview 支持点选检查元素与控制台诊断，Web Shell 右侧新增 PR 视图，可看完整讨论时间线并加入对话，并修复 v0.30.8 引入的 429 重试退避放大问题。【值得关注】登录、预热与 PR 审阅直接做进服务端，显示 Qwen Code 正从终端助手转向可托管团队平台；不过部分能力需显式开启，升级前应确认部署配置。",
+    "summaryFull": "12月21日凌晨，Qwen Code 发布 v0.30.9。qwen serve 新增内置钉钉 OAuth 2.0 登录，含 Web Shell 桌面与移动端登录门禁及 401 重登提示；本地进程托管智能体可选预热工作池，官方称就绪交接中位时延降至 13.2 毫秒，冷启动 780 毫秒。Live Web Preview 支持点选检查元素与控制台诊断，Web Shell 右侧新增 PR 视图，可看完整讨论时间线并加入对话，并修复 v0.30.8 引入的 429 重试退避放大问题。【值得关注】登录、预热与 PR 审阅直接做进服务端，显示 Qwen Code 正从终端助手转向可托管团队平台；不过部分能力需显式开启，升级前应确认部署配置。",
+    "sourceName": "Qwen Code 官方发布说明",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+    "publishedAt": "2026-12-20T19:01:48.000Z"
+  },
+  {
+    "title": "Crush v1.1.0：默认在工具输出送入模型前脱敏密钥，聊天可直接查看图片",
+    "summary": "12月20日，Charm 发布开源编码智能体 Crush v1.1.0。新版本默认在工具输出送入模型前脱敏密钥，覆盖工具调用、MCP、报错、实时 bash 输出及附件，可识别 OpenAI、Anthropic、GitHub、AWS、Stripe 等密钥形态、私钥、JWT、认证头与 URL 密码；模型编辑文件时占位符会还原为真实值，磁盘文件保持原样。另新增聊天内查看智能体所读图片、附件全屏预览，并在上下文溢出时压缩后重试一次，还可用 --sysadmin 代替 -yy 跳过权限提示并允许危险命令。【值得关注】在输出侧统一脱敏比逐个 MCP 自行防护更接近默认安全，但默认开启后仍需确认密钥形态覆盖范围及占位符回写边界。",
+    "summaryFull": "12月20日，Charm 发布开源编码智能体 Crush v1.1.0。新版本默认在工具输出送入模型前脱敏密钥，覆盖工具调用、MCP、报错、实时 bash 输出及附件，可识别 OpenAI、Anthropic、GitHub、AWS、Stripe 等密钥形态、私钥、JWT、认证头与 URL 密码；模型编辑文件时占位符会还原为真实值，磁盘文件保持原样。另新增聊天内查看智能体所读图片、附件全屏预览，并在上下文溢出时压缩后重试一次，还可用 --sysadmin 代替 -yy 跳过权限提示并允许危险命令。【值得关注】在输出侧统一脱敏比逐个 MCP 自行防护更接近默认安全，但默认开启后仍需确认密钥形态覆盖范围及占位符回写边界。",
+    "sourceName": "Charm 官方发布说明",
+    "sourceUrl": "https://github.com/charmbracelet/crush/releases/tag/v1.1.0",
+    "publishedAt": "2026-12-20T14:32:55.000Z"
+  }
+]

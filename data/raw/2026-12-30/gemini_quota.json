@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/29 实测：Antigravity 单次 Claude Opus 5.5 耗 14% 5 小时额、7% 周额",
+    "summary": "Google AI Developers Forum 12 月 29 日帖：一名 AI Pro 用户用同一只读提示词做 5 轮对照：4 轮 Gemini Neon 合计仅耗 4% 的 5 小时额与 1% 周额；单轮 Claude Opus 5.5（Medium）就耗 14% 第三方 5 小时额和 7% 周额，约 14 倍与 28 倍差距。7 天 41 个会话审计还发现 13 个浏览器子代理占 48% 生成量、65% 日志体积，4 次误连工作区的失败运行仍扣 2% 与 1%。【值得关注】Opus 5.5 单轮即吃掉 7% 周额且仅 36.3 秒最快，最易无感烧光；清理子代理与避免失败重试比换模型更能守住周额。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/219394",
+    "publishedAt": "2026-12-29T06:30:05.926Z",
+    "summaryFull": "Google AI Developers Forum 12 月 29 日帖：一名 AI Pro 用户用同一只读提示词做 5 轮对照：4 轮 Gemini Neon 合计仅耗 4% 的 5 小时额与 1% 周额；单轮 Claude Opus 5.5（Medium）就耗 14% 第三方 5 小时额和 7% 周额，约 14 倍与 28 倍差距。7 天 41 个会话审计还发现 13 个浏览器子代理占 48% 生成量、65% 日志体积，4 次误连工作区的失败运行仍扣 2% 与 1%。【值得关注】Opus 5.5 单轮即吃掉 7% 周额且仅 36.3 秒最快，最易无感烧光；清理子代理与避免失败重试比换模型更能守住周额。"
+  },
+  {
+    "title": "12/29 AI Pro 切第三方模型 4 分钟 5 小时额归零报 429，周额掉至 50%",
+    "summary": "Google AI Developers Forum 12 月 29 日帖：一名 Google AI Pro 用户在 Windows 11、Antigravity v2.43.1 上，Gemini 5 小时额降至 1% 后切到第三方 Claude/GPT；仅 2 条用户消息、3 次后端调用，第三方 5 小时额不足 4 分钟即归零并报 HTTP 429 RESOURCE_EXHAUSTED（4h56m13s 后重置），周额从 100% 跌至 50%。帖主核对日志确认无卡死任务或重试循环。【值得关注】Gemini 见底后切第三方并非“备用池”，该账户几乎无消耗却被扣光 5 小时额并损失一半周额，切换前应核对第三方池独立显示与用量。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/219537",
+    "publishedAt": "2026-12-29T15:32:09.126Z",
+    "summaryFull": "Google AI Developers Forum 12 月 29 日帖：一名 Google AI Pro 用户在 Windows 11、Antigravity v2.43.1 上，Gemini 5 小时额降至 1% 后切到第三方 Claude/GPT；仅 2 条用户消息、3 次后端调用，第三方 5 小时额不足 4 分钟即归零并报 HTTP 429 RESOURCE_EXHAUSTED（4h56m13s 后重置），周额从 100% 跌至 50%。帖主核对日志确认无卡死任务或重试循环。【值得关注】Gemini 见底后切第三方并非“备用池”，该账户几乎无消耗却被扣光 5 小时额并损失一半周额，切换前应核对第三方池独立显示与用量。"
+  },
+  {
+    "title": "12/29 AI Pro 称 12/24 与 12/28 两轮重置未到账：周额 19%、5 小时额 51%",
+    "summary": "Google AI Developers Forum 12 月 29 日帖：一名意大利（EEA）AI Pro 用户用 v2.43.1，称 12 月 24 日圣诞帽重置与 12 月 28 日 21:11 UTC 年终重置均未到账；截至 17:24 UTC 周额仅剩 19%、5 小时额 51%，Claude/GPT 池仍 100%/100%。官方 19:34 UTC 回复重申圣诞帽仅公告非领取按钮，符合资格的个人账户自动补发，论坛无法手动重同步，建议打开 Usage 后即经 Give Feedback 交日志。【值得关注】两轮重置叠加后周额仍低至 19%，说明补发仍可能漏发；官方不提供人工重同步，只能靠日志与常规刷新。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/219565",
+    "publishedAt": "2026-12-29T17:38:05.848Z",
+    "summaryFull": "Google AI Developers Forum 12 月 29 日帖：一名意大利（EEA）AI Pro 用户用 v2.43.1，称 12 月 24 日圣诞帽重置与 12 月 28 日 21:11 UTC 年终重置均未到账；截至 17:24 UTC 周额仅剩 19%、5 小时额 51%，Claude/GPT 池仍 100%/100%。官方 19:34 UTC 回复重申圣诞帽仅公告非领取按钮，符合资格的个人账户自动补发，论坛无法手动重同步，建议打开 Usage 后即经 Give Feedback 交日志。【值得关注】两轮重置叠加后周额仍低至 19%，说明补发仍可能漏发；官方不提供人工重同步，只能靠日志与常规刷新。"
+  },
+  {
+    "title": "12/29 谷歌集中回应圣诞帽重置：仅公告非领取按钮，AI Credits 另行管理",
+    "summary": "Google AI Developers Forum 12 月 29 日 19:36–19:46 UTC，官方在约 20 个圣诞帽未到账帖集中回复：弹窗仅一次性公告而非领取按钮，关闭或点击均不丧失资格但不能重开；补充重置仅自动适用于个人 Google 账户的 Gemini 模型，不含第三方模型及 Workspace/Teams；Google AI Credits 与补充刷新分开管理；论坛无法手动重同步，需在 Settings > Usage 后经 Give Feedback 提交日志，另有用户确认周额已恢复。【值得关注】官方明确资格范围与无人工重同步，补偿靠自动发放；未到账者应固定 Usage 读数后按指定路径交日志。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218004",
+    "publishedAt": "2026-12-29T19:46:29.074Z",
+    "summaryFull": "Google AI Developers Forum 12 月 29 日 19:36–19:46 UTC，官方在约 20 个圣诞帽未到账帖集中回复：弹窗仅一次性公告而非领取按钮，关闭或点击均不丧失资格但不能重开；补充重置仅自动适用于个人 Google 账户的 Gemini 模型，不含第三方模型及 Workspace/Teams；Google AI Credits 与补充刷新分开管理；论坛无法手动重同步，需在 Settings > Usage 后经 Give Feedback 提交日志，另有用户确认周额已恢复。【值得关注】官方明确资格范围与无人工重同步，补偿靠自动发放；未到账者应固定 Usage 读数后按指定路径交日志。"
+  }
+]

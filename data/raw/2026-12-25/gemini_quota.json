@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/25 Antigravity 兑现圣诞重置：Gemini 额度补满，原有周刷新时间不变",
+    "summary": "9to5Google 12 月 24 日（PT）报道，Google 在圣诞节前夕的周四下午兑现 Antigravity 的圣诞额度重置：官方称为用户准备节日惊喜，并调整了重置机制，本次临时重置不会改变原有的每周刷新时间，原本一两天后到期的周额仍会照常刷新。额度补满后，输入框左上角会出现圣诞帽，点开显示「holiday reset, on us」（节日重置，算我们的）。【值得关注】官方确认临时重置不推迟自然周刷新，相当于在既有周期外额外补满一次当前窗口，但报道未提及适用资格与覆盖范围。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+    "publishedAt": "2026-12-25T00:28:54.000Z",
+    "summaryFull": "9to5Google 12 月 24 日（PT）报道，Google 在圣诞节前夕的周四下午兑现 Antigravity 的圣诞额度重置：官方称为用户准备节日惊喜，并调整了重置机制，本次临时重置不会改变原有的每周刷新时间，原本一两天后到期的周额仍会照常刷新。额度补满后，输入框左上角会出现圣诞帽，点开显示「holiday reset, on us」（节日重置，算我们的）。【值得关注】官方确认临时重置不推迟自然周刷新，相当于在既有周期外额外补满一次当前窗口，但报道未提及适用资格与覆盖范围。"
+  },
+  {
+    "title": "12/24 AI Pro 称账号恢复后闲置 18 分钟：Gemini 5 小时额 50%→0%、周额 86%→70%",
+    "summary": "Google AI Developers Forum 12 月 24 日帖：一名 AI Pro 用户称，账号经服务条款申诉恢复后，在 Windows 11 的 Antigravity 桌面端未发送任何提示，约 18 分钟内 Gemini 额度急降：起始 5 小时额余 50%、周额余 86%，10 分钟后为 25% 与 80%，18 分钟后 5 小时额归零、周额仅余 70%，Gemini 各模型被锁。同期 Claude、GPT 仍为 100%；其已停用第三方工具、确认未开家庭共享，附截图请求后台审计与手动重置，暂无官方回复。【值得关注】这是单用户截图读数，但「账号恢复后闲置掉额」是新场景，建议保留时间线与日志并走官方反馈。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/217536",
+    "publishedAt": "2026-12-24T08:18:06.239Z",
+    "summaryFull": "Google AI Developers Forum 12 月 24 日帖：一名 AI Pro 用户称，账号经服务条款申诉恢复后，在 Windows 11 的 Antigravity 桌面端未发送任何提示，约 18 分钟内 Gemini 额度急降：起始 5 小时额余 50%、周额余 86%，10 分钟后为 25% 与 80%，18 分钟后 5 小时额归零、周额仅余 70%，Gemini 各模型被锁。同期 Claude、GPT 仍为 100%；其已停用第三方工具、确认未开家庭共享，附截图请求后台审计与手动重置，暂无官方回复。【值得关注】这是单用户截图读数，但「账号恢复后闲置掉额」是新场景，建议保留时间线与日志并走官方反馈。"
+  },
+  {
+    "title": "12/24 论坛支持：AI Pro 家庭组共享 Antigravity 额度，社区支持无法手动重置",
+    "summary": "Google AI Developers Forum 12 月 24 日回复：一名 AI Pro 家庭计划用户称，Antigravity 升级 v2.43.1 后新周周期已过约 21 小时、零提示，周额仅余 1%，5 小时额仍为 100%。社区支持答复，AI Pro 家庭组共享 Antigravity 权益与额度，5 小时额每 5 小时刷新直至周额触顶；其他成员过去 21 小时用 Gemini 也计入同一周额。他明确社区支持无法查看逐账号日志或手动重置，应用反馈无响应暂无文档化绕法，请用户补充核对时间与重试结果。【值得关注】家庭共享与「人工重置走不通」是论坛新口径，周额异常宜先核对家庭用量并保留 UTC 时间戳证据。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/217361",
+    "publishedAt": "2026-12-24T10:08:10.946Z",
+    "summaryFull": "Google AI Developers Forum 12 月 24 日回复：一名 AI Pro 家庭计划用户称，Antigravity 升级 v2.43.1 后新周周期已过约 21 小时、零提示，周额仅余 1%，5 小时额仍为 100%。社区支持答复，AI Pro 家庭组共享 Antigravity 权益与额度，5 小时额每 5 小时刷新直至周额触顶；其他成员过去 21 小时用 Gemini 也计入同一周额。他明确社区支持无法查看逐账号日志或手动重置，应用反馈无响应暂无文档化绕法，请用户补充核对时间与重试结果。【值得关注】家庭共享与「人工重置走不通」是论坛新口径，周额异常宜先核对家庭用量并保留 UTC 时间戳证据。"
+  },
+  {
+    "title": "12/24 AI Pro 称当天零使用仍遇限流：v2.43.1 下 5 小时额 0%、周额余 3%",
+    "summary": "Google AI Developers Forum 12 月 24 日帖：AI Pro 订阅者称，当天（UTC+8）未用 Antigravity，无对话、agent 运行或生成，仅开应用看 Usage，却见 Gemini 5 小时额 0%、周额仅余 3%，同期 Claude、GPT 未动。本地会话库最新修改停在 12 月 23 日 23:06，当日主日志只有更新检查、2.43.0→2.43.1 更新重启，无模型请求行，AI credit overages 为关；已交应用内反馈，请求审计恢复误扣，暂无官方回复。【值得关注】单用户本地自检不等同服务端账单，但升级 v2.43.1 后零请求仍掉额，同日已有类似报告，需官方核查计量。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/217583",
+    "publishedAt": "2026-12-24T10:10:27.869Z",
+    "summaryFull": "Google AI Developers Forum 12 月 24 日帖：AI Pro 订阅者称，当天（UTC+8）未用 Antigravity，无对话、agent 运行或生成，仅开应用看 Usage，却见 Gemini 5 小时额 0%、周额仅余 3%，同期 Claude、GPT 未动。本地会话库最新修改停在 12 月 23 日 23:06，当日主日志只有更新检查、2.43.0→2.43.1 更新重启，无模型请求行，AI credit overages 为关；已交应用内反馈，请求审计恢复误扣，暂无官方回复。【值得关注】单用户本地自检不等同服务端账单，但升级 v2.43.1 后零请求仍掉额，同日已有类似报告，需官方核查计量。"
+  }
+]

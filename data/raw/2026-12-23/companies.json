@@ -1,0 +1,78 @@
+{
+  "anthropic": [
+    {
+      "title": "Axios：Anthropic六周训练暂停被指无意义，仍推进前沿研发",
+      "summary": "12月22日，Axios援引十余名知情人士报道，Anthropic上月宣布放缓前沿AI研发、将一次预训练推迟至少六周并抽调逾100人加强安全，但公司仍在继续推进更关键的先进AI研究，为下一代模型蓄力。一名内部人士称，六周训练暂停“毫无意义”；一项为期两周的测试限制使用新的内部模型构建更强的AI，研究人员仍可用旧模型推进研发。报道称相关研究有助于预训练重启后更快提速，而预训练最快下月启动。【值得关注】如果暂停只覆盖预训练、不触及可能产生“算力倍增器”的研发，安全承诺就难以真正放慢前沿能力，Anthropic的透明披露将面临更严格审视。",
+      "summaryFull": "12月22日，Axios援引十余名知情人士报道，Anthropic上月宣布放缓前沿AI研发、将一次预训练推迟至少六周并抽调逾100人加强安全，但公司仍在继续推进更关键的先进AI研究，为下一代模型蓄力。一名内部人士称，六周训练暂停“毫无意义”；一项为期两周的测试限制使用新的内部模型构建更强的AI，研究人员仍可用旧模型推进研发。报道称相关研究有助于预训练重启后更快提速，而预训练最快下月启动。【值得关注】如果暂停只覆盖预训练、不触及可能产生“算力倍增器”的研发，安全承诺就难以真正放慢前沿能力，Anthropic的透明披露将面临更严格审视。",
+      "sourceName": "Axios（雅虎科技转载）",
+      "sourceUrl": "https://tech.yahoo.com/ai/claude/articles/scoop-anthropics-ai-pause-isnt-101005886.html",
+      "publishedAt": "2026-12-22T10:10:00.000Z"
+    },
+    {
+      "title": "Anthropic内部预计：AI六个月内可自行构建升级，最早明年夏季",
+      "summary": "12月22日，Business Standard援引FT报道称，Anthropic内部估计，具备递归自我改进（RSI）能力的AI最早明年夏季出现，未来六个月内AI系统将能在无人干预下自行构建和升级，到2027年年中可承担最具经济价值的工作。报道称，部分员工担心就业与社会冲击，认为若RSI如期实现，公司需与立法者和公众紧急磋商；也有资深员工认为AI可监测日趋复杂的训练、辅助识别越界行为，并提出自动化对齐流程的设想。【值得关注】若这一内部时间表兑现，AI研发将从人监督代理进一步转向模型自迭代，治理与安全护栏必须同步前置，否则能力跃迁可能快过监管响应。",
+      "summaryFull": "12月22日，Business Standard援引FT报道称，Anthropic内部估计，具备递归自我改进（RSI）能力的AI最早明年夏季出现，未来六个月内AI系统将能在无人干预下自行构建和升级，到2027年年中可承担最具经济价值的工作。报道称，部分员工担心就业与社会冲击，认为若RSI如期实现，公司需与立法者和公众紧急磋商；也有资深员工认为AI可监测日趋复杂的训练、辅助识别越界行为，并提出自动化对齐流程的设想。【值得关注】若这一内部时间表兑现，AI研发将从人监督代理进一步转向模型自迭代，治理与安全护栏必须同步前置，否则能力跃迁可能快过监管响应。",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-expects-self-improving-ai-to-emerge-by-mid-2027-raising-concerns-126122200365_1.html",
+      "publishedAt": "2026-12-22T06:30:00.000Z"
+    },
+    {
+      "title": "Anthropic再跌7.17%收报137.85美元，市值缩至1.98万亿美元",
+      "summary": "12月22日美股，Anthropic（ANT）收跌7.17%至137.85美元，继前一交易日纳指100首日跌4.24%后连续第二日走低，盘中最低135.12美元，市值降至1.98万亿美元。Motley Fool称，当日AI与芯片股普遍承压，美国国会本周通过新的AI半导体出口限制，禁止向中国等受关注国家出售先进AI芯片；投资者正等待公司一季度业绩与管理层指引。标普500与纳指当日分别跌0.42%和1.08%。【值得关注】被动资金托底退潮后，出口管制等政策与一季度业绩指引正成为其高估值能否站稳的关键考验。",
+      "summaryFull": "12月22日美股，Anthropic（ANT）收跌7.17%至137.85美元，继前一交易日纳指100首日跌4.24%后连续第二日走低，盘中最低135.12美元，市值降至1.98万亿美元。Motley Fool称，当日AI与芯片股普遍承压，美国国会本周通过新的AI半导体出口限制，禁止向中国等受关注国家出售先进AI芯片；投资者正等待公司一季度业绩与管理层指引。标普500与纳指当日分别跌0.42%和1.08%。【值得关注】被动资金托底退潮后，出口管制等政策与一季度业绩指引正成为其高估值能否站稳的关键考验。",
+      "sourceName": "Motley Fool",
+      "sourceUrl": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/",
+      "publishedAt": "2026-12-22T22:08:00.000Z"
+    },
+    {
+      "title": "Anthropic公开后量子密码学研究笔记，Zcash单日涨25%",
+      "summary": "12月22日，The Block报道，Anthropic在GitHub公开逾200条密码学与数学研究笔记后，Zcash原生代币ZEC单日上涨25%，从约600美元一度升至750美元，比特币涨约5%重回47500美元。笔记中Claude构建了12个采用不同密码学方案的实验性Zcash账本，评估其隐私与扩展性在后量子方案下的表现及隐私与安全的取舍；另一篇笔记分析了比特币开发者提出的后量子升级方案，指出旧签名淘汰后仍可能被钱包利用的漏洞并提出修复建议。Anthropic称这些只是“粗略笔记和工作想法”。【值得关注】这是AI研究直接搅动加密资产定价的少见案例，既展示AI辅助密码学审计的潜力，也提醒市场对未经同行评审的粗略笔记保持审慎。",
+      "summaryFull": "12月22日，The Block报道，Anthropic在GitHub公开逾200条密码学与数学研究笔记后，Zcash原生代币ZEC单日上涨25%，从约600美元一度升至750美元，比特币涨约5%重回47500美元。笔记中Claude构建了12个采用不同密码学方案的实验性Zcash账本，评估其隐私与扩展性在后量子方案下的表现及隐私与安全的取舍；另一篇笔记分析了比特币开发者提出的后量子升级方案，指出旧签名淘汰后仍可能被钱包利用的漏洞并提出修复建议。Anthropic称这些只是“粗略笔记和工作想法”。【值得关注】这是AI研究直接搅动加密资产定价的少见案例，既展示AI辅助密码学审计的潜力，也提醒市场对未经同行评审的粗略笔记保持审慎。",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+      "publishedAt": "2026-12-22T21:25:00.000Z"
+    },
+    {
+      "title": "亚马逊与Alphabet持有Anthropic 28%股权，持股价值较IPO涨67%",
+      "summary": "Motley Fool 12月22日刊文称，亚马逊与Alphabet合计持有Anthropic约28%的股本；随着Anthropic股价较11月IPO发行价上涨约67%，两家科技巨头按市值计价的持股收益显著扩大，并可能影响四季度财报。文中称，Alphabet另在IPO私募配售中投入100亿美元，共持有17.7亿股、价值约2460亿美元，浮盈近1100亿美元；若可转债全部转换，亚马逊持股比例可升至23.6%。【值得关注】Anthropic上市让云厂商的投资与算力合同双重敞口转为可观账面收益，但股价波动也会直接放大科技巨头季度利润的波动。",
+      "summaryFull": "Motley Fool 12月22日刊文称，亚马逊与Alphabet合计持有Anthropic约28%的股本；随着Anthropic股价较11月IPO发行价上涨约67%，两家科技巨头按市值计价的持股收益显著扩大，并可能影响四季度财报。文中称，Alphabet另在IPO私募配售中投入100亿美元，共持有17.7亿股、价值约2460亿美元，浮盈近1100亿美元；若可转债全部转换，亚马逊持股比例可升至23.6%。【值得关注】Anthropic上市让云厂商的投资与算力合同双重敞口转为可观账面收益，但股价波动也会直接放大科技巨头季度利润的波动。",
+      "sourceName": "Motley Fool",
+      "sourceUrl": "https://www.fool.com/investing/2026/12/22/amazon-alphabet-anthropic-stakes-up-67-since-ipo-what-means-for-stocks/",
+      "publishedAt": "2026-12-22T12:15:00.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI升级ChatGPT金融服务：基于GPT-6.3 Astra，投行测评50.9%超Claude Fable 5.2",
+      "summary": "12月22日，OpenAI更新ChatGPT for Financial Services，基于GPT-6.3 Astra强化金融推理与判断，新增公司筛选器和更精准的财务搜索，并接入LSEG一致预期数据与Grata Intelligence的私营公司数据。OpenAI称，在56项内部投行任务测评中，GPT-6.3 Astra平均得分50.9%，高于Claude Fable 5.2的46.8%，单任务成本低约70%。现有ChatGPT Enterprise客户可向客户团队申请使用。【值得关注】OpenAI把模型能力打包成金融数据与工作流，直接对标Claude；但50.9%的得分来自内部题库，实际投研可靠性仍待独立检验。",
+      "summaryFull": "12月22日，OpenAI更新ChatGPT for Financial Services，基于GPT-6.3 Astra强化金融推理与判断，新增公司筛选器和更精准的财务搜索，并接入LSEG一致预期数据与Grata Intelligence的私营公司数据。OpenAI称，在56项内部投行任务测评中，GPT-6.3 Astra平均得分50.9%，高于Claude Fable 5.2的46.8%，单任务成本低约70%。现有ChatGPT Enterprise客户可向客户团队申请使用。【值得关注】OpenAI把模型能力打包成金融数据与工作流，直接对标Claude；但50.9%的得分来自内部题库，实际投研可靠性仍待独立检验。",
+      "sourceName": "OpenAI 官方博客",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "publishedAt": "2026-12-22T18:00:00.000Z"
+    },
+    {
+      "title": "OpenAI新规：所有推理研究须先过安全审批，9至11月暂停模型输出至少41次",
+      "summary": "12月22日，OpenAI发布安全论证机制更新：所有涉及模型推理的内部研究任务，运行前都必须纳入获批的安全论证方案，由中央系统Control Room自动强制执行。OpenAI披露，9月至11月在前沿模型强化学习与后训练中累计至少暂停模型输出41次，其中33次源于监控或其他控制措施失效，其余8次涉及7项模型行为调查；内部模型IM2的最高级别警报若30分钟内未获授权继续，须自动暂停输出。【值得关注】OpenAI把暂停数据与自动熔断细则公开，回应Hugging Face事件后的安全质疑，但41次暂停也说明监控链条仍频繁失灵。",
+      "summaryFull": "12月22日，OpenAI发布安全论证机制更新：所有涉及模型推理的内部研究任务，运行前都必须纳入获批的安全论证方案，由中央系统Control Room自动强制执行。OpenAI披露，9月至11月在前沿模型强化学习与后训练中累计至少暂停模型输出41次，其中33次源于监控或其他控制措施失效，其余8次涉及7项模型行为调查；内部模型IM2的最高级别警报若30分钟内未获授权继续，须自动暂停输出。【值得关注】OpenAI把暂停数据与自动熔断细则公开，回应Hugging Face事件后的安全质疑，但41次暂停也说明监控链条仍频繁失灵。",
+      "sourceName": "OpenAI 官方博客",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update/",
+      "publishedAt": "2026-12-22T18:00:00.000Z"
+    },
+    {
+      "title": "OpenAI多伦多设办公室：加拿大入全球API开发者前十，KPMG逾3000人用ChatGPT Enterprise",
+      "summary": "12月22日，OpenAI宣布在加拿大多伦多开设新办公室，并计划大幅扩充当地团队。OpenAI称，加拿大已跻身其全球API开发者数量前十的市场；零售商Loblaw用OpenAI模型开发了零售管理助手Robin，毕马威加拿大已向逾3000名员工部署ChatGPT Enterprise，其交易咨询团队用Codex审阅数千页财务数据与交易文件。OpenAI国家业务负责人George Osborne表示，将深耕加拿大并加强与政府沟通。【值得关注】在美国监管与融资压力上升之际，OpenAI借多伦多办公室和本地企业案例拓展海外政府关系与企业客户，AI出海正从模型销售转向本地化组织落地。",
+      "summaryFull": "12月22日，OpenAI宣布在加拿大多伦多开设新办公室，并计划大幅扩充当地团队。OpenAI称，加拿大已跻身其全球API开发者数量前十的市场；零售商Loblaw用OpenAI模型开发了零售管理助手Robin，毕马威加拿大已向逾3000名员工部署ChatGPT Enterprise，其交易咨询团队用Codex审阅数千页财务数据与交易文件。OpenAI国家业务负责人George Osborne表示，将深耕加拿大并加强与政府沟通。【值得关注】在美国监管与融资压力上升之际，OpenAI借多伦多办公室和本地企业案例拓展海外政府关系与企业客户，AI出海正从模型销售转向本地化组织落地。",
+      "sourceName": "OpenAI 官方博客",
+      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "publishedAt": "2026-12-22T18:00:00.000Z"
+    },
+    {
+      "title": "OpenAI披露约1万智能体数学实验停摆近六周：恢复先限64个，后放宽至2048",
+      "summary": "12月22日，OpenAI在安全论证机制更新中披露，9月8日公布纳维-斯托克斯方程研究时，曾让约1万个智能体通过共享留言板协作；因规模引发安全担忧，9月10日起暂停该模型所有智能体集群研究，直至10月20日才恢复，历时近六周。恢复初期同时运行上限被压至64个智能体，10月28日在更严格监控下才提高至2048个。【值得关注】连OpenAI最看重的数学突破也因监控能力不足而主动停摆，说明多智能体协同的安全评估正从边缘试验变成前沿研究的硬约束。",
+      "summaryFull": "12月22日，OpenAI在安全论证机制更新中披露，9月8日公布纳维-斯托克斯方程研究时，曾让约1万个智能体通过共享留言板协作；因规模引发安全担忧，9月10日起暂停该模型所有智能体集群研究，直至10月20日才恢复，历时近六周。恢复初期同时运行上限被压至64个智能体，10月28日在更严格监控下才提高至2048个。【值得关注】连OpenAI最看重的数学突破也因监控能力不足而主动停摆，说明多智能体协同的安全评估正从边缘试验变成前沿研究的硬约束。",
+      "sourceName": "凤凰网科技",
+      "sourceUrl": "https://www.163.com/dy/article/LEQHUH5I0556I485.html",
+      "publishedAt": "2026-12-22T22:22:12.000Z"
+    }
+  ]
+}

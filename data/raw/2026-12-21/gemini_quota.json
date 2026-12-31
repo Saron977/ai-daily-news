@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/19 Ultra 20x 30 TB 重订阅未重置：沿用旧周期周额消耗与倒计时",
+    "summary": "Google AI Developers Forum 12 月 19 日帖：日本用户称，原经 App Store 订阅的 Google AI Ultra 20x（30 TB）结束后，同日改走日本区 Google One 网页重订，早些时候还短订并取消过 20 TB 档。Google One 显示新套餐生效至 2027 年 1 月 19 日，Antigravity 却沿用旧周期的已用周额与倒计时；撤销 antigravity.google 授权重登、等 15 分钟均无效，账户还缺“联系我们”入口。【值得关注】套餐已生效却仍读旧周期，计费渠道切换与同日换档是首要线索；重授权只刷新登录、不重建额度，应带订阅日与旧倒计时报障要求同步。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/215964",
+    "publishedAt": "2026-12-19T10:17:13.894Z",
+    "summaryFull": "Google AI Developers Forum 12 月 19 日帖：日本用户称，原经 App Store 订阅的 Google AI Ultra 20x（30 TB）结束后，同日改走日本区 Google One 网页重订，早些时候还短订并取消过 20 TB 档。Google One 显示新套餐生效至 2027 年 1 月 19 日，Antigravity 却沿用旧周期的已用周额与倒计时；撤销 antigravity.google 授权重登、等 15 分钟均无效，账户还缺“联系我们”入口。【值得关注】套餐已生效却仍读旧周期，计费渠道切换与同日换档是首要线索；重授权只刷新登录、不重建额度，应带订阅日与旧倒计时报障要求同步。"
+  },
+  {
+    "title": "12/20 Ultra 单词校准即耗整周池 0.96%：CLI 1.5.32 短批 17 分钟耗尽，429 仍提示升级",
+    "summary": "Google AI Developers Forum 12 月 20 日帖：Google AI Ultra 用户称，Antigravity CLI 1.5.32／IDE 的后端额度桶配置不足。自报校准数据显示，12 月 17 日周额度重置后，一次单词校准调用（gemini-4-neon-low、plan 模式）即把周余额从 100% 降到 99.0385%，耗整周池 0.9615%、5 小时池 1.0412%；19 日短批调用约 17 分钟耗尽余量，随即报 429 并提示升级。【值得关注】自测把“单词调用也掉约 1%”量化到具体模型与模式；若属实，重点在订阅权益配置而非模型单价，应携 Error ID 与校准日志要求重配额度桶。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216123",
+    "publishedAt": "2026-12-19T22:13:50.562Z",
+    "summaryFull": "Google AI Developers Forum 12 月 20 日帖：Google AI Ultra 用户称，Antigravity CLI 1.5.32／IDE 的后端额度桶配置不足。自报校准数据显示，12 月 17 日周额度重置后，一次单词校准调用（gemini-4-neon-low、plan 模式）即把周余额从 100% 降到 99.0385%，耗整周池 0.9615%、5 小时池 1.0412%；19 日短批调用约 17 分钟耗尽余量，随即报 429 并提示升级。【值得关注】自测把“单词调用也掉约 1%”量化到具体模型与模式；若属实，重点在订阅权益配置而非模型单价，应携 Error ID 与校准日志要求重配额度桶。"
+  },
+  {
+    "title": "12/20 Pro 称全模型 429 而 Gemini 周额仍余 90.6%：清空缓存重启仍无效",
+    "summary": "Google AI Developers Forum 12 月 20 日帖：Google AI Pro 用户称，自 11 月 28 日 19:28（UTC+8）起所有模型请求均返回 429，而本地遥测显示其 Gemini 周额度仍余 90.6%，5 小时池最后读数 94.6%，期间约 178 次 Gemini 请求、估算用量 4.59 美元。其称 12 月 4 日周重置后仍报错，20 日在 v2.42.0 清空 Electron 缓存、重建额度账本并移除旧模型选择后仍 429。【值得关注】周重置与全量本地清理都未解除拦截，读数却远离上限，指向账户级额度或权益失步；应保留原始 429 抓包与重置前后遥测，要求后台核对而非等额度回血。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216239",
+    "publishedAt": "2026-12-20T07:53:06.431Z",
+    "summaryFull": "Google AI Developers Forum 12 月 20 日帖：Google AI Pro 用户称，自 11 月 28 日 19:28（UTC+8）起所有模型请求均返回 429，而本地遥测显示其 Gemini 周额度仍余 90.6%，5 小时池最后读数 94.6%，期间约 178 次 Gemini 请求、估算用量 4.59 美元。其称 12 月 4 日周重置后仍报错，20 日在 v2.42.0 清空 Electron 缓存、重建额度账本并移除旧模型选择后仍 429。【值得关注】周重置与全量本地清理都未解除拦截，读数却远离上限，指向账户级额度或权益失步；应保留原始 429 抓包与重置前后遥测，要求后台核对而非等额度回血。"
+  },
+  {
+    "title": "12/21 Pro 称发 1 条 Gemini 提示词周额 30%→0%：此前 Opus 已报第三方额度用尽",
+    "summary": "Google AI Developers Forum 12 月 21 日帖：一位 Google AI Pro 用户称，在 Antigravity 先用 Claude Opus 5.5 High 仅发 1 条提示词，即报第三方额度（3RD PARTY QUOTA）已达上限；随后向 Gemini 发 1 条提示词，当地时间 20 日 11:30（EST）周额度便从 30% 直接掉到 0%，剩余三成额度消失。帖中附有截图，但正文未给出 5 小时池读数或用量明细。【值得关注】若第三方拒绝后紧接的 Gemini 调用确把整段周余额清零，就不只是单模型限流；应保留请求时间线、错误原文与前后额度截图报障，并在查明前避免用同一账号继续试探。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216347",
+    "publishedAt": "2026-12-20T16:42:14.649Z",
+    "summaryFull": "Google AI Developers Forum 12 月 21 日帖：一位 Google AI Pro 用户称，在 Antigravity 先用 Claude Opus 5.5 High 仅发 1 条提示词，即报第三方额度（3RD PARTY QUOTA）已达上限；随后向 Gemini 发 1 条提示词，当地时间 20 日 11:30（EST）周额度便从 30% 直接掉到 0%，剩余三成额度消失。帖中附有截图，但正文未给出 5 小时池读数或用量明细。【值得关注】若第三方拒绝后紧接的 Gemini 调用确把整段周余额清零，就不只是单模型限流；应保留请求时间线、错误原文与前后额度截图报障，并在查明前避免用同一账号继续试探。"
+  },
+  {
+    "title": "12/21 Pro 周限倒计时 1 天变 5 天 1 小时：未重置，周额仍卡 13%",
+    "summary": "Google AI Developers Forum 12 月 21 日帖：一位 Google AI Pro 用户报称，在 Windows 10、Antigravity 2.42.0 下，当地时间 19 日其 Gemini 周额度倒计时还显示约剩 1 天；20 日 23:30（UTC+3）左右并未重置为 100%，倒计时反而跳回 5 天 1 小时，周额度仍卡在 13%。其时 5 小时额度余 81%、4 小时 25 分后重置，用户请求核查并恢复周池。【值得关注】周限到期未重置反而推后、5 小时池仍余 81%，更像账户级计时或权益同步故障；保存两处倒计时截图并报工单，比继续消耗 5 小时余额更有用。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216387",
+    "publishedAt": "2026-12-20T20:42:34.126Z",
+    "summaryFull": "Google AI Developers Forum 12 月 21 日帖：一位 Google AI Pro 用户报称，在 Windows 10、Antigravity 2.42.0 下，当地时间 19 日其 Gemini 周额度倒计时还显示约剩 1 天；20 日 23:30（UTC+3）左右并未重置为 100%，倒计时反而跳回 5 天 1 小时，周额度仍卡在 13%。其时 5 小时额度余 81%、4 小时 25 分后重置，用户请求核查并恢复周池。【值得关注】周限到期未重置反而推后、5 小时池仍余 81%，更像账户级计时或权益同步故障；保存两处倒计时截图并报工单，比继续消耗 5 小时余额更有用。"
+  }
+]

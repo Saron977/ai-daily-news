@@ -1,0 +1,34 @@
+[
+  {
+    "title": "蚂蚁百灵开源 Ling-3.3-flash：560B/25B 激活、1M 上下文，Terminal-Bench 4.1 达 61.1%",
+    "summary": "12月26日，蚂蚁百灵发布并开源 Ling-3.3-flash：约560B总参数、25B激活，原生1M Token上下文，7∶1 KDA/CSA混合注意力。官方称Artificial Analysis智能指数从30升至41，Terminal-Bench 4.1完成率从35.4%升至61.1%，FrontierCode-AA从17.4%升至23.9%，单任务平均输出Token减少约27%。配套终端编码智能体Ling-Harness也已开源，可接入现有仓库与测试流程。【值得关注】MIT权重加开源Harness降低了长程编码Agent的试用门槛，但编程分数多为官方自报、FrontierCode-AA仅23.9%，落地前应用自有仓库复测。",
+    "sourceName": "蚂蚁百灵",
+    "sourceUrl": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+    "publishedAt": "2026-12-26T02:00:00.000Z",
+    "summaryFull": "12月26日，蚂蚁百灵发布并开源 Ling-3.3-flash：约560B总参数、25B激活，原生1M Token上下文，7∶1 KDA/CSA混合注意力。官方称Artificial Analysis智能指数从30升至41，Terminal-Bench 4.1完成率从35.4%升至61.1%，FrontierCode-AA从17.4%升至23.9%，单任务平均输出Token减少约27%。配套终端编码智能体Ling-Harness也已开源，可接入现有仓库与测试流程。【值得关注】MIT权重加开源Harness降低了长程编码Agent的试用门槛，但编程分数多为官方自报、FrontierCode-AA仅23.9%，落地前应用自有仓库复测。"
+  },
+  {
+    "title": "英伟达开源 nano-code2video：515 个智能体跑 33 小时花 4518.60 美元",
+    "summary": "12月26日，环球网报道英伟达研究团队开源 nano-code2video：智能体用代码在 Blender 搭建可编辑 3D 场景。演示中 515 个智能体连续运行 33 小时，消耗 62.8 亿词元、成本 4518.60 美元，底层调用 GPT-6.3 Astra。同步开源的 nano-skill 不同于 Nanolize 的事后精简，改为引导智能体从首行起写得简洁：团队称与 GPT-6.3 Astra 搭配时不降画质，词元费用降 69.3%、代码量减少 51%。【值得关注】4518.60 美元账单与 69.3% 降费对照说明，长程编码智能体的成本治理应从生成策略入手；但数据均为团队自报且仅一条 3D 演示，尚难外推到一般工程。",
+    "sourceName": "环球网",
+    "sourceUrl": "https://news.qq.com/rain/a/20261226A077EV00",
+    "publishedAt": "2026-12-26T02:24:00.000Z",
+    "summaryFull": "12月26日，环球网报道英伟达研究团队开源 nano-code2video：智能体用代码在 Blender 搭建可编辑 3D 场景。演示中 515 个智能体连续运行 33 小时，消耗 62.8 亿词元、成本 4518.60 美元，底层调用 GPT-6.3 Astra。同步开源的 nano-skill 不同于 Nanolize 的事后精简，改为引导智能体从首行起写得简洁：团队称与 GPT-6.3 Astra 搭配时不降画质，词元费用降 69.3%、代码量减少 51%。【值得关注】4518.60 美元账单与 69.3% 降费对照说明，长程编码智能体的成本治理应从生成策略入手；但数据均为团队自报且仅一条 3D 演示，尚难外推到一般工程。"
+  },
+  {
+    "title": "3DGameAgentBench：53 个通过最终测试的构建中 25 个破坏旧需求，占 47.2%",
+    "summary": "12月26日，DAMO开发者矩阵日报介绍 arXiv 预印本 3DGameAgentBench（12月24日提交）：让 25 种编码智能体配置经历 65 款浏览器 3D 游戏的 529 次多轮需求变更，评测 1,525 个构建。在通过全部最终轮测试的 53 个构建中，25 个（47.2%）至少失败了一项仍生效的早期需求；加入早期需求检查后，前两名排名互换。另在 19 次规则变更的 76 次运行中，72 次在新规则生效时即遵守并保持到交付。【值得关注】只看最后一轮测试会把近半带回归的版本放进生产，团队应把仍生效的需求做成可机读断言，并在合并前跑历史回归；但该文为预印本，65 款游戏与 25 种配置耦合，不能把失败直接归因于单一模型。",
+    "sourceName": "DAMO开发者矩阵",
+    "sourceUrl": "https://damodev.csdn.net/6b2f1c6ffab7a3703e0af99b.html",
+    "publishedAt": "2026-12-26T01:46:15.000Z",
+    "summaryFull": "12月26日，DAMO开发者矩阵日报介绍 arXiv 预印本 3DGameAgentBench（12月24日提交）：让 25 种编码智能体配置经历 65 款浏览器 3D 游戏的 529 次多轮需求变更，评测 1,525 个构建。在通过全部最终轮测试的 53 个构建中，25 个（47.2%）至少失败了一项仍生效的早期需求；加入早期需求检查后，前两名排名互换。另在 19 次规则变更的 76 次运行中，72 次在新规则生效时即遵守并保持到交付。【值得关注】只看最后一轮测试会把近半带回归的版本放进生产，团队应把仍生效的需求做成可机读断言，并在合并前跑历史回归；但该文为预印本，65 款游戏与 25 种配置耦合，不能把失败直接归因于单一模型。"
+  },
+  {
+    "title": "yetone 开源全端 Agent 客户端 Alma：MIT 协议，可跨设备接管 Claude Code 与 Codex 会话",
+    "summary": "12月26日，V2code 早报报道，独立开发者 yetone 将 Alma 全量开源：桌面端、iOS、Android 与服务端代码全部放出，采用 MIT 协议，定位 AI agent harness 与 herdr 的 GUI 客户端，覆盖 macOS、Windows、Linux 和手机。它把 Claude Code、Codex、pi 的会话以聊天列表呈现，可在电脑或手机接管同一会话；另带多模型商 agent、技能、MCP、内置浏览器与本地记忆。【值得关注】MIT 开源加全端接管让开发者不再困于单一终端或设备，也为多编码 agent 并行治理提供统一入口；但项目刚公开，移动端与中继服务稳定性仍待实测，第三方代码还须分别核对许可。",
+    "sourceName": "V2code",
+    "sourceUrl": "https://www.v2code.ai/post/daily-2026-12-26",
+    "publishedAt": "2026-12-26T00:00:00.000Z",
+    "summaryFull": "12月26日，V2code 早报报道，独立开发者 yetone 将 Alma 全量开源：桌面端、iOS、Android 与服务端代码全部放出，采用 MIT 协议，定位 AI agent harness 与 herdr 的 GUI 客户端，覆盖 macOS、Windows、Linux 和手机。它把 Claude Code、Codex、pi 的会话以聊天列表呈现，可在电脑或手机接管同一会话；另带多模型商 agent、技能、MCP、内置浏览器与本地记忆。【值得关注】MIT 开源加全端接管让开发者不再困于单一终端或设备，也为多编码 agent 并行治理提供统一入口；但项目刚公开，移动端与中继服务稳定性仍待实测，第三方代码还须分别核对许可。"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Anthropic 推出 Claude Ship：PR 自动修复与策略审批，企业可领 1 万美元额度",
+    "summary": "Anthropic 11 月 23 日推出 Claude Ship 测试版：由已 GA 的 Code Review 与两个新代理 PR Steward、Claude Approvals 组成，覆盖审查、修复与合并审批。PR Steward 修 CI 失败、冲突与评审反馈但不批准合并；Claude Approvals 按仓库策略文件判断谁还需审批。Claude Code 团队 6—9 月合并 PR 翻倍、回滚降超 40%。符合条件的企业可领至少 1 万美元额度（30 天内用，2027-01-15 前领取）。【值得关注】审批策略写成仓库文件、PR 自动审查修复，把合并门禁从人工经验变为可审计配置，企业宜先在低风险仓库灰度。",
+    "summaryFull": "Anthropic 11 月 23 日推出 Claude Ship 测试版：由已 GA 的 Code Review 与两个新代理 PR Steward、Claude Approvals 组成，覆盖审查、修复与合并审批。PR Steward 修 CI 失败、冲突与评审反馈但不批准合并；Claude Approvals 按仓库策略文件判断谁还需审批。Claude Code 团队 6—9 月合并 PR 翻倍、回滚降超 40%。符合条件的企业可领至少 1 万美元额度（30 天内用，2027-01-15 前领取）。【值得关注】审批策略写成仓库文件、PR 自动审查修复，把合并门禁从人工经验变为可审计配置，企业宜先在低风险仓库灰度。",
+    "sourceName": "Anthropic 官方博客",
+    "sourceUrl": "https://claude.com/resources/articles/introducing-claude-ship",
+    "publishedAt": "2026-11-23T00:00:00.000Z"
+  },
+  {
+    "title": "OpenCode 2.4 内置持久浏览器：导入登录态，支持 cron/MCP 事件自动化",
+    "summary": "OpenCode 11 月 23 日发布 2.4.0（同日 2.4.1 补修复）：新增内置桌面浏览器，可从 Chrome、Edge、Firefox、Safari 导入登录状态与浏览历史，会话链接以登录态打开、标签页重启后保留，代理能在同一 profile 里读取并驱动页面。同时加入 Automations：按一次性、间隔、cron 或 MCP 服务端事件触发 prompt、脚本或 shell 命令，可用 /automation 管理。【值得关注】浏览器与事件触发并入运行时后，开源编码代理开始替代自建的 cron 加 Playwright 胶水，外部事件可直接接入代理执行链。",
+    "summaryFull": "OpenCode 11 月 23 日发布 2.4.0（同日 2.4.1 补修复）：新增内置桌面浏览器，可从 Chrome、Edge、Firefox、Safari 导入登录状态与浏览历史，会话链接以登录态打开、标签页重启后保留，代理能在同一 profile 里读取并驱动页面。同时加入 Automations：按一次性、间隔、cron 或 MCP 服务端事件触发 prompt、脚本或 shell 命令，可用 /automation 管理。【值得关注】浏览器与事件触发并入运行时后，开源编码代理开始替代自建的 cron 加 Playwright 胶水，外部事件可直接接入代理执行链。",
+    "sourceName": "OpenCode 官方更新日志",
+    "sourceUrl": "https://opencode.ai/changelog",
+    "publishedAt": "2026-11-23T00:00:00.000Z"
+  },
+  {
+    "title": "智谱 GLM-5.4：28 层循环两轮，Coding Plan 额度提至 1.5 倍",
+    "summary": "智谱发布首代 Loop Transformer 旗舰 GLM-5.4：对 GLM-5 基座 28 层做两轮循环，不增参数而加深推理；30B 同参数对比中训练计算量仅增约 10%，数学、长上下文与代码提升最大，平均输出长度降 10%–14%。即日起向 GLM Coding Plan 全量用户开放，V2、V3 与团队版额度提至 1.5 倍；API 待安全评估后开放，权重计划开源。【值得关注】用循环层换推理深度而非堆参数，若代码任务兑现，等于给 30B 级模型一条低成本升级路径，值得先用内部任务复测再换基座。",
+    "summaryFull": "智谱发布首代 Loop Transformer 旗舰 GLM-5.4：对 GLM-5 基座 28 层做两轮循环，不增参数而加深推理；30B 同参数对比中训练计算量仅增约 10%，数学、长上下文与代码提升最大，平均输出长度降 10%–14%。即日起向 GLM Coding Plan 全量用户开放，V2、V3 与团队版额度提至 1.5 倍；API 待安全评估后开放，权重计划开源。【值得关注】用循环层换推理深度而非堆参数，若代码任务兑现，等于给 30B 级模型一条低成本升级路径，值得先用内部任务复测再换基座。",
+    "sourceName": "腾讯研究院",
+    "sourceUrl": "https://www.sohu.com/a/1105436999_455313",
+    "publishedAt": "2026-11-23T17:29:00.000Z"
+  },
+  {
+    "title": "纳德拉：传统 IDE 重要性半年内明显下降，VS Code 转向智能体控制中心",
+    "summary": "11 月 23 日 CNMO 报道，微软 CEO 纳德拉在《The Pragmatic Engineer》播客中称，随着 Claude Code 等工具普及，命令行成为 AI 编程智能体的重要入口，传统 IDE 的核心地位过去约半年明显下降，工作重心从逐行写代码转向需求描述、任务分配与结果验证。他承认 Anthropic 的产品创新让微软有些措手不及，微软正把 VS Code 调整为 AI 智能体的管理与控制中心；但他认为 IDE 不会消失，未来更侧重需求规格输入、任务规划与 AI 生成代码的验证。【值得关注】终端代理入口挤压 IDE 定位，团队的工作流与许可证应按命令行代理加控制台重新分配，而非继续围绕编辑器插件加投入。",
+    "summaryFull": "11 月 23 日 CNMO 报道，微软 CEO 纳德拉在《The Pragmatic Engineer》播客中称，随着 Claude Code 等工具普及，命令行成为 AI 编程智能体的重要入口，传统 IDE 的核心地位过去约半年明显下降，工作重心从逐行写代码转向需求描述、任务分配与结果验证。他承认 Anthropic 的产品创新让微软有些措手不及，微软正把 VS Code 调整为 AI 智能体的管理与控制中心；但他认为 IDE 不会消失，未来更侧重需求规格输入、任务规划与 AI 生成代码的验证。【值得关注】终端代理入口挤压 IDE 定位，团队的工作流与许可证应按命令行代理加控制台重新分配，而非继续围绕编辑器插件加投入。",
+    "sourceName": "CNMO科技",
+    "sourceUrl": "https://www.163.com/dy/article/LCEBN9SF051191D6.html",
+    "publishedAt": "2026-11-23T08:11:07.000Z"
+  }
+]

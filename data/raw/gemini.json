@@ -1,0 +1,26 @@
+[
+  {
+    "title": "谷歌应用17.88曝光Gemini Live前台操控：语音代点安卓应用",
+    "summary": "IT时代网12月31日消息，Android Authority拆解安卓版Google应用17.88版本发现，Gemini Live可能很快支持在实时对话中直接操控用户屏幕上的安卓应用，用语音取代点击和滑动。聊天输入栏Gemini Live快捷方式旁新增光标形按钮，长按提示“Start Real Time Computer Use”，但目前点击无反应；代码中还含前台屏幕共享与控制、应用启动白名单等引用。Gemini现有屏幕自动化在独立虚拟手机环境运行，新线索指向与用户同屏协作操作，功能尚未上线，支持范围未定。【值得关注】若落地，Gemini将从后台代跑任务走向同屏协作，但实时纠错、暂停与确认机制将决定它能否被放心交出前台控制权。",
+    "summaryFull": "IT时代网12月31日消息，Android Authority拆解安卓版Google应用17.88版本发现，Gemini Live可能很快支持在实时对话中直接操控用户屏幕上的安卓应用，用语音取代点击和滑动。聊天输入栏Gemini Live快捷方式旁新增光标形按钮，长按提示“Start Real Time Computer Use”，但目前点击无反应；代码中还含前台屏幕共享与控制、应用启动白名单等引用。Gemini现有屏幕自动化在独立虚拟手机环境运行，新线索指向与用户同屏协作操作，功能尚未上线，支持范围未定。【值得关注】若落地，Gemini将从后台代跑任务走向同屏协作，但实时纠错、暂停与确认机制将决定它能否被放心交出前台控制权。",
+    "sourceName": "IT时代网",
+    "sourceUrl": "https://www.itsdw.cn/news/66780.html",
+    "publishedAt": "2026-12-30T22:25:42.000Z"
+  },
+  {
+    "title": "谷歌Google Ads帮助中心新增文档：Gemini可连接账户查广告与管理系列",
+    "summary": "Search Engine Roundtable 12月30日报道，谷歌上周在Google Ads帮助中心新增文档，介绍Gemini中的Google Ads连接应用。用户需将Google Ads账户与Gemini所用的Google账户关联，并在提示中提及Google Ads或@Google Ads；经明确授权后，可用自然语言查询广告系列状态、复盘表现、获取账户建议，并可在对话中管理广告系列。连接为可选项；Gemini帮助中心对应文档至少自10月初已存在，Google Ads是较早接入Gemini的连接应用之一。【值得关注】广告投放数据与操作进入Gemini对话后，账户授权范围与变更确认将成为企业放开使用的关键前提。",
+    "summaryFull": "Search Engine Roundtable 12月30日报道，谷歌上周在Google Ads帮助中心新增文档，介绍Gemini中的Google Ads连接应用。用户需将Google Ads账户与Gemini所用的Google账户关联，并在提示中提及Google Ads或@Google Ads；经明确授权后，可用自然语言查询广告系列状态、复盘表现、获取账户建议，并可在对话中管理广告系列。连接为可选项；Gemini帮助中心对应文档至少自10月初已存在，Google Ads是较早接入Gemini的连接应用之一。【值得关注】广告投放数据与操作进入Gemini对话后，账户授权范围与变更确认将成为企业放开使用的关键前提。",
+    "sourceName": "Search Engine Roundtable",
+    "sourceUrl": "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html",
+    "publishedAt": "2026-12-30T12:41:00.000Z"
+  },
+  {
+    "title": "谷歌砍掉Pixel 10/11“拍照教练”：用Gemini给构图建议，2027年1月31日停服",
+    "summary": "IT之家12月30日报道，谷歌表示Pixel 10和Pixel 11系列手机的“拍照教练”（Camera Coach）功能即将移除，自2027年1月31日起停止服务。该功能最初随Pixel 10系列推出，后扩展至Pixel 11系列；用户在相机应用开启后，系统会借助Gemini AI扫描取景框，就构图调整、更改拍摄模式和更改光源等给出建议。谷歌向9to5Google表示，移除原因是该功能使用率较低，未来将把精力集中在其他Pixel相机功能上。【值得关注】这是Gemini赋能硬件功能后被用户实际使用率淘汰的罕见案例，也提示相机AI卖点能否成立取决于是否融入默认拍摄流程。",
+    "summaryFull": "IT之家12月30日报道，谷歌表示Pixel 10和Pixel 11系列手机的“拍照教练”（Camera Coach）功能即将移除，自2027年1月31日起停止服务。该功能最初随Pixel 10系列推出，后扩展至Pixel 11系列；用户在相机应用开启后，系统会借助Gemini AI扫描取景框，就构图调整、更改拍摄模式和更改光源等给出建议。谷歌向9to5Google表示，移除原因是该功能使用率较低，未来将把精力集中在其他Pixel相机功能上。【值得关注】这是Gemini赋能硬件功能后被用户实际使用率淘汰的罕见案例，也提示相机AI卖点能否成立取决于是否融入默认拍摄流程。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.ithome.com/1/049/679.htm",
+    "publishedAt": "2026-12-30T05:59:09.000Z"
+  }
+]

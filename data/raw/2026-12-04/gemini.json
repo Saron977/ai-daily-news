@@ -1,0 +1,34 @@
+[
+  {
+    "title": "谷歌发布 Gemini 4 Live 两款实时音频模型：首字延迟 0.39 秒、支持 70 多种语言",
+    "summary": "12 月 3 日 cnBeta 报道，谷歌 12 月 2 日推出 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时音频模型：前者首字延迟从 1 秒多降到 0.39 秒、响应快 3 倍以上，并新增高思考档位和开发者“主动视频”能力，可实时分析摄像头与屏幕画面并主动开口；后者支持 70 多种语言实时互译，启动等待从 3 秒以上缩短到 2 秒内。开发者可在 AI Studio 与 Live API 配置 2000 多种音色，Gemini App、Google 翻译等同步上线，配套智能眼镜 12 月 10 日开售。【值得关注】谷歌把实时语音做成多模态入口，竞争焦点正从跑分转向端到端延迟与硬件形态。",
+    "sourceName": "cnBeta.COM",
+    "sourceUrl": "https://www.163.com/dy/article/LD6Q53M50511BLFD.html",
+    "publishedAt": "2026-12-02T20:05:06.000Z",
+    "summaryFull": "12 月 3 日 cnBeta 报道，谷歌 12 月 2 日推出 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时音频模型：前者首字延迟从 1 秒多降到 0.39 秒、响应快 3 倍以上，并新增高思考档位和开发者“主动视频”能力，可实时分析摄像头与屏幕画面并主动开口；后者支持 70 多种语言实时互译，启动等待从 3 秒以上缩短到 2 秒内。开发者可在 AI Studio 与 Live API 配置 2000 多种音色，Gemini App、Google 翻译等同步上线，配套智能眼镜 12 月 10 日开售。【值得关注】谷歌把实时语音做成多模态入口，竞争焦点正从跑分转向端到端延迟与硬件形态。"
+  },
+  {
+    "title": "九款模型实测修真实 Bug：Gemini 4 Neon 15 次试验通过 10 次居首",
+    "summary": "12 月 4 日 Dataconomy 报道，一项覆盖九款前沿模型的软件调试评测把 5 个真实修 Bug 任务各跑 3 次，代码库是未公开的内部项目：谷歌 Gemini 4 Neon 以 15 次试验通过 10 次居首，也是唯一在三个回合里都解出“两个互不相关 Bug”任务的模型，Claude Opus 5.5 只成功一次、其余模型零通过；它 5 次失败均发生在用满 70 次工具调用上限之后。亚马逊 Ergo 1.0 以每次成功修复更低成本追平阿里 Qwen 3.8 Max Prime，所有试验都没触及输出 token 上限。【值得关注】真实代码库上的长程工具调用仍是短板，领先更多来自用满预算也不放弃的稳定性，而不是单次正确率。",
+    "sourceName": "Dataconomy",
+    "sourceUrl": "https://dataconomy.com/2026/12/04/gemini-4-neon-leads-ai-debugging-test-as-all-models-miss/",
+    "publishedAt": "2026-12-04T13:42:00.000Z",
+    "summaryFull": "12 月 4 日 Dataconomy 报道，一项覆盖九款前沿模型的软件调试评测把 5 个真实修 Bug 任务各跑 3 次，代码库是未公开的内部项目：谷歌 Gemini 4 Neon 以 15 次试验通过 10 次居首，也是唯一在三个回合里都解出“两个互不相关 Bug”任务的模型，Claude Opus 5.5 只成功一次、其余模型零通过；它 5 次失败均发生在用满 70 次工具调用上限之后。亚马逊 Ergo 1.0 以每次成功修复更低成本追平阿里 Qwen 3.8 Max Prime，所有试验都没触及输出 token 上限。【值得关注】真实代码库上的长程工具调用仍是短板，领先更多来自用满预算也不放弃的稳定性，而不是单次正确率。"
+  },
+  {
+    "title": "Tech Mahindra 扩大与谷歌云合作：5 万名员工部署 Gemini Enterprise",
+    "summary": "12 月 3 日 Tech Mahindra 与谷歌云宣布扩大战略合作，前者将在工程、企业职能与运营部门为 5 万名员工部署 Gemini Enterprise，以“Client Zero”方式先在内部跑通智能体：优先落地服务台与员工自助、语音助手、订单到现金自动化，再把经验复用到现场协助、订单管理等客户项目，浦那与海得拉巴的谷歌云体验中心承接联合验证。谷歌云 CEO Thomas Kurian 称这能让企业客户更放心地采用智能体 AI，其内部技能计划已发放超 1.25 万个技能徽章。【值得关注】AI 服务商把自家 5 万人当试验场，说明企业级 AI 的瓶颈已从模型能力转向治理、集成与可复制交付。",
+    "sourceName": "Tech Mahindra",
+    "sourceUrl": "https://www.techmahindra.com/insights/press-releases/techm-and-google-cloud-expand-strategic-partnership/",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "summaryFull": "12 月 3 日 Tech Mahindra 与谷歌云宣布扩大战略合作，前者将在工程、企业职能与运营部门为 5 万名员工部署 Gemini Enterprise，以“Client Zero”方式先在内部跑通智能体：优先落地服务台与员工自助、语音助手、订单到现金自动化，再把经验复用到现场协助、订单管理等客户项目，浦那与海得拉巴的谷歌云体验中心承接联合验证。谷歌云 CEO Thomas Kurian 称这能让企业客户更放心地采用智能体 AI，其内部技能计划已发放超 1.25 万个技能徽章。【值得关注】AI 服务商把自家 5 万人当试验场，说明企业级 AI 的瓶颈已从模型能力转向治理、集成与可复制交付。"
+  },
+  {
+    "title": "Epic CEO 斯威尼称 Gemini Neon“极其聪明”，谷歌称其累计调用超 100 万亿 token",
+    "summary": "12 月 5 日 cnBeta 报道，Epic Games 创始人兼 CEO 蒂姆·斯威尼在 X 上称赞谷歌 Gemini Neon“极其聪明”：他当时在研究把非良基集合论与编程语言类型系统联系起来的数学构造，请模型“退后一步”给出其他路径，模型返回一张对比受保护递归、三范畴、拓扑斯等四种数学框架的结构化表格，他自认要努力才跟得上。评论两极，有人质疑“智能”用词，也有人追问生产级代码表现。谷歌此前披露，Gemini Neon 自 11 月中旬发布以来累计 API 调用量已突破 100 万亿 token。【值得关注】顶级工程师用模型做前沿数学探索并公开背书，比跑分更能说明推理能力的真实渗透，但个体体验不等于可复现的基准。",
+    "sourceName": "cnBeta.COM",
+    "sourceUrl": "https://www.163.com/dy/article/LDDPBTGQ0511BLFD.html",
+    "publishedAt": "2026-12-05T13:06:02.000Z",
+    "summaryFull": "12 月 5 日 cnBeta 报道，Epic Games 创始人兼 CEO 蒂姆·斯威尼在 X 上称赞谷歌 Gemini Neon“极其聪明”：他当时在研究把非良基集合论与编程语言类型系统联系起来的数学构造，请模型“退后一步”给出其他路径，模型返回一张对比受保护递归、三范畴、拓扑斯等四种数学框架的结构化表格，他自认要努力才跟得上。评论两极，有人质疑“智能”用词，也有人追问生产级代码表现。谷歌此前披露，Gemini Neon 自 11 月中旬发布以来累计 API 调用量已突破 100 万亿 token。【值得关注】顶级工程师用模型做前沿数学探索并公开背书，比跑分更能说明推理能力的真实渗透，但个体体验不等于可复现的基准。"
+  }
+]

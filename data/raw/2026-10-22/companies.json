@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 最快本周五公开提交 S-1：6 月已秘密递表，冲刺 11 月上市",
+      "summary": "据财联社援引知情人士，Anthropic 最快本周五（10 月 23 日）公开提交 S-1 招股书，冲刺 11 月上市。公司 6 月已向 SEC 秘密递表，按规则须在路演前 15 个自然日公开材料。届时普通投资者将首次看到其财务与风险：上半年营收 163 亿美元、净亏损超 800 亿美元（720 亿为会计计提），三季度营收 168 亿美元并实现调整后盈利；华尔街原预期募资至多 1000 亿美元、估值 2 万亿，部分投资者已下调至 1.5 万亿区间。【值得关注】S-1 公开意味着“史上最大 IPO”进入不可逆阶段，其算力承诺与客户集中度将同时为 Anthropic 和 AI 基建链定价，而 IPO 市场转冷让 11 月窗口仍存变数。",
+      "summaryFull": "据财联社援引知情人士，Anthropic 最快本周五（10 月 23 日）公开提交 S-1 招股书，冲刺 11 月上市。公司 6 月已向 SEC 秘密递表，按规则须在路演前 15 个自然日公开材料。届时普通投资者将首次看到其财务与风险：上半年营收 163 亿美元、净亏损超 800 亿美元（720 亿为会计计提），三季度营收 168 亿美元并实现调整后盈利；华尔街原预期募资至多 1000 亿美元、估值 2 万亿，部分投资者已下调至 1.5 万亿区间。【值得关注】S-1 公开意味着“史上最大 IPO”进入不可逆阶段，其算力承诺与客户集中度将同时为 Anthropic 和 AI 基建链定价，而 IPO 市场转冷让 11 月窗口仍存变数。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2511666",
+      "publishedAt": "2026-10-22T00:05:00.000Z"
+    },
+    {
+      "title": "Claude Duet 预览版发布：主动推送待办，付款、签约前须用户批准",
+      "summary": "Anthropic 10 月 21 日推出 Claude Duet 研究预览版，定位面向专业人士与小企业主的“主动型”智能体，由 Opus 5.5 驱动，有 iOS/Android App 与网页版，Pro/Max 用户可申请候补（限美国）。它继承 Claude 的记忆、技能与已连接应用，自带虚拟机与浏览器，可在用户离开后继续执行；发消息、付款、签约、删数据前须用户确认。官方称新增专用分类器与安全提示，拒答信用卡号、政府证件等最敏感信息，并已做红队与外部渗透测试。【值得关注】Duet 直接对打 OpenAI Dots 与 Meta Muse，标志 Anthropic 从对话助手转向常驻代理，其审批式权限设计或成企业采购智能体的参照。",
+      "summaryFull": "Anthropic 10 月 21 日推出 Claude Duet 研究预览版，定位面向专业人士与小企业主的“主动型”智能体，由 Opus 5.5 驱动，有 iOS/Android App 与网页版，Pro/Max 用户可申请候补（限美国）。它继承 Claude 的记忆、技能与已连接应用，自带虚拟机与浏览器，可在用户离开后继续执行；发消息、付款、签约、删数据前须用户确认。官方称新增专用分类器与安全提示，拒答信用卡号、政府证件等最敏感信息，并已做红队与外部渗透测试。【值得关注】Duet 直接对打 OpenAI Dots 与 Meta Muse，标志 Anthropic 从对话助手转向常驻代理，其审批式权限设计或成企业采购智能体的参照。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1015843/anthropic-claude-duet-ai-agent",
+      "publishedAt": "2026-10-21T19:53:20.000Z"
+    },
+    {
+      "title": "Amodei 列九项安全决策：Mythos 雪藏四个月，承认部分回应欠妥",
+      "summary": "10 月 21 日，Dario Amodei 在 X 上回应 Encode AI 战略主管 Nathan Calvin 的批评，列出九项“为安全牺牲商业利益”的决策：Mythos 级模型 2 月已就绪，直到 6 月网络防护到位才开放，此前仅限网络防御伙伴使用，他称“可能牺牲了数月的模型领先”；其余包括生物安全护栏、支持加州 SB 53、主张政府有权阻止模型发布、对华芯片出口管制等，最后一项是注入 5% 股份的公益基金。他承认对部分批评“本可以处理得更好”，该帖浏览量超 80 万。【值得关注】在 S-1 将公开的节点，这篇长文是 Anthropic 对“安全换增长”质疑的正式答辩，也为 IPO 叙事加固“负责任前沿”标签。",
+      "summaryFull": "10 月 21 日，Dario Amodei 在 X 上回应 Encode AI 战略主管 Nathan Calvin 的批评，列出九项“为安全牺牲商业利益”的决策：Mythos 级模型 2 月已就绪，直到 6 月网络防护到位才开放，此前仅限网络防御伙伴使用，他称“可能牺牲了数月的模型领先”；其余包括生物安全护栏、支持加州 SB 53、主张政府有权阻止模型发布、对华芯片出口管制等，最后一项是注入 5% 股份的公益基金。他承认对部分批评“本可以处理得更好”，该帖浏览量超 80 万。【值得关注】在 S-1 将公开的节点，这篇长文是 Anthropic 对“安全换增长”质疑的正式答辩，也为 IPO 叙事加固“负责任前沿”标签。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/dario-amodei-anthropic-race-to-the-top-nine-safety-decisions",
+      "publishedAt": "2026-10-21T13:30:43.000Z"
+    },
+    {
+      "title": "17 位前美国国家安全官员联署，促 D.C. 巡回法院重审 Anthropic 诉国防部案",
+      "summary": "据 DefenseScoop，17 位跨党派前国家安全高官（含前国家情报总监 Haines、前国安顾问 Rice 与 Sullivan）10 月 20 日提交 26 页意见书，要求 D.C. 巡回上诉法院全院重审 Anthropic 诉国防部案，警告若维持原判“将威胁所有国防承包商”。该院上月以 2 比 1 支持五角大楼，且对供应链风险认定有专属管辖权。事件源于 2 月国防部长 Hegseth 以“国家安全供应链风险”定性 Anthropic，因其拒绝让模型用于“一切合法用途”，涉及大规模监控与自主武器。【值得关注】这是双方僵局的最新升级，判决将界定国防部能否用供应链标签排除本土 AI 供应商，影响远超一家公司。",
+      "summaryFull": "据 DefenseScoop，17 位跨党派前国家安全高官（含前国家情报总监 Haines、前国安顾问 Rice 与 Sullivan）10 月 20 日提交 26 页意见书，要求 D.C. 巡回上诉法院全院重审 Anthropic 诉国防部案，警告若维持原判“将威胁所有国防承包商”。该院上月以 2 比 1 支持五角大楼，且对供应链风险认定有专属管辖权。事件源于 2 月国防部长 Hegseth 以“国家安全供应链风险”定性 Anthropic，因其拒绝让模型用于“一切合法用途”，涉及大规模监控与自主武器。【值得关注】这是双方僵局的最新升级，判决将界定国防部能否用供应链标签排除本土 AI 供应商，影响远超一家公司。",
+      "sourceName": "DefenseScoop",
+      "sourceUrl": "https://defensescoop.com/2026/10/21/dc-circuit-decision-anthropic-pentagon-fight/",
+      "publishedAt": "2026-10-21T22:17:26.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 前沿模型与 Codex 上架谷歌云：GPT-6 三款私有预览，微软仍是主云",
+      "summary": "OpenAI 与谷歌云 10 月 21 日宣布合作，把前沿模型与 Codex 接入 Google Cloud 的 Model Garden。据 TNW 报道，GPT-6 Astra、GPT-6.1 Sol、GPT-6 Luna 已进入私有预览，数周内全面可用；企业可在 Google Cloud Marketplace 采购并用 GCP 消费承诺抵扣。OpenAI 强调微软仍是主要云伙伴。【值得关注】这使 OpenAI 完成 AWS、Azure、Google Cloud 三云分发，模型与单一云的绑定进一步松动；对谷歌云而言，把最大对手的旗舰模型摆上自家货架，是用「同柜竞争」把企业客户留在自己的计费与治理体系内。",
+      "summaryFull": "OpenAI 与谷歌云 10 月 21 日宣布合作，把前沿模型与 Codex 接入 Google Cloud 的 Model Garden。据 TNW 报道，GPT-6 Astra、GPT-6.1 Sol、GPT-6 Luna 已进入私有预览，数周内全面可用；企业可在 Google Cloud Marketplace 采购并用 GCP 消费承诺抵扣。OpenAI 强调微软仍是主要云伙伴。【值得关注】这使 OpenAI 完成 AWS、Azure、Google Cloud 三云分发，模型与单一云的绑定进一步松动；对谷歌云而言，把最大对手的旗舰模型摆上自家货架，是用「同柜竞争」把企业客户留在自己的计费与治理体系内。",
+      "sourceName": "The Next Web",
+      "sourceUrl": "https://thenextweb.com/news/openai-models-codex-google-cloud",
+      "publishedAt": "2026-10-21T14:19:34.000Z"
+    },
+    {
+      "title": "ChatGPT 广告新增 26 国：累计广告主破 10 万，活跃约 6 万",
+      "summary": "OpenAI 10 月 21 日宣布 ChatGPT 广告进入 26 个新国家，其中 14 个在拉美；累计已有逾 10 万名广告主投放。但 AdExchanger 引 The Information 与 New Street 数据称，截至 10 月初活跃广告主约 6 万，不少尝鲜者并未续投。OpenAI 称正同步建设效果测量；公司此前宣布广告年化收入达 10 亿美元，低于公司最初预期的今年 24 亿美元。【值得关注】26 国扩张与「10 万累计、6 万活跃」的落差同时出现，说明 ChatGPT 广告已过尝鲜期、进入留存与测量的硬仗；能否证明效果又不损伤回答可信度，决定这条收入线能否从「扩覆盖」转为「可持续增长」。",
+      "summaryFull": "OpenAI 10 月 21 日宣布 ChatGPT 广告进入 26 个新国家，其中 14 个在拉美；累计已有逾 10 万名广告主投放。但 AdExchanger 引 The Information 与 New Street 数据称，截至 10 月初活跃广告主约 6 万，不少尝鲜者并未续投。OpenAI 称正同步建设效果测量；公司此前宣布广告年化收入达 10 亿美元，低于公司最初预期的今年 24 亿美元。【值得关注】26 国扩张与「10 万累计、6 万活跃」的落差同时出现，说明 ChatGPT 广告已过尝鲜期、进入留存与测量的硬仗；能否证明效果又不损伤回答可信度，决定这条收入线能否从「扩覆盖」转为「可持续增长」。",
+      "sourceName": "AdExchanger",
+      "sourceUrl": "https://www.adexchanger.com/marketers/chatgpt-ads-is-expanding-to-new-markets-and-exploring-new-ad-formats/",
+      "publishedAt": "2026-10-21T13:00:19.000Z"
+    },
+    {
+      "title": "OpenAI 称模型发现潜伏 14 年的 PHP 漏洞：原定 10-22 披露，维基百科一度宕机",
+      "summary": "OpenAI 10 月 21 日称，其模型帮助发现 PHP 核心引擎严重漏洞 PHP2Shell。据 Mashable 报道，Calif 8 月用 GPT-5.6 Sol 找到其中一处，OpenAI 团队 9 月独立找到更完整版本，Wiz 也独立报告两处；PHP 维护者主导修复。Brockman 称漏洞已潜伏 14 年，联盟原定 10 月 22 日披露，因细节提前泄露，PHP 提前一天发布补丁；维基百科周三一度宕机，Wikimedia 确认相关。【值得关注】这是「AI 先于攻击者发现互联网级漏洞」最具体的一次实战，但披露窗口因泄露被迫提前，防御方、云厂商与政府的协同速度正取代漏洞本身，成为新的安全边界。",
+      "summaryFull": "OpenAI 10 月 21 日称，其模型帮助发现 PHP 核心引擎严重漏洞 PHP2Shell。据 Mashable 报道，Calif 8 月用 GPT-5.6 Sol 找到其中一处，OpenAI 团队 9 月独立找到更完整版本，Wiz 也独立报告两处；PHP 维护者主导修复。Brockman 称漏洞已潜伏 14 年，联盟原定 10 月 22 日披露，因细节提前泄露，PHP 提前一天发布补丁；维基百科周三一度宕机，Wikimedia 确认相关。【值得关注】这是「AI 先于攻击者发现互联网级漏洞」最具体的一次实战，但披露窗口因泄露被迫提前，防御方、云厂商与政府的协同速度正取代漏洞本身，成为新的安全边界。",
+      "sourceName": "Mashable",
+      "sourceUrl": "https://mashable.com/tech/openai-takes-credit-for-finding-php-flaws",
+      "publishedAt": "2026-10-21T18:26:38.000Z"
+    },
+    {
+      "title": "奥特曼全员大会谈超级智能三种终局：偏好 IAEA 式监管，称赢家通吃「很糟糕」",
+      "summary": "澎湃新闻 10 月 21 日援引 The Information 报道，奥特曼在 OpenAI 全员大会上提出超级智能的三种终局：一是建立类似 IAEA 的全球监管机构，对达到能力或算力门槛的公司实施检查、审计、安全测试与部署限制；二是「Demis 方案」，主要实验室合并或通过同一国际组织共同研发前沿模型；三是「Eliezer 方案」，首个实现超级智能者凭压倒性优势「熔掉其他所有人的 GPU」。奥特曼明确偏好第一种，称第三种「很糟糕」。【值得关注】把三种终局摆到全员面前，说明 OpenAI 已在为「超级智能先于监管到来」准备叙事；但三种路径都把决定权交给少数实验室或国家，真正分歧仍在谁来定门槛、谁来执行审计。",
+      "summaryFull": "澎湃新闻 10 月 21 日援引 The Information 报道，奥特曼在 OpenAI 全员大会上提出超级智能的三种终局：一是建立类似 IAEA 的全球监管机构，对达到能力或算力门槛的公司实施检查、审计、安全测试与部署限制；二是「Demis 方案」，主要实验室合并或通过同一国际组织共同研发前沿模型；三是「Eliezer 方案」，首个实现超级智能者凭压倒性优势「熔掉其他所有人的 GPU」。奥特曼明确偏好第一种，称第三种「很糟糕」。【值得关注】把三种终局摆到全员面前，说明 OpenAI 已在为「超级智能先于监管到来」准备叙事；但三种路径都把决定权交给少数实验室或国家，真正分歧仍在谁来定门槛、谁来执行审计。",
+      "sourceName": "澎湃新闻",
+      "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34297770",
+      "publishedAt": "2026-10-21T03:44:06.603Z"
+    }
+  ]
+}

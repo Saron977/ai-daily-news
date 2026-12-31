@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/10 Ultra 订阅可在第三方编码 Agent 用 Gemini 4：获独立月度额度，不占 Antigravity 限额",
+    "summary": "Google 官方博客 12 月 10 日宣布 30 天试点：Google AI Ultra 订阅者可在 Amp、Hermes Agent、omp、OpenClaw、OpenCode、Pi 等第三方编码 Agent 内直接用 Gemini 4 模型，并获独立月度额度，不占用 Antigravity 用量限额，试点至 2027 年 1 月 9 日。仅限个人 Ultra 与家庭组管理员，共享家人、Pro/Plus、Workspace 不适用，商用代码需付费 API key。【值得关注】这是 Google 首次把订阅额度延伸到第三方 harness，用独立配额换生态入口；对被 Antigravity 限额困扰的用户是净增量。",
+    "sourceName": "Google 官方博客",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+    "publishedAt": "2026-12-09T22:30:19.000Z",
+    "summaryFull": "Google 官方博客 12 月 10 日宣布 30 天试点：Google AI Ultra 订阅者可在 Amp、Hermes Agent、omp、OpenClaw、OpenCode、Pi 等第三方编码 Agent 内直接用 Gemini 4 模型，并获独立月度额度，不占用 Antigravity 用量限额，试点至 2027 年 1 月 9 日。仅限个人 Ultra 与家庭组管理员，共享家人、Pro/Plus、Workspace 不适用，商用代码需付费 API key。【值得关注】这是 Google 首次把订阅额度延伸到第三方 harness，用独立配额换生态入口；对被 Antigravity 限额困扰的用户是净增量。"
+  },
+  {
+    "title": "12/09 全局重置三天后周倒计时仍剩 6 天 23 小时：周额度或从首次消耗才起算",
+    "summary": "Google AI Developers Forum 12 月 9 日帖：一名用户称 12 月 6 日官方全局重置 Gemini 额度后完全没有使用 Antigravity，12 月 9 日恢复使用却发现下一次周重置仍显示 6 天 23 小时。他据此推测周额度倒计时不是从重置时刻起算，而是在用户重置后首次消耗 token 时才启动，因此担心常规周重置也会如此，认为应按上一次重置时刻计时才公平。【值得关注】若周窗口确实以首次调用为锚点，重置和补偿对「先不用的人」就只是纸面权益，实际可用周期会比官方节奏短一截，也让补偿难以核对。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/again-on-quota-reset/211461",
+    "publishedAt": "2026-12-09T10:08:21.394Z",
+    "summaryFull": "Google AI Developers Forum 12 月 9 日帖：一名用户称 12 月 6 日官方全局重置 Gemini 额度后完全没有使用 Antigravity，12 月 9 日恢复使用却发现下一次周重置仍显示 6 天 23 小时。他据此推测周额度倒计时不是从重置时刻起算，而是在用户重置后首次消耗 token 时才启动，因此担心常规周重置也会如此，认为应按上一次重置时刻计时才公平。【值得关注】若周窗口确实以首次调用为锚点，重置和补偿对「先不用的人」就只是纸面权益，实际可用周期会比官方节奏短一截，也让补偿难以核对。"
+  },
+  {
+    "title": "12/09 Pro 周额度实测回升至约 110 美元：高于 12/03 的约 61 美元，接近重置前水平",
+    "summary": "Google AI Developers Forum 12 月 9 日更新：此前测算 Antigravity 周额度缩水约四成的发帖人用同一方法复测，Google AI Pro 周额度已回到约 110 美元 API 等值，接近 12 月 1 日重置前约 105 美元，明显高于 12 月 3 日的约 61 美元。约 56 小时内本地工具 Magpie 记录 gemini-4-neon 消耗 24.18 美元，面板显示周额度用掉 22%，缓存命中率约 95%。发帖人强调仅为单个账号数据，测量窗口横跨应用更新，无法确定原因。【值得关注】这是近期少见的额度回升实测，若属官方静默修复，则缩水至少部分可逆；但样本单一，不宜当作全量恢复。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/did-antigravity-pro-weekly-quota-shrink-40-after-the-dec-1-reset/209085/23",
+    "publishedAt": "2026-12-09T01:31:46.222Z",
+    "summaryFull": "Google AI Developers Forum 12 月 9 日更新：此前测算 Antigravity 周额度缩水约四成的发帖人用同一方法复测，Google AI Pro 周额度已回到约 110 美元 API 等值，接近 12 月 1 日重置前约 105 美元，明显高于 12 月 3 日的约 61 美元。约 56 小时内本地工具 Magpie 记录 gemini-4-neon 消耗 24.18 美元，面板显示周额度用掉 22%，缓存命中率约 95%。发帖人强调仅为单个账号数据，测量窗口横跨应用更新，无法确定原因。【值得关注】这是近期少见的额度回升实测，若属官方静默修复，则缩水至少部分可逆；但样本单一，不宜当作全量恢复。"
+  },
+  {
+    "title": "12/09 意媒梳理 Ultra 额度缩水：20x 周额度降约四成，5 小时硬顶被指改为负载均衡",
+    "summary": "意大利媒体 TuttoAndroid 12 月 9 日报道：12 月 1 日重置后付费 Google AI Ultra 用户反映周额度提前耗尽，一名用户换算显示 Ultra 20x 从每周约 2200 API 等值单位降至约 1300（近四成），Ultra 5x 仅约 325 单位；报道称 5 小时限额从硬性上限变成集群负载分配，有 Antigravity 用户晒出 5 小时额度 9 分钟归零。Gemini 3.8 Flash 与 Argon 下线、Carbon 优惠价到期也抬高单位消耗，Google 未作回应。【值得关注】把 5 小时窗口从刹车片改成调度阀，意味着突发任务能更快吃掉周额度，这比单纯降额更难靠调整使用节奏自救。",
+    "sourceName": "TuttoAndroid",
+    "sourceUrl": "https://www.tuttoandroid.net/news/2026/12/09/gemini-ai-ultra-quote-esaurite-google-limiti-1187136/",
+    "publishedAt": "2026-12-09T11:39:00.000Z",
+    "summaryFull": "意大利媒体 TuttoAndroid 12 月 9 日报道：12 月 1 日重置后付费 Google AI Ultra 用户反映周额度提前耗尽，一名用户换算显示 Ultra 20x 从每周约 2200 API 等值单位降至约 1300（近四成），Ultra 5x 仅约 325 单位；报道称 5 小时限额从硬性上限变成集群负载分配，有 Antigravity 用户晒出 5 小时额度 9 分钟归零。Gemini 3.8 Flash 与 Argon 下线、Carbon 优惠价到期也抬高单位消耗，Google 未作回应。【值得关注】把 5 小时窗口从刹车片改成调度阀，意味着突发任务能更快吃掉周额度，这比单纯降额更难靠调整使用节奏自救。"
+  }
+]

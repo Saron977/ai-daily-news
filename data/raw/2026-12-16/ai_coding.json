@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Codex CLI 0.178.0：新对话默认 GPT-6.3 Astra，新增 /persistent 持久模式",
+    "summary": "12 月 16 日凌晨，OpenAI 发布 Codex CLI 0.178.0。未设模型的合资格个人与企业账号，新对话默认启用 GPT-6.3 Astra，当前会话试用不改默认；新增 /persistent 持久模式，可先单独运行 /goal 再发任务，Tab 可随时引导当前轮次。/status 显示受支持供应商与网关月度支出，在 70%、85% 预警；codex exec --json 补齐工具调用、hook 提示与子代理活动。另修复切换、恢复、分叉会话时权限与工作区丢失，exec 恢复保留模型与推理强度并等待目标后续轮次。【值得关注】默认模型与持久目标让 Codex 走向长任务常驻，支出预警与无头 JSON 事件便于预算审计。",
+    "sourceName": "OpenAI Codex 官方发布说明",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+    "publishedAt": "2026-12-15T22:15:36.000Z",
+    "summaryFull": "12 月 16 日凌晨，OpenAI 发布 Codex CLI 0.178.0。未设模型的合资格个人与企业账号，新对话默认启用 GPT-6.3 Astra，当前会话试用不改默认；新增 /persistent 持久模式，可先单独运行 /goal 再发任务，Tab 可随时引导当前轮次。/status 显示受支持供应商与网关月度支出，在 70%、85% 预警；codex exec --json 补齐工具调用、hook 提示与子代理活动。另修复切换、恢复、分叉会话时权限与工作区丢失，exec 恢复保留模型与推理强度并等待目标后续轮次。【值得关注】默认模型与持久目标让 Codex 走向长任务常驻，支出预警与无头 JSON 事件便于预算审计。"
+  },
+  {
+    "title": "Antigravity 狂写 SSD 获修复：App v2.40.1、CLI v1.5.31 更新上线",
+    "summary": "12 月 16 日，IT之家报道，谷歌似已通过 Antigravity App v2.40.1 与 Antigravity CLI v1.5.31 修复后台任务日志的过度写入问题，两版本分别于当地 12 月 14 日、15 日发布，更新日志提到修复「冗余的本地数据库写入」和「每次更新都重写日志文件」，用户应检查版本并按需更新。此前有用户称约 3.5 小时写入 287GB，另有用户 SSD 寿命损耗 20%；原因是每次新增输出都重写整个日志，8 小时任务写入约 400GB，总写入随运行时长呈平方级增长。【值得关注】写放大已从个案投诉变成官方更新日志的修复项，长跑后台 agent 的团队仍应监控 SSD 写入量，并确认已升至修复版本。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://m.ithome.com/html/1042552.htm",
+    "publishedAt": "2026-12-16T00:46:39.000Z",
+    "summaryFull": "12 月 16 日，IT之家报道，谷歌似已通过 Antigravity App v2.40.1 与 Antigravity CLI v1.5.31 修复后台任务日志的过度写入问题，两版本分别于当地 12 月 14 日、15 日发布，更新日志提到修复「冗余的本地数据库写入」和「每次更新都重写日志文件」，用户应检查版本并按需更新。此前有用户称约 3.5 小时写入 287GB，另有用户 SSD 寿命损耗 20%；原因是每次新增输出都重写整个日志，8 小时任务写入约 400GB，总写入随运行时长呈平方级增长。【值得关注】写放大已从个案投诉变成官方更新日志的修复项，长跑后台 agent 的团队仍应监控 SSD 写入量，并确认已升至修复版本。"
+  },
+  {
+    "title": "WorkBuddy Code 5.0 发布：任务解决率提升 6%，输入 Token 消耗降低 46.2%",
+    "summary": "12 月 15 日，腾讯 AI 编程助手 CodeBuddy 正式更名 WorkBuddy Code，同步推出 5.0 版本，独立产品端运营，原用户可直接升级，历史对话、项目与全局记忆、Skills、MCP 配置可延续。腾讯内部评测显示，较 4.12 系列，5.0 输入 Token 消耗降低 46.2%，平均任务耗时缩短 45.7%，任务解决率提升 6%；新增安全沙箱、/Goal 目标模式、Steer 追加要求、Fork 对比方案、浏览器验证、AI 编程工作台、Team 多 Agent 分工与微信原生小程序编译预览。【值得关注】Token 降近半、耗时降逾四成，显示竞争正从生成速度转向任务闭环与成本效率，但实测效果仍待第三方验证。",
+    "sourceName": "凤凰网科技",
+    "sourceUrl": "https://news.qq.com/rain/a/20261215A0BOIL00",
+    "publishedAt": "2026-12-15T08:56:14.000Z",
+    "summaryFull": "12 月 15 日，腾讯 AI 编程助手 CodeBuddy 正式更名 WorkBuddy Code，同步推出 5.0 版本，独立产品端运营，原用户可直接升级，历史对话、项目与全局记忆、Skills、MCP 配置可延续。腾讯内部评测显示，较 4.12 系列，5.0 输入 Token 消耗降低 46.2%，平均任务耗时缩短 45.7%，任务解决率提升 6%；新增安全沙箱、/Goal 目标模式、Steer 追加要求、Fork 对比方案、浏览器验证、AI 编程工作台、Team 多 Agent 分工与微信原生小程序编译预览。【值得关注】Token 降近半、耗时降逾四成，显示竞争正从生成速度转向任务闭环与成本效率，但实测效果仍待第三方验证。"
+  },
+  {
+    "title": "Freebuff 累计融资 1500 万美元：用文字广告养活免费 AI 编程工具",
+    "summary": "12 月 15 日，TechCrunch 报道，YC 支持的 Freebuff 累计融资 1500 万美元，含 1330 万美元 A 轮，投资方含 Standard Capital、Vercel。其用文字广告覆盖模型成本，免费提供 AI 助手与编程 agent，模型开源；用户已超 100 万，月活约 30 万、日活约 5 万，年化收入 750 万美元、周环比增长 10%。16 国不限量、其他市场每天免费 5 小时，团队 10 人。下一步推「agentic ads」，由用户授权 agent 代接广告主 API。【值得关注】广告养免费编程工具跑出 750 万美元年化收入，但让 agent 代接广告主 API，也令代码中立性更值得追问。",
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "publishedAt": "2026-12-15T14:00:00.000Z",
+    "summaryFull": "12 月 15 日，TechCrunch 报道，YC 支持的 Freebuff 累计融资 1500 万美元，含 1330 万美元 A 轮，投资方含 Standard Capital、Vercel。其用文字广告覆盖模型成本，免费提供 AI 助手与编程 agent，模型开源；用户已超 100 万，月活约 30 万、日活约 5 万，年化收入 750 万美元、周环比增长 10%。16 国不限量、其他市场每天免费 5 小时，团队 10 人。下一步推「agentic ads」，由用户授权 agent 代接广告主 API。【值得关注】广告养免费编程工具跑出 750 万美元年化收入，但让 agent 代接广告主 API，也令代码中立性更值得追问。"
+  }
+]

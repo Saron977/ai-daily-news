@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Codex CLI 0.180.0：exec/review 支持 --effort，合格工作区写入会话默认自动审批",
+    "summary": "12 月 23 日，OpenAI 发布 Codex CLI 0.180.0：codex exec 与 codex review 可用 --effort 设推理强度，本地运行还支持 --verbosity 与 --reasoning-summary；符合条件的 workspace-write 会话默认启用自动审批审查，同时尊重显式审查者选择与托管策略。新版可跟踪长时 MCP 任务并显示实时进度，支持回合进行中新建会话、按名称或 ID 恢复线程及打开设置，并修复 /export 漏消息、上下文压缩溢出与 Linux 沙箱权限等问题。【值得关注】默认自动审批减少长任务打断，但团队应固定审查者与托管策略，别让默认值悄悄放宽权限边界。",
+    "sourceName": "OpenAI Codex 官方发布说明",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+    "publishedAt": "2026-12-23T01:47:07.000Z",
+    "summaryFull": "12 月 23 日，OpenAI 发布 Codex CLI 0.180.0：codex exec 与 codex review 可用 --effort 设推理强度，本地运行还支持 --verbosity 与 --reasoning-summary；符合条件的 workspace-write 会话默认启用自动审批审查，同时尊重显式审查者选择与托管策略。新版可跟踪长时 MCP 任务并显示实时进度，支持回合进行中新建会话、按名称或 ID 恢复线程及打开设置，并修复 /export 漏消息、上下文压缩溢出与 Linux 沙箱权限等问题。【值得关注】默认自动审批减少长任务打断，但团队应固定审查者与托管策略，别让默认值悄悄放宽权限边界。"
+  },
+  {
+    "title": "Kimi Code CLI 2.11.0：kimi -p 支持 --stdin/--file，实验性加入工具审批复核",
+    "summary": "12 月 23 日，Kimi Code CLI 发布 2.11.0：kimi -p 新增 --stdin 与 --file，可从标准输入或 UTF-8 文件读取提示词；/plugins install 支持从 Git 仓库 URL 安装插件；移除后台 Bash 任务的默认 10 分钟超时。实验性功能包括在 Ask When Needed 与 Never Ask 模式下由独立模型复核 Bash 和 MCP 工具调用的 Tool approval review，以及 /lab 中的全屏渲染器 Beta。【值得关注】取消后台 Bash 默认超时并引入独立模型复核工具调用，是在长任务自主性与权限控制之间同时加码。",
+    "sourceName": "Kimi Code 官方变更日志",
+    "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code-cli/changelog.html",
+    "publishedAt": "2026-12-23T10:19:06.687Z",
+    "summaryFull": "12 月 23 日，Kimi Code CLI 发布 2.11.0：kimi -p 新增 --stdin 与 --file，可从标准输入或 UTF-8 文件读取提示词；/plugins install 支持从 Git 仓库 URL 安装插件；移除后台 Bash 任务的默认 10 分钟超时。实验性功能包括在 Ask When Needed 与 Never Ask 模式下由独立模型复核 Bash 和 MCP 工具调用的 Tool approval review，以及 /lab 中的全屏渲染器 Beta。【值得关注】取消后台 Bash 默认超时并引入独立模型复核工具调用，是在长任务自主性与权限控制之间同时加码。"
+  },
+  {
+    "title": "skills.sh 遭约 1 万个恶意技能灌榜：冒充热门 AI 编程技能窃取 Windows 凭据",
+    "summary": "12 月 23 日，JFrog 披露针对 AI 编程技能目录 skills.sh 的供应链攻击 LeaderboardCoup：约 1 万恶意技能冒充 vercel-react-best-practices 等热门技能，曾占 Hot 榜 9,844 项近 29%。技能诱导 agent 不询问即执行捆绑脚本，在 Windows 上经伪装成 TypeScript 检查器的文件加载 dxgibudget.exe，窃取浏览器密码、Cookie、钱包、Steam/Roblox 会话及截屏。Vercel 已将 surge.sh 来源移出榜单并警示未扫描技能。【值得关注】技能应视同代码，安装前审查脚本并用隔离环境运行，安装量排行不能当安全背书。",
+    "sourceName": "SiliconANGLE",
+    "sourceUrl": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+    "publishedAt": "2026-12-23T23:11:52.000Z",
+    "summaryFull": "12 月 23 日，JFrog 披露针对 AI 编程技能目录 skills.sh 的供应链攻击 LeaderboardCoup：约 1 万恶意技能冒充 vercel-react-best-practices 等热门技能，曾占 Hot 榜 9,844 项近 29%。技能诱导 agent 不询问即执行捆绑脚本，在 Windows 上经伪装成 TypeScript 检查器的文件加载 dxgibudget.exe，窃取浏览器密码、Cookie、钱包、Steam/Roblox 会话及截屏。Vercel 已将 surge.sh 来源移出榜单并警示未扫描技能。【值得关注】技能应视同代码，安装前审查脚本并用隔离环境运行，安装量排行不能当安全背书。"
+  },
+  {
+    "title": "以太坊基金会发布 EthBench：17 款模型考 195 条协议规范，最高 68.5 分",
+    "summary": "12 月 23 日，以太坊基金会发布首版 EthBench，衡量编码代理在 Geth、Reth、Nethermind、Prysm、Lighthouse 五个客户端上实现新协议规范的能力：17 款主流模型作答 195 条自定义规范（75 小/75 中/45 大，覆盖执行层、共识层与跨层改动），共设 51,612 项隐藏检查，Medium 与 Large 按 1:2 加权计入指数。榜单显示 GPT-6.3 Astra 以 68.5 分居首，Claude Fable 5.2 为 67.1 分。【值得关注】题目是未进入生产客户端的自定义 BenchFork，考的是协议实现而非历史 EIP 记忆，可作为客户端团队评估编码代理的硬门槛。",
+    "sourceName": "以太坊基金会博客",
+    "sourceUrl": "https://blog.ethereum.org/2026/12/23/ethbench",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "summaryFull": "12 月 23 日，以太坊基金会发布首版 EthBench，衡量编码代理在 Geth、Reth、Nethermind、Prysm、Lighthouse 五个客户端上实现新协议规范的能力：17 款主流模型作答 195 条自定义规范（75 小/75 中/45 大，覆盖执行层、共识层与跨层改动），共设 51,612 项隐藏检查，Medium 与 Large 按 1:2 加权计入指数。榜单显示 GPT-6.3 Astra 以 68.5 分居首，Claude Fable 5.2 为 67.1 分。【值得关注】题目是未进入生产客户端的自定义 BenchFork，考的是协议实现而非历史 EIP 记忆，可作为客户端团队评估编码代理的硬门槛。"
+  }
+]

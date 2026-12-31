@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Perplexity 发布工程版编码智能体与 CLI：双模型协作，Coding Agent Index 得 60.2 分",
+    "summary": "12 月 17 日，Perplexity 发布编码智能体 Perplexity for Engineering 及 CLI，面向 Pro/Max 订阅。任务可中途切换厂商模型，默认 Gemini 4 Carbon 写代码、Claude Opus 5.5 评审；可调度笔记本、工作站或远程 Linux/GPU 服务器，Teammates 合盖后继续长任务。官方称其在 AA Coding Agent Index 以 60.2 分居首；AA 测算单任务 10.92 美元，约为 Copilot Fusion（4.13 美元、60 分）的 2.6 倍。【值得关注】多模型分工已落地为单一产品，但基准领先尚未转化为成本优势，团队仍应按任务核算成本。",
+    "sourceName": "Perplexity 官方博客",
+    "sourceUrl": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "summaryFull": "12 月 17 日，Perplexity 发布编码智能体 Perplexity for Engineering 及 CLI，面向 Pro/Max 订阅。任务可中途切换厂商模型，默认 Gemini 4 Carbon 写代码、Claude Opus 5.5 评审；可调度笔记本、工作站或远程 Linux/GPU 服务器，Teammates 合盖后继续长任务。官方称其在 AA Coding Agent Index 以 60.2 分居首；AA 测算单任务 10.92 美元，约为 Copilot Fusion（4.13 美元、60 分）的 2.6 倍。【值得关注】多模型分工已落地为单一产品，但基准领先尚未转化为成本优势，团队仍应按任务核算成本。"
+  },
+  {
+    "title": "Claude Code 2.1.352：/code-review --stack 按分支评审，MCP 规则细化到单参数",
+    "summary": "12 月 18 日凌晨，Anthropic 发布 Claude Code 2.1.352。新增 /code-review --stack，一次评审分支及其堆叠分支并按分支归类，--comment 可将每条发现发到对应 PR；MCP 工具的 deny/ask 规则可细化到单个参数；组织可用 pluginRedirects 将插件迁至受管市场审核版本并保留启用状态。/diff 新增仓库标签页，macOS 沙箱可放行指定 localhost 端口。另修复长会话转录文件膨胀数 GB、恢复会话丢失早期对话。【值得关注】堆叠分支评审与 MCP 单参数管控，说明 Claude Code 正把审查与组织治理做细，降低多分支并行开发的权限与质量风险。",
+    "sourceName": "Anthropic Claude Code 官方发布说明",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+    "publishedAt": "2026-12-17T18:35:15.000Z",
+    "summaryFull": "12 月 18 日凌晨，Anthropic 发布 Claude Code 2.1.352。新增 /code-review --stack，一次评审分支及其堆叠分支并按分支归类，--comment 可将每条发现发到对应 PR；MCP 工具的 deny/ask 规则可细化到单个参数；组织可用 pluginRedirects 将插件迁至受管市场审核版本并保留启用状态。/diff 新增仓库标签页，macOS 沙箱可放行指定 localhost 端口。另修复长会话转录文件膨胀数 GB、恢复会话丢失早期对话。【值得关注】堆叠分支评审与 MCP 单参数管控，说明 Claude Code 正把审查与组织治理做细，降低多分支并行开发的权限与质量风险。"
+  },
+  {
+    "title": "Codex CLI 0.179.0：Ctrl+X O 隐藏双侧栏，TUI 支持 Vim 式复制与直达文件管理器",
+    "summary": "12 月 18 日凌晨，OpenAI 发布 Codex CLI 0.179.0。Ctrl+X 后按 O 可隐藏双侧栏、专注对话且不丢草稿；TUI 支持 Vim 式移动复制转录文本、选择模式回车打开链接，可从 macOS/Linux 侧栏打开文件或在文件管理器定位。Cloud 任务可在智能体总览固定，分组记录可展开单条命令，/mcp login 支持补全服务器名。修复重试无沙箱限制命令需单独审批、保留经符号链接访问目录时的只读限制、临时 HTTP 启动失败后恢复 MCP 工具；Linux ARM64 内置静态 ripgrep 支持 Alpine。【值得关注】TUI 更顺手的同时，沙箱边界同步收紧，堵住重试提权与符号链接绕过只读限制。",
+    "sourceName": "OpenAI Codex 官方发布说明",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "publishedAt": "2026-12-17T22:51:58.000Z",
+    "summaryFull": "12 月 18 日凌晨，OpenAI 发布 Codex CLI 0.179.0。Ctrl+X 后按 O 可隐藏双侧栏、专注对话且不丢草稿；TUI 支持 Vim 式移动复制转录文本、选择模式回车打开链接，可从 macOS/Linux 侧栏打开文件或在文件管理器定位。Cloud 任务可在智能体总览固定，分组记录可展开单条命令，/mcp login 支持补全服务器名。修复重试无沙箱限制命令需单独审批、保留经符号链接访问目录时的只读限制、临时 HTTP 启动失败后恢复 MCP 工具；Linux ARM64 内置静态 ripgrep 支持 Alpine。【值得关注】TUI 更顺手的同时，沙箱边界同步收紧，堵住重试提权与符号链接绕过只读限制。"
+  },
+  {
+    "title": "OpenCode v2.6.0 桌面端告别 Electron：改用 Rust/Rune，安装包最多缩小 40%",
+    "summary": "12 月 17 日，OpenCode 发布 v2.6.0，桌面端与内嵌 Web UI 从 Electron/SolidJS 迁至 Rust 的 Rune 运行时。官方称最高提速 100 倍，Windows 下内存最低 40MB、GPU 90MB，安装包最多缩小 40%。破坏性变更包括 GUI 插件改用 Psychoscript、旧侧栏与 Inbox 布局移除。1M 上下文 Claude 模型提前至约 367k token 自动压缩（原 850k），子代理默认嵌套层级从 1 提至 2。【值得关注】去 Electron 化有望降低常驻内存，但插件迁移与提前的压缩阈值是升级前需验证的兼容性与长会话影响。",
+    "sourceName": "OpenCode 官方更新日志",
+    "sourceUrl": "https://opencode.ai/changelog/v2.6.0",
+    "publishedAt": "2026-12-17T08:44:52.000Z",
+    "summaryFull": "12 月 17 日，OpenCode 发布 v2.6.0，桌面端与内嵌 Web UI 从 Electron/SolidJS 迁至 Rust 的 Rune 运行时。官方称最高提速 100 倍，Windows 下内存最低 40MB、GPU 90MB，安装包最多缩小 40%。破坏性变更包括 GUI 插件改用 Psychoscript、旧侧栏与 Inbox 布局移除。1M 上下文 Claude 模型提前至约 367k token 自动压缩（原 850k），子代理默认嵌套层级从 1 提至 2。【值得关注】去 Electron 化有望降低常驻内存，但插件迁移与提前的压缩阈值是升级前需验证的兼容性与长会话影响。"
+  }
+]

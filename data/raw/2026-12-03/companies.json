@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 创始人凭 1 股锁定 50.1% 投票权，算力承诺达 9009 亿美元",
+      "summary": "nStock 11 月 30 日报道，Anthropic 11 月 19 日以每股 83 美元登陆纳斯达克，同步完成 260 亿美元私募，Google 与英伟达各认购 100 亿美元，AMD 25 亿美元，博通、美光、微软各 10 亿美元。最终版招股书显示，算力与数据中心租赁承诺达 9009 亿美元，其中约 4516 亿美元预计 2030 年底前发生。7 位联合创始人通过创始人有限责任公司持有唯一 1 股 F 类普通股，不享经济分配，却固定掌握 50.1% 投票权且不受增发稀释。【值得关注】用 1 股锁住控制权、把 9009 亿美元算力承诺装进上市公司，等于让公开股东为长期资本开支兜底；需求一旦放缓，风险会沿供应链反向传导。",
+      "sourceName": "nStock",
+      "sourceUrl": "https://www.nstock.tw/news/article_c?id=20261130-079307930000",
+      "publishedAt": "2026-11-30T03:32:28.000Z",
+      "summaryFull": "nStock 11 月 30 日报道，Anthropic 11 月 19 日以每股 83 美元登陆纳斯达克，同步完成 260 亿美元私募，Google 与英伟达各认购 100 亿美元，AMD 25 亿美元，博通、美光、微软各 10 亿美元。最终版招股书显示，算力与数据中心租赁承诺达 9009 亿美元，其中约 4516 亿美元预计 2030 年底前发生。7 位联合创始人通过创始人有限责任公司持有唯一 1 股 F 类普通股，不享经济分配，却固定掌握 50.1% 投票权且不受增发稀释。【值得关注】用 1 股锁住控制权、把 9009 亿美元算力承诺装进上市公司，等于让公开股东为长期资本开支兜底；需求一旦放缓，风险会沿供应链反向传导。"
+    },
+    {
+      "title": "Anthropic 股价单日涨 12% 至 102.82 美元，营收预测与 MSCI 纳入助推",
+      "summary": "Yahoo Finance 11 月 30 日报道，Anthropic（纳斯达克代码 ANT）当日股价上涨 12% 至 102.82 美元，单日上涨 10.94 美元，主因是营收预测上修与 MSCI 指数纳入。广发证券分析师 Jeff Pu 预计，公司年化营收运行率将从 10 月底的 810 亿美元升至 12 月的 891 亿美元；第四季度营收预计为 218 亿美元，比第三季度的 170 亿美元高 28%。MSCI 全球标准指数大盘股纳入于 12 月 1 日生效。【值得关注】891 亿美元年化营收仍属卖方外推，但 MSCI 被动资金已先行定价；上市不足两周就被指数纳入，短期股价由资金面而非基本面主导，波动会被放大。",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/anthropic-rises-12-revenue-forecasts-172500194.html",
+      "publishedAt": "2026-11-30T17:25:00.000Z",
+      "summaryFull": "Yahoo Finance 11 月 30 日报道，Anthropic（纳斯达克代码 ANT）当日股价上涨 12% 至 102.82 美元，单日上涨 10.94 美元，主因是营收预测上修与 MSCI 指数纳入。广发证券分析师 Jeff Pu 预计，公司年化营收运行率将从 10 月底的 810 亿美元升至 12 月的 891 亿美元；第四季度营收预计为 218 亿美元，比第三季度的 170 亿美元高 28%。MSCI 全球标准指数大盘股纳入于 12 月 1 日生效。【值得关注】891 亿美元年化营收仍属卖方外推，但 MSCI 被动资金已先行定价；上市不足两周就被指数纳入，短期股价由资金面而非基本面主导，波动会被放大。"
+    },
+    {
+      "title": "Claude 登陆 Apple Watch：支持腕上语音对话，暂缺 Wear OS 版本",
+      "summary": "Android Authority 12 月 2 日报道，Anthropic 面向全球推出 Apple Watch 版 Claude，免费与付费计划均可使用。应用要求 watchOS 26 及以上，支持 Series 6 及更新机型；在 iPhone 上更新并登录后，可通过 Wi-Fi 或蜂窝网络在手表上新建或继续语音对话，无需手机在旁。手表端可切换模型、语音、语言与语速，可在腕上审批工具调用请求，经授权还可只读访问日历与提醒；Wear OS 版本尚未公布。【值得关注】可穿戴入口让 Claude 从「打开应用」变成「抬手即用」，也把语音交互的隐私与权限边界推到手腕；缺席 Wear OS 说明 Anthropic 仍优先苹果用户。",
+      "sourceName": "Android Authority",
+      "sourceUrl": "https://www.androidauthority.com/claude-apple-watch-3742134/",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "summaryFull": "Android Authority 12 月 2 日报道，Anthropic 面向全球推出 Apple Watch 版 Claude，免费与付费计划均可使用。应用要求 watchOS 26 及以上，支持 Series 6 及更新机型；在 iPhone 上更新并登录后，可通过 Wi-Fi 或蜂窝网络在手表上新建或继续语音对话，无需手机在旁。手表端可切换模型、语音、语言与语速，可在腕上审批工具调用请求，经授权还可只读访问日历与提醒；Wear OS 版本尚未公布。【值得关注】可穿戴入口让 Claude 从「打开应用」变成「抬手即用」，也把语音交互的隐私与权限边界推到手腕；缺席 Wear OS 说明 Anthropic 仍优先苹果用户。"
+    },
+    {
+      "title": "Claude 托管智能体登陆 Amazon Bedrock，12 月 2 日起开放预览",
+      "summary": "韩联社 12 月 2 日报道，AWS 与 Anthropic 宣布将 Claude 托管智能体（Claude Managed Agents）通过 Amazon Bedrock 提供：开发者定义任务后，Claude 自行制定计划、编写并执行代码、调用外部工具完成多步骤工作，并记住此前任务的信息。智能体的输入输出数据保存在 AWS 环境内、不与 Anthropic 共享，企业可自行设置各智能体访问权限；该服务自 12 月 2 日起以预览形式提供。【值得关注】把智能体运行时放进 Bedrock，是 Anthropic 在企业市场避开与云厂商正面竞争、换取分发的方式；数据不出 AWS 的承诺能否兑现，将决定金融与公共部门能否真正采购。",
+      "sourceName": "韩联社",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261203003900017?section=industry/all",
+      "publishedAt": "2026-12-02T19:46:00.000Z",
+      "summaryFull": "韩联社 12 月 2 日报道，AWS 与 Anthropic 宣布将 Claude 托管智能体（Claude Managed Agents）通过 Amazon Bedrock 提供：开发者定义任务后，Claude 自行制定计划、编写并执行代码、调用外部工具完成多步骤工作，并记住此前任务的信息。智能体的输入输出数据保存在 AWS 环境内、不与 Anthropic 共享，企业可自行设置各智能体访问权限；该服务自 12 月 2 日起以预览形式提供。【值得关注】把智能体运行时放进 Bedrock，是 Anthropic 在企业市场避开与云厂商正面竞争、换取分发的方式；数据不出 AWS 的承诺能否兑现，将决定金融与公共部门能否真正采购。"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 与 SpaceX 合作：GPT-6 全系及 Astra 模型登陆 Grok Build",
+      "summary": "当地时间 12 月 2 日，OpenAI 表示已与 SpaceX 达成新协议，把包括 Astra 在内的模型引入 Grok Build（原 Cursor）。OpenAI 称双方在技术层面取得重要进展，将确保开发者能在日常使用的工具中继续使用这些模型；Grok Build 透露 OpenAI 模型已在该工具上线，包含完整的 GPT-6 系列。这是 11 月 30 日 Cursor 更名 Grok Build 后，该工具迎来的首个外部模型供应协议。【值得关注】OpenAI 与马斯克体系在编码工具渠道上从对抗转向接入，开发者可在同一工具内切换 GPT-6 与 Grok 模型，渠道竞争重点正从模型能力转向分发入口。",
+      "summaryFull": "当地时间 12 月 2 日，OpenAI 表示已与 SpaceX 达成新协议，把包括 Astra 在内的模型引入 Grok Build（原 Cursor）。OpenAI 称双方在技术层面取得重要进展，将确保开发者能在日常使用的工具中继续使用这些模型；Grok Build 透露 OpenAI 模型已在该工具上线，包含完整的 GPT-6 系列。这是 11 月 30 日 Cursor 更名 Grok Build 后，该工具迎来的首个外部模型供应协议。【值得关注】OpenAI 与马斯克体系在编码工具渠道上从对抗转向接入，开发者可在同一工具内切换 GPT-6 与 Grok 模型，渠道竞争重点正从模型能力转向分发入口。",
+      "sourceName": "界面新闻",
+      "sourceUrl": "https://www.163.com/dy/article/LD7A8O7U0534A4SC.html",
+      "publishedAt": "2026-12-03T00:46:43.000Z"
+    },
+    {
+      "title": "OpenAI 拟用 300 兆瓦 Jalapeno 芯片建数据中心，正与 SB Energy 洽谈",
+      "summary": "财联社 12 月 2 日电，OpenAI 正与软银旗下 SB Energy 洽谈，计划在 SB Energy 租赁的数据中心内安装约 300 兆瓦 OpenAI 定制设计的 Jalapeno 芯片。Jalapeno 由 OpenAI 与博通合作设计、今年 6 月发布，主要用于执行推理；报道称该合作有望增强定制 AI 芯片的吸引力，打击 GPU 供应商的定价权。OpenAI 此前已通过甲骨文、AWS 等多渠道锁定算力。【值得关注】把自研推理芯片直接装进第三方园区，意味着 OpenAI 的算力议价从「买 GPU」转向「定制芯片＋电力」双线，成本结构与供应链风险都会随之改变。",
+      "summaryFull": "财联社 12 月 2 日电，OpenAI 正与软银旗下 SB Energy 洽谈，计划在 SB Energy 租赁的数据中心内安装约 300 兆瓦 OpenAI 定制设计的 Jalapeno 芯片。Jalapeno 由 OpenAI 与博通合作设计、今年 6 月发布，主要用于执行推理；报道称该合作有望增强定制 AI 芯片的吸引力，打击 GPU 供应商的定价权。OpenAI 此前已通过甲骨文、AWS 等多渠道锁定算力。【值得关注】把自研推理芯片直接装进第三方园区，意味着 OpenAI 的算力议价从「买 GPU」转向「定制芯片＋电力」双线，成本结构与供应链风险都会随之改变。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.163.com/dy/article/LD5AUBS205198CJN.html",
+      "publishedAt": "2026-12-02T06:20:02.000Z"
+    },
+    {
+      "title": "OpenAI 扩大 Dots 开放范围：Plus 与欧洲用户可用，移动端新增入口",
+      "summary": "IT之家 12 月 2 日消息，据 CNET 报道，OpenAI 正把 Dots 智能体开放给 ChatGPT Plus、企业版及欧洲地区用户，之后逐步覆盖所有支持地区。新版 ChatGPT 移动端重新设计：底部导航新增 Dots 标签页，并新增活动视图，方便用户监控智能体运行。Dots 于今年 9 月 DevDay 首发，基于 GPT-6 Astra，可主动独立完成任务；OpenAI 还计划为每个 Dots 分配独立邮箱，并支持直接加入线上工作会议。【值得关注】Dots 从尝鲜功能转为常驻入口，ChatGPT 正把「会自己干活的代理」放进主界面，产品重心从对话转向任务执行。",
+      "summaryFull": "IT之家 12 月 2 日消息，据 CNET 报道，OpenAI 正把 Dots 智能体开放给 ChatGPT Plus、企业版及欧洲地区用户，之后逐步覆盖所有支持地区。新版 ChatGPT 移动端重新设计：底部导航新增 Dots 标签页，并新增活动视图，方便用户监控智能体运行。Dots 于今年 9 月 DevDay 首发，基于 GPT-6 Astra，可主动独立完成任务；OpenAI 还计划为每个 Dots 分配独立邮箱，并支持直接加入线上工作会议。【值得关注】Dots 从尝鲜功能转为常驻入口，ChatGPT 正把「会自己干活的代理」放进主界面，产品重心从对话转向任务执行。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.163.com/dy/article/LD69CIND0511B8LM.html",
+      "publishedAt": "2026-12-02T15:12:05.000Z"
+    },
+    {
+      "title": "荷兰 Icecat 起诉 OpenAI：GPTbot 抓取授权商数据训练模型",
+      "summary": "据新华社海牙 12 月 2 日电，荷兰产品信息公司 Icecat 宣布已起诉 OpenAI，指控其「非法抓取并复用」Icecat 数据库训练 ChatGPT。Icecat 称服务器日志显示 GPTbot 大规模抓取其授权商网站，使 ChatGPT 能自行生成完整产品规格，侵蚀其授权收费模式；公司已在阿姆斯特丹地区法院起诉，要求立即停止侵权、从模型中移除数据并赔偿损失。荷兰公共广播 NOS 称这是荷兰公司首次起诉 OpenAI，OpenAI 则以美国法律与欧盟文本数据挖掘例外抗辩。【值得关注】欧洲中小数据商的诉讼从版权争议扩展到数据库权，OpenAI 在欧洲的合规成本又多一条战线。",
+      "summaryFull": "据新华社海牙 12 月 2 日电，荷兰产品信息公司 Icecat 宣布已起诉 OpenAI，指控其「非法抓取并复用」Icecat 数据库训练 ChatGPT。Icecat 称服务器日志显示 GPTbot 大规模抓取其授权商网站，使 ChatGPT 能自行生成完整产品规格，侵蚀其授权收费模式；公司已在阿姆斯特丹地区法院起诉，要求立即停止侵权、从模型中移除数据并赔偿损失。荷兰公共广播 NOS 称这是荷兰公司首次起诉 OpenAI，OpenAI 则以美国法律与欧盟文本数据挖掘例外抗辩。【值得关注】欧洲中小数据商的诉讼从版权争议扩展到数据库权，OpenAI 在欧洲的合规成本又多一条战线。",
+      "sourceName": "新华社",
+      "sourceUrl": "https://english.news.cn/europe/20261203/34e5a2ae222944a2965e1e8bc6ba6456/c.html",
+      "publishedAt": "2026-12-02T18:30:15.000Z"
+    }
+  ]
+}

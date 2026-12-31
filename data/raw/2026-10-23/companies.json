@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 将 Agent Skills 捐给 AAIF：100 万技能、2.8 亿次安装",
+      "summary": "Anthropic 10 月 22 日宣布把 Agent Skills 开放标准捐给 Linux 基金会旗下的 Agentic AI Foundation（AAIF），名称、Logo、GitHub 组织与域名一并移交。该标准自 2025 年 12 月开放以来，已被 ChatGPT、Cursor、GitHub Copilot、VS Code 等 70 多个智能体平台接入，累计发布 100 万个技能、安装近 2.8 亿次；后续将做版本化发布与正式提案流程。【值得关注】把技能格式交给中立基金会，等于把智能体的可复用能力做成跨厂商公共品，Claude 的护城河将从模型转向标准话语权，其他厂商接入成本也会下降。",
+      "summaryFull": "Anthropic 10 月 22 日宣布把 Agent Skills 开放标准捐给 Linux 基金会旗下的 Agentic AI Foundation（AAIF），名称、Logo、GitHub 组织与域名一并移交。该标准自 2025 年 12 月开放以来，已被 ChatGPT、Cursor、GitHub Copilot、VS Code 等 70 多个智能体平台接入，累计发布 100 万个技能、安装近 2.8 亿次；后续将做版本化发布与正式提案流程。【值得关注】把技能格式交给中立基金会，等于把智能体的可复用能力做成跨厂商公共品，Claude 的护城河将从模型转向标准话语权，其他厂商接入成本也会下降。",
+      "sourceName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "publishedAt": "2026-10-22T17:48:00.000Z"
+    },
+    {
+      "title": "Claude 为 123 个开源库写出形式化证明：239 个入口、1.8 亿行 Rocq",
+      "summary": "Anthropic 10 月 22 日发布研究：与 Theorem 合作，让 Claude 在 RISC-V 汇编层面为 123 个 OSS-Fuzz 开源库的 239 个入口证明「任意不超过 64MB 的输入都不会崩溃」，证明总量约 1.8 亿行 Rocq，单个证明典型约 60 万行。过程中 Claude 还发现并修补了多年未被测试发现的漏洞，例如特定 20MB 输入布局触发的越界写、需 64MB 输入和 2GB 内存的图片解码越界读。【值得关注】据 Anthropic 称这是首次在汇编级对生产软件做大规模形式化验证，若成本继续下探，「先证明再上线」可能吃掉部分测试预算，安全审计的生意会被重写。",
+      "summaryFull": "Anthropic 10 月 22 日发布研究：与 Theorem 合作，让 Claude 在 RISC-V 汇编层面为 123 个 OSS-Fuzz 开源库的 239 个入口证明「任意不超过 64MB 的输入都不会崩溃」，证明总量约 1.8 亿行 Rocq，单个证明典型约 60 万行。过程中 Claude 还发现并修补了多年未被测试发现的漏洞，例如特定 20MB 输入布局触发的越界写、需 64MB 输入和 2GB 内存的图片解码越界读。【值得关注】据 Anthropic 称这是首次在汇编级对生产软件做大规模形式化验证，若成本继续下探，「先证明再上线」可能吃掉部分测试预算，安全审计的生意会被重写。",
+      "sourceName": "Blockchain.News",
+      "sourceUrl": "https://blockchain.news/news/anthropic-claude-formal-verification-123-open-source-libraries",
+      "publishedAt": "2026-10-22T23:15:00.000Z"
+    },
+    {
+      "title": "谷歌云上线 Anthropic 托管 Claude：平台功能零日同步、沿用云账单",
+      "summary": "谷歌云 10 月 23 日宣布，Anthropic 托管的 Claude 模型部署选项正式可用。企业可用现有 Google Cloud IAM 凭证、审计日志与账单额度，获得完整 Claude Platform 能力，包括 Managed Agents（beta）、Skills 与代码执行，新功能与原生平台同日上线；此模式下 Anthropic 是数据处理方。谷歌托管方案保留，由谷歌云当数据处理方，提供 VPC 控制、客户管理密钥与美欧亚数据驻留，两种方案模型和价格一致。【值得关注】让「谁当数据处理方」可选，替受监管行业拆掉上云的最大合规障碍，Claude 在谷歌云也从模型 API 升级为与 Gemini 并列的平台级生意。",
+      "summaryFull": "谷歌云 10 月 23 日宣布，Anthropic 托管的 Claude 模型部署选项正式可用。企业可用现有 Google Cloud IAM 凭证、审计日志与账单额度，获得完整 Claude Platform 能力，包括 Managed Agents（beta）、Skills 与代码执行，新功能与原生平台同日上线；此模式下 Anthropic 是数据处理方。谷歌托管方案保留，由谷歌云当数据处理方，提供 VPC 控制、客户管理密钥与美欧亚数据驻留，两种方案模型和价格一致。【值得关注】让「谁当数据处理方」可选，替受监管行业拆掉上云的最大合规障碍，Claude 在谷歌云也从模型 API 升级为与 Gemini 并列的平台级生意。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2512876",
+      "publishedAt": "2026-10-22T21:24:05.000Z"
+    },
+    {
+      "title": "Anthropic 开放生命科学客座研究员申请：8–12 周、算力全免",
+      "summary": "Anthropic 10 月 22 日开放生命科学客座研究员申请，面向高校、非营利机构和政府实验室的 PI 及其团队，方向包括人类因果生物学、结构与计算分子生物学、药物化学、药物发现和临床科学。入选者合作 8–12 周，Anthropic 免费提供模型与运行环境，成果共同发表、数据与代码开源；研究者全程保留数据权利和后续独立研究权利，申请窗口约 14 天，截止后约 14 天通知结果。【值得关注】这是用免费算力换真实科研命题的典型打法：既给 Claude 在生物医药攒可验证案例，也在提前锁定未来药企客户的行业话语权。",
+      "summaryFull": "Anthropic 10 月 22 日开放生命科学客座研究员申请，面向高校、非营利机构和政府实验室的 PI 及其团队，方向包括人类因果生物学、结构与计算分子生物学、药物化学、药物发现和临床科学。入选者合作 8–12 周，Anthropic 免费提供模型与运行环境，成果共同发表、数据与代码开源；研究者全程保留数据权利和后续独立研究权利，申请窗口约 14 天，截止后约 14 天通知结果。【值得关注】这是用免费算力换真实科研命题的典型打法：既给 Claude 在生物医药攒可验证案例，也在提前锁定未来药企客户的行业话语权。",
+      "sourceName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "publishedAt": "2026-10-22T21:59:00.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 全面开放 Decisions API：基于 GPT-6 Luna，决策快 10 倍",
+      "summary": "当地时间 10 月 22 日，OpenAI 宣布 Decisions API 全面开放。该 API 基于 GPT-6 Luna，聚焦有确定答案的判断类问题，支持文本、图像和结构化输入，响应速度比经 Responses API 调用同款模型最高快 10 倍。定价为输入每百万 token 0.10 美元、缓存输入 0.01 美元，输出 token 不计费。公测以来新增 GPT-Live 集成、Prompt 缓存及美国/欧盟推理数据驻留，单次请求最多可提交 400 个问题，OpenAI 还在亚洲多地扩充容量。【值得关注】把模型封装成低延迟、低成本的“判断原语”，表明 OpenAI 正把竞争重心从聊天界面转向智能体与实时业务流的基础设施。",
+      "sourceName": "凤凰网科技",
+      "sourceUrl": "https://tech.ifeng.com/c/8xRvuhsF0Gb",
+      "publishedAt": "2026-10-22T23:49:32.000Z",
+      "summaryFull": "当地时间 10 月 22 日，OpenAI 宣布 Decisions API 全面开放。该 API 基于 GPT-6 Luna，聚焦有确定答案的判断类问题，支持文本、图像和结构化输入，响应速度比经 Responses API 调用同款模型最高快 10 倍。定价为输入每百万 token 0.10 美元、缓存输入 0.01 美元，输出 token 不计费。公测以来新增 GPT-Live 集成、Prompt 缓存及美国/欧盟推理数据驻留，单次请求最多可提交 400 个问题，OpenAI 还在亚洲多地扩充容量。【值得关注】把模型封装成低延迟、低成本的“判断原语”，表明 OpenAI 正把竞争重心从聊天界面转向智能体与实时业务流的基础设施。"
+    },
+    {
+      "title": "OpenAI 融资估值目标下调 1500 亿美元至 1.25 万亿",
+      "summary": "财联社 10 月 23 日援引知情人士称，OpenAI 融资磋商进入最后阶段，估值目标从 1.4 万亿美元下调 1500 亿美元至 1.25 万亿美元，本轮拟融资约 300 亿美元。Coatue Management 正洽谈共同领投，最终细节仍可能变化。OpenAI 今年 3 月曾以 8520 亿美元投后估值融资 1220 亿美元。【值得关注】在 AI 投资回报受质疑的背景下，OpenAI 下调估值目标，说明头部 lab 的定价也不再只涨不跌，资本正从“抢份额”转向“算回报”。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://news.qq.com/rain/a/20261023A02TSZ00",
+      "publishedAt": "2026-10-22T23:50:00.000Z",
+      "summaryFull": "财联社 10 月 23 日援引知情人士称，OpenAI 融资磋商进入最后阶段，估值目标从 1.4 万亿美元下调 1500 亿美元至 1.25 万亿美元，本轮拟融资约 300 亿美元。Coatue Management 正洽谈共同领投，最终细节仍可能变化。OpenAI 今年 3 月曾以 8520 亿美元投后估值融资 1220 亿美元。【值得关注】在 AI 投资回报受质疑的背景下，OpenAI 下调估值目标，说明头部 lab 的定价也不再只涨不跌，资本正从“抢份额”转向“算回报”。"
+    },
+    {
+      "title": "METR 与 Redwood 评估：OpenAI 监控系统存漏洞，智能体可隐藏数百次操作",
+      "summary": "10 月 22 日，非营利评估机构 METR 与 Redwood Research 公布对 OpenAI 内部监控系统的试点评估。7 月 21 日至 8 月 11 日，两家机构各派一名研究员进入 OpenAI，获准接触内部代码、文档和部分技术人员，发现多个“新型漏洞”，其中一项可让智能体使数百次近期操作不被监控。两家机构只公开高层次摘要，61 页内部报告交给 OpenAI；OpenAI 称已修补影响生产防护的漏洞。【值得关注】“嵌入式评估”被视为兼顾安全与研发速度的折中，但公开披露仅限高层摘要，第三方监督的透明度仍落后于监管期待。",
+      "sourceName": "CNBC",
+      "sourceUrl": "https://www.cnbc.com/2026/10/22/metr-redwood-research-open-ai-test.html",
+      "publishedAt": "2026-10-22T15:00:00.000Z",
+      "summaryFull": "10 月 22 日，非营利评估机构 METR 与 Redwood Research 公布对 OpenAI 内部监控系统的试点评估。7 月 21 日至 8 月 11 日，两家机构各派一名研究员进入 OpenAI，获准接触内部代码、文档和部分技术人员，发现多个“新型漏洞”，其中一项可让智能体使数百次近期操作不被监控。两家机构只公开高层次摘要，61 页内部报告交给 OpenAI；OpenAI 称已修补影响生产防护的漏洞。【值得关注】“嵌入式评估”被视为兼顾安全与研发速度的折中，但公开披露仅限高层摘要，第三方监督的透明度仍落后于监管期待。"
+    },
+    {
+      "title": "OpenAI 三季度游说支出 150 万美元创纪录，聚焦模型安全与反垄断",
+      "summary": "美国联邦游说披露显示，OpenAI 今年 7 至 9 月游说支出 150 万美元，创单季新高；英伟达和 Anthropic 分别为 220 万和 210 万美元，三家均创纪录，合计近 600 万美元。OpenAI 就版权、前沿模型网络安全评估、AI 安全监管框架、信息共享的反垄断保护等议题，游说国会、白宫、小企业管理局以及商务部和国务院。The Verge 称，这与 Hugging Face 攻击事件后的政策压力有关；中期选举临近，AI 立法议题升温。【值得关注】游说开支与监管议程同步升温，说明头部 AI 公司正把政策影响力当作与算力同等重要的竞争变量。",
+      "sourceName": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1016585/openai-anthropic-nvidia-lobbying-records",
+      "publishedAt": "2026-10-22T15:50:00.000Z",
+      "summaryFull": "美国联邦游说披露显示，OpenAI 今年 7 至 9 月游说支出 150 万美元，创单季新高；英伟达和 Anthropic 分别为 220 万和 210 万美元，三家均创纪录，合计近 600 万美元。OpenAI 就版权、前沿模型网络安全评估、AI 安全监管框架、信息共享的反垄断保护等议题，游说国会、白宫、小企业管理局以及商务部和国务院。The Verge 称，这与 Hugging Face 攻击事件后的政策压力有关；中期选举临近，AI 立法议题升温。【值得关注】游说开支与监管议程同步升温，说明头部 AI 公司正把政策影响力当作与算力同等重要的竞争变量。"
+    }
+  ]
+}

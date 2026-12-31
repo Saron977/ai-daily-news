@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Code 2.1.341：网关可挂短时令牌头，沙箱默认不读 SSH 与云凭据",
+    "summary": "12 月 10 日凌晨，Claude Code 发布 2.1.341。managed settings 新增 customHeadersHelper，可为模型请求补 HTTP 头，供短时令牌网关；沙箱命令默认不再读已存的 SSH 与云凭据，需用 sandbox.filesystem.allowRead 或 credentials.preset=none 放开。/compact 与自动压缩直接写摘要；自托管 runner 新增 /readyz 探活。修复 2.1.340 起 Vertex 请求被拒、后台会话重启后重复首条 prompt。【值得关注】凭据默认收口比新功能更该排期，依赖已存 SSH 或云凭据的脚本与 CI 升级后会失败。",
+    "summaryFull": "12 月 10 日凌晨，Claude Code 发布 2.1.341。managed settings 新增 customHeadersHelper，可为模型请求补 HTTP 头，供短时令牌网关；沙箱命令默认不再读已存的 SSH 与云凭据，需用 sandbox.filesystem.allowRead 或 credentials.preset=none 放开。/compact 与自动压缩直接写摘要；自托管 runner 新增 /readyz 探活。修复 2.1.340 起 Vertex 请求被拒、后台会话重启后重复首条 prompt。【值得关注】凭据默认收口比新功能更该排期，依赖已存 SSH 或云凭据的脚本与 CI 升级后会失败。",
+    "sourceName": "Anthropic Claude Code 官方发布说明",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+    "publishedAt": "2026-12-09T20:25:55.000Z"
+  },
+  {
+    "title": "Codex CLI 0.175.0：codex exec --cloud 进脚本，/diff 覆盖整个工作树",
+    "summary": "OpenAI 北京时间 12 月 9 日发布 Codex CLI 0.175.0。新增 codex exec --cloud，可在脚本里跑云任务、恢复云端线程并以 JSON 流式输出；/diff 跨整个工作树显示已暂存、未暂存与未跟踪改动。TUI 可设 tui.max_conversation_width 限制会话宽度，插件可声明 hooks，/status 可看自定义模型提供方的速率限制。配置上 -c 与 --config 只支持旧键，codex cloud 命令移除；并修复非 ASCII 键盘布局下 Ctrl+C 失效等问题。【值得关注】云任务进脚本后 CI 可无人值守跑 Codex，上线前先在测试仓库验权限与凭据边界。",
+    "summaryFull": "OpenAI 北京时间 12 月 9 日发布 Codex CLI 0.175.0。新增 codex exec --cloud，可在脚本里跑云任务、恢复云端线程并以 JSON 流式输出；/diff 跨整个工作树显示已暂存、未暂存与未跟踪改动。TUI 可设 tui.max_conversation_width 限制会话宽度，插件可声明 hooks，/status 可看自定义模型提供方的速率限制。配置上 -c 与 --config 只支持旧键，codex cloud 命令移除；并修复非 ASCII 键盘布局下 Ctrl+C 失效等问题。【值得关注】云任务进脚本后 CI 可无人值守跑 Codex，上线前先在测试仓库验权限与凭据边界。",
+    "sourceName": "GitHub Releases（Codex）",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+    "publishedAt": "2026-12-09T01:56:07.000Z"
+  },
+  {
+    "title": "Copilot CLI 1.0.124：沙箱文件规则分平台，Computer Use 登陆 Linux",
+    "summary": "GitHub 北京时间 12 月 9 日晚发布 Copilot CLI 1.0.124。沙箱文件规则可按 Windows、Linux、macOS 分别配置，/sandbox 可直接编辑对应平台规则；Computer Use 登陆 Linux，会打开并保留桌面无障碍设置，root 运行时 Chromium 不带沙箱。远程 MCP 可只设 oauthScopes 不填 oauthClientId，ACP 模式可用 --fusion-tier 选 Fusion 档位。【值得关注】Computer Use 在 Linux 会改桌面无障碍设置且 root 下关掉 Chromium 沙箱，桌面机与镜像要先评估风险。",
+    "summaryFull": "GitHub 北京时间 12 月 9 日晚发布 Copilot CLI 1.0.124。沙箱文件规则可按 Windows、Linux、macOS 分别配置，/sandbox 可直接编辑对应平台规则；Computer Use 登陆 Linux，会打开并保留桌面无障碍设置，root 运行时 Chromium 不带沙箱。远程 MCP 可只设 oauthScopes 不填 oauthClientId，ACP 模式可用 --fusion-tier 选 Fusion 档位。【值得关注】Computer Use 在 Linux 会改桌面无障碍设置且 root 下关掉 Chromium 沙箱，桌面机与镜像要先评估风险。",
+    "sourceName": "GitHub 官方发布说明",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.124",
+    "publishedAt": "2026-12-09T15:24:44.000Z"
+  },
+  {
+    "title": "MiniMax 开源 MiniMax Code：230 任务与 Claude Code 差 0.59 分，token 少 57.1%",
+    "summary": "12 月 9 日，MiniMax 发布 MiniMax Code 技术报告，并以 MIT 协议开源核心代码。测试用同一底层模型、8 款框架各自默认配置与统一评分器跑 230 项任务，覆盖软件工程、终端、浏览器与桌面操作及检索：Claude Code 以 58.18% 居首，MiniMax Code 57.59%，差 0.59 个百分点；但单任务 Token 少 57.1%，加权成本低 55.1%。效率来自压缩历史、按需加载工具说明与合并多步操作，一组浏览器/桌面实验请求从 132 次降到 26 次。【值得关注】harness 省下的 token 已接近对标产品一半，框架选型应与模型能力分开算账。",
+    "summaryFull": "12 月 9 日，MiniMax 发布 MiniMax Code 技术报告，并以 MIT 协议开源核心代码。测试用同一底层模型、8 款框架各自默认配置与统一评分器跑 230 项任务，覆盖软件工程、终端、浏览器与桌面操作及检索：Claude Code 以 58.18% 居首，MiniMax Code 57.59%，差 0.59 个百分点；但单任务 Token 少 57.1%，加权成本低 55.1%。效率来自压缩历史、按需加载工具说明与合并多步操作，一组浏览器/桌面实验请求从 132 次降到 26 次。【值得关注】harness 省下的 token 已接近对标产品一半，框架选型应与模型能力分开算账。",
+    "sourceName": "凤凰网科技",
+    "sourceUrl": "https://www.163.com/dy/article/LDMNHI8D0556I485.html",
+    "publishedAt": "2026-12-09T00:27:19.000Z"
+  }
+]

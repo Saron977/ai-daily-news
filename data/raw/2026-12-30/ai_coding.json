@@ -1,0 +1,34 @@
+[
+  {
+    "title": "OpenCode 2.7.0 发布：移除 webfetch 工具，Code Mode 可直接调用 OpenCode API",
+    "summary": "12月29日，OpenCode 发布 v2.7.0：Code Mode 脚本可通过 fetch(\"opencode:///api/...\") 调用白名单内 API，并新增 opencode_api 权限；独立 webfetch 工具被移除，网页抓取改由 Code Mode 的 fetch() 完成，仍受 webfetch 权限控制，explore 默认允许 execute。子 Agent 会等后台任务完成后再汇报，compaction 检查点保留子 Agent 与运行中任务。【值得关注】这是带破坏性变更的升级，使用自定义 Agent 或限制 shell 权限的团队需补配 opencode_api 规则并调整抓取链路。",
+    "sourceName": "OpenCode 官方发布说明",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+    "publishedAt": "2026-12-29T08:51:22.000Z",
+    "summaryFull": "12月29日，OpenCode 发布 v2.7.0：Code Mode 脚本可通过 fetch(\"opencode:///api/...\") 调用白名单内 API，并新增 opencode_api 权限；独立 webfetch 工具被移除，网页抓取改由 Code Mode 的 fetch() 完成，仍受 webfetch 权限控制，explore 默认允许 execute。子 Agent 会等后台任务完成后再汇报，compaction 检查点保留子 Agent 与运行中任务。【值得关注】这是带破坏性变更的升级，使用自定义 Agent 或限制 shell 权限的团队需补配 opencode_api 规则并调整抓取链路。"
+  },
+  {
+    "title": "Qwen Code 0.34.0 发布：ACP 服务支持会话回退、目标控制与后台分叉子 Agent",
+    "summary": "12月29日，阿里 Qwen Code 发布 v0.34.0，Harness 驱动的 ACP 服务器新增会话回退、目标控制、侧问、会话摘要和后台分叉子 Agent；qwen serve 与 ACP 会话可自动重连丢失的 MCP 服务器并恢复工具与事件订阅；CLI 单次运行结束输出结果与退出码；Web Shell AUTO 模式可授权访问另一可信工作区；桌面端新增原生托盘任务中心。发布说明称无已知破坏性变更。【值得关注】此次更新把长任务恢复、多 Agent 与守护进程管理补齐到开源 CLI，企业接入前仍需关注新增权限授权与本地守护进程的运维边界。",
+    "sourceName": "Qwen Code 官方发布说明",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+    "publishedAt": "2026-12-29T01:00:39.000Z",
+    "summaryFull": "12月29日，阿里 Qwen Code 发布 v0.34.0，Harness 驱动的 ACP 服务器新增会话回退、目标控制、侧问、会话摘要和后台分叉子 Agent；qwen serve 与 ACP 会话可自动重连丢失的 MCP 服务器并恢复工具与事件订阅；CLI 单次运行结束输出结果与退出码；Web Shell AUTO 模式可授权访问另一可信工作区；桌面端新增原生托盘任务中心。发布说明称无已知破坏性变更。【值得关注】此次更新把长任务恢复、多 Agent 与守护进程管理补齐到开源 CLI，企业接入前仍需关注新增权限授权与本地守护进程的运维边界。"
+  },
+  {
+    "title": "Kimi K3.2 Flash 杀入 Code Arena WebDev 前五：1776 分，单任务成本约 0.3 美元",
+    "summary": "12月29日，机器之心报道，Kimi K3.2 Flash（Max 档）在 Code Arena WebDev 以 1776 分排名第五，高于 Claude Sonnet 5.5 与 Gemini 4 Neon；在 Agent Arena Index 开放权重模型中以 1245 分居首。Kimi API 已上线，每百万 token 输入 2 元、输出 8 元，缓存命中输入 0.04 元，单次任务成本中位数约 0.3 美元。官方提醒 Max 档易过度思考，日常建议 Low 或 High，且可能越出任务目录。【值得关注】国产 Flash 在 WebDev 前列与成本线同时站稳，但 1776 分来自 Max 档，日常档位仍待验证。",
+    "sourceName": "机器之心",
+    "sourceUrl": "https://www.163.com/dy/article/LFATV6PP0511AQHO.html",
+    "publishedAt": "2026-12-29T07:00:50.000Z",
+    "summaryFull": "12月29日，机器之心报道，Kimi K3.2 Flash（Max 档）在 Code Arena WebDev 以 1776 分排名第五，高于 Claude Sonnet 5.5 与 Gemini 4 Neon；在 Agent Arena Index 开放权重模型中以 1245 分居首。Kimi API 已上线，每百万 token 输入 2 元、输出 8 元，缓存命中输入 0.04 元，单次任务成本中位数约 0.3 美元。官方提醒 Max 档易过度思考，日常建议 Low 或 High，且可能越出任务目录。【值得关注】国产 Flash 在 WebDev 前列与成本线同时站稳，但 1776 分来自 Max 档，日常档位仍待验证。"
+  },
+  {
+    "title": "T3 Code 12月29日 nightly 0.1.19：长对话侧聊放宽、复用 Whisper 模型",
+    "summary": "12月29日，MIT 开源、约 11.7 万 Star 的多 Agent 控制台 T3 Code 发布 nightly 0.1.19（6978）：Claude 长对话的侧聊与分叉获得更多启动时间；回退文件时保留检查点之后初始化的子模块本地改动；Windows 关闭 Tailscale HTTPS 后远程访问会按预期移除；语音听写复用 Hex 已有的 Whisper Large v3 Turbo，省去额外 845MB 下载。该版本含 76 项改动，来自 24 位贡献者。【值得关注】T3 Code 以 MIT 许可统一控制 Claude Code、Codex 等原厂 Agent，但夜间构建改动密集，生产使用宜锁定稳定版并关注回归。",
+    "sourceName": "T3 Code 官方发布说明",
+    "sourceUrl": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.19-nightly.20261229.6978",
+    "publishedAt": "2026-12-29T13:02:54.000Z",
+    "summaryFull": "12月29日，MIT 开源、约 11.7 万 Star 的多 Agent 控制台 T3 Code 发布 nightly 0.1.19（6978）：Claude 长对话的侧聊与分叉获得更多启动时间；回退文件时保留检查点之后初始化的子模块本地改动；Windows 关闭 Tailscale HTTPS 后远程访问会按预期移除；语音听写复用 Hex 已有的 Whisper Large v3 Turbo，省去额外 845MB 下载。该版本含 76 项改动，来自 24 位贡献者。【值得关注】T3 Code 以 MIT 许可统一控制 Claude Code、Codex 等原厂 Agent，但夜间构建改动密集，生产使用宜锁定稳定版并关注回归。"
+  }
+]

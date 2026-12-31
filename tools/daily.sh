@@ -17,7 +17,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 DATE="${1:-$(date +%F)}"
-OUT="AI新闻速览_${DATE}.html"
+OUT="$(python3 tools/newspipe.py path --date "$DATE")"
 DATA="data/${DATE}.json"
 
 echo "▶ 日期：$DATE"

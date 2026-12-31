@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/17 AI Studio 年付 AI Pro 权益不同步：PRO 徽章仍在却被标 Free/Trial，模型锁定",
+    "summary": "Google AI Developers Forum 12 月 17 日帖：AI Pro（5 TB 年付）用户称订阅在 Antigravity 与 Gemini 均正常，AI Studio 却显示 Free Tier、锁住 Gemini 4 Neon，其 API key 调 gemini-4-hydrogen 也报 QUOTA。帖中引述另一同档用户称 15 日正常，16 日起 PRO 徽章仍在，但 Usage 将套餐标为 PRO TRIAL，Neon 与 Carbon 也被锁。【值得关注】同一账号各入口权益判定不一，问题在 AI Studio 后端权益同步而非订阅失效；年付用户应截图套餐页与报错并要求人工 resync。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/215097",
+    "publishedAt": "2026-12-17T06:41:26.095Z",
+    "summaryFull": "Google AI Developers Forum 12 月 17 日帖：AI Pro（5 TB 年付）用户称订阅在 Antigravity 与 Gemini 均正常，AI Studio 却显示 Free Tier、锁住 Gemini 4 Neon，其 API key 调 gemini-4-hydrogen 也报 QUOTA。帖中引述另一同档用户称 15 日正常，16 日起 PRO 徽章仍在，但 Usage 将套餐标为 PRO TRIAL，Neon 与 Carbon 也被锁。【值得关注】同一账号各入口权益判定不一，问题在 AI Studio 后端权益同步而非订阅失效；年付用户应截图套餐页与报错并要求人工 resync。"
+  },
+  {
+    "title": "12/16 用户称付 199.99 美元升 Ultra 20x 仍不足 10x：5 次重置，Carbon 周池约 9.2M token 见底",
+    "summary": "Google AI Developers Forum 12 月 16 日帖：用户称 11 月 20 日以 1.99 美元开 Pro 试用，次日补足 199.99 美元/月升 Ultra 20x。但此后 5 次重置都未获 20x 容量：5 小时额度每降 4%，7 天周额度即降 1.0%，锁定 4.0000x；Carbon 周额度约 9.2M 输出 token 即归零，0% 锁定逾 38 小时，而其他 Ultra 20x 开发者能跑两倍以上。其称转工程后仍无进展，已取消续订。【值得关注】低价 Pro 促销直升 Ultra 可能残留旧档位，账单档位与实得额度脱钩；升级用户首周应核对 5 小时与周额度扣减比并留证申诉。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/214628",
+    "publishedAt": "2026-12-16T06:52:21.483Z",
+    "summaryFull": "Google AI Developers Forum 12 月 16 日帖：用户称 11 月 20 日以 1.99 美元开 Pro 试用，次日补足 199.99 美元/月升 Ultra 20x。但此后 5 次重置都未获 20x 容量：5 小时额度每降 4%，7 天周额度即降 1.0%，锁定 4.0000x；Carbon 周额度约 9.2M 输出 token 即归零，0% 锁定逾 38 小时，而其他 Ultra 20x 开发者能跑两倍以上。其称转工程后仍无进展，已取消续订。【值得关注】低价 Pro 促销直升 Ultra 可能残留旧档位，账单档位与实得额度脱钩；升级用户首周应核对 5 小时与周额度扣减比并留证申诉。"
+  },
+  {
+    "title": "12/16 Pro 仅 1 条提示词后周额度归零：5 小时仍余 99%，Gemini 与 Claude/GPT 全被锁",
+    "summary": "Google AI Developers Forum 12 月 16 日帖：AI Pro 用户称仅发 1 条提示词后，Antigravity 的 Gemini 周额度剩 0%（1 天 5 小时后重置），5 小时仍余 99%；Claude 与 GPT 周额度同为 0%，5 小时 100% 未用。所有请求均报 Individual quota reached，退出重登、换用 Gemini 4 Neon Medium 或 Claude 仍被拦。【值得关注】5 小时充足、周池却在单条提示后归零，且两条模型池同时中招，更像配额同步错位而非用量耗尽；应先截图计时器与 Error ID，再要求 entitlement resync，勿急着重购。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/214833",
+    "publishedAt": "2026-12-16T14:52:27.303Z",
+    "summaryFull": "Google AI Developers Forum 12 月 16 日帖：AI Pro 用户称仅发 1 条提示词后，Antigravity 的 Gemini 周额度剩 0%（1 天 5 小时后重置），5 小时仍余 99%；Claude 与 GPT 周额度同为 0%，5 小时 100% 未用。所有请求均报 Individual quota reached，退出重登、换用 Gemini 4 Neon Medium 或 Claude 仍被拦。【值得关注】5 小时充足、周池却在单条提示后归零，且两条模型池同时中招，更像配额同步错位而非用量耗尽；应先截图计时器与 Error ID，再要求 entitlement resync，勿急着重购。"
+  },
+  {
+    "title": "12/17 Pro 余 5000 AI 积分且开启超额仍报额度用尽：Antigravity 2.41.1 刷新后仍被拦",
+    "summary": "Google AI Developers Forum 12 月 17 日帖：AI Pro 用户称 Antigravity 桌面版 2.41.1 仍有 5,000 AI credits、超额开关已开，周额度用尽后却仍被 Individual quota reached 拦截，无法转用积分。其测试 Carbon 与 Gemini 4 Neon 均失败，刷新与重启仍无效；此前另一帖亦称购入 500 积分并开超额仍报同样错，官方建议核对余额与两端开关并留 Error ID 反馈。【值得关注】基础额度耗尽后积分兜底不生效，Pro 用户卡在已付费却无法调用；应留存余额与开关截图、Error ID 及时间，区分桌面端与 CLI 开关后再报障。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/215111",
+    "publishedAt": "2026-12-17T07:04:36.759Z",
+    "summaryFull": "Google AI Developers Forum 12 月 17 日帖：AI Pro 用户称 Antigravity 桌面版 2.41.1 仍有 5,000 AI credits、超额开关已开，周额度用尽后却仍被 Individual quota reached 拦截，无法转用积分。其测试 Carbon 与 Gemini 4 Neon 均失败，刷新与重启仍无效；此前另一帖亦称购入 500 积分并开超额仍报同样错，官方建议核对余额与两端开关并留 Error ID 反馈。【值得关注】基础额度耗尽后积分兜底不生效，Pro 用户卡在已付费却无法调用；应留存余额与开关截图、Error ID 及时间，区分桌面端与 CLI 开关后再报障。"
+  },
+  {
+    "title": "12/16 社区热议 Gemini Pro 额度缩水：称 Antigravity 预扣后返还，周限 60–120 美元说法不一",
+    "summary": "大佬说 12 月 16 日帖《感觉 gemini pro 额度变得好低》13 条回复：发帖人称两个 Pro 账号都不够用，疑学生额度被砍。回复称并非砍额度，而是 Antigravity 对额度预扣，用完静置后会把未用部分返还，统计仍显示每周 120 美元；但也有人称静置后反而再降 1%–2%，另有回复称 Pro 周限只有约 60 美元、20x Ultra 约 750 美元。多人把矛头指向缓存命中偏低或缓存出错几分钟烧完额度，有人认为首字耗时从 10–20 秒降至 3–6 秒只是体感更费。【值得关注】社区说法不一，但都指向预扣与缓存计量让额度消耗难预测；用户可在静置后复查读数是否回补，并记录缓存命中率，不宜只凭即时百分比判断被砍额。",
+    "sourceName": "大佬说（locdd.com）",
+    "sourceUrl": "https://locdd.com/t/topic/120865",
+    "publishedAt": "2026-12-16T11:08:22.603Z",
+    "summaryFull": "大佬说 12 月 16 日帖《感觉 gemini pro 额度变得好低》13 条回复：发帖人称两个 Pro 账号都不够用，疑学生额度被砍。回复称并非砍额度，而是 Antigravity 对额度预扣，用完静置后会把未用部分返还，统计仍显示每周 120 美元；但也有人称静置后反而再降 1%–2%，另有回复称 Pro 周限只有约 60 美元、20x Ultra 约 750 美元。多人把矛头指向缓存命中偏低或缓存出错几分钟烧完额度，有人认为首字耗时从 10–20 秒降至 3–6 秒只是体感更费。【值得关注】社区说法不一，但都指向预扣与缓存计量让额度消耗难预测；用户可在静置后复查读数是否回补，并记录缓存命中率，不宜只凭即时百分比判断被砍额。"
+  }
+]

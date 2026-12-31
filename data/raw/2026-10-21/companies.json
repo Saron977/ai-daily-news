@@ -1,0 +1,70 @@
+{
+  "anthropic": [
+    {
+      "title": "Anthropic 上半年净亏 807 亿美元：720 亿系会计计提，营收 163 亿",
+      "summary": "《华尔街日报》10 月 20 日援引 Anthropic IPO 招股书草案报道，公司 2026 年上半年净亏损 807 亿美元，去年同期为 130 亿美元，其中 720 亿美元来自可转换票据等融资工具估值变动的会计计提；上半年营收从 11 亿美元增至 163 亿美元，算力与基础设施支出近 90 亿美元。报道称其未来十年算力承诺逾 5180 亿美元，总承诺规模或超 6000 亿美元，公司预计数周内公开递交上市文件。【值得关注】亏损大半是账面计提，但数千亿美元级刚性算力承诺会把估值谈判压向现金流；若这次 IPO 定价遇冷，整个 AI 板块的融资成本都会跟着上移。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/015/642.htm",
+      "publishedAt": "2026-10-21T00:17:31.000Z",
+      "summaryFull": "《华尔街日报》10 月 20 日援引 Anthropic IPO 招股书草案报道，公司 2026 年上半年净亏损 807 亿美元，去年同期为 130 亿美元，其中 720 亿美元来自可转换票据等融资工具估值变动的会计计提；上半年营收从 11 亿美元增至 163 亿美元，算力与基础设施支出近 90 亿美元。报道称其未来十年算力承诺逾 5180 亿美元，总承诺规模或超 6000 亿美元，公司预计数周内公开递交上市文件。【值得关注】亏损大半是账面计提，但数千亿美元级刚性算力承诺会把估值谈判压向现金流；若这次 IPO 定价遇冷，整个 AI 板块的融资成本都会跟着上移。"
+    },
+    {
+      "title": "Claude 64 小时设计 31.8 万个蛋白，17 个通过实验验证",
+      "summary": "Anthropic 10 月 20 日发布研究：内部研究模型在 Claude Science 中主要自主运行 64 小时、仅接受 4 次追加指令，针对 4 种蝎毒神经毒素生成 318,484 个微结合蛋白设计，自选 180 个、团队补 31 个送 Adaptyv Bio 与 Twist Bioscience 实测，211 个中 17 个达标，全部设计与数据公开。【值得关注】它把“假设—设计—送检—写报告”压进不到三天，说明 AI 生命科学的瓶颈已从模型能力转向湿实验通量；17/211 的命中率不高，却足以把 CRO 变成模型的下游产线。",
+      "sourceName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "summaryFull": "Anthropic 10 月 20 日发布研究：内部研究模型在 Claude Science 中主要自主运行 64 小时、仅接受 4 次追加指令，针对 4 种蝎毒神经毒素生成 318,484 个微结合蛋白设计，自选 180 个、团队补 31 个送 Adaptyv Bio 与 Twist Bioscience 实测，211 个中 17 个达标，全部设计与数据公开。【值得关注】它把“假设—设计—送检—写报告”压进不到三天，说明 AI 生命科学的瓶颈已从模型能力转向湿实验通量；17/211 的命中率不高，却足以把 CRO 变成模型的下游产线。"
+    },
+    {
+      "title": "Claude Opus 5.5 与 Sonnet 5.5 接入谷歌 Antigravity 平台",
+      "summary": "谷歌 10 月 21 日宣布，Claude Opus 5.5 与 Claude Sonnet 5.5 已接入其智能体开发平台 Antigravity，开发者可在其中直接调用这两款模型。Opus 5.5 于 9 月 22 日发布，Anthropic 称其典型负载成本比 Opus 5 低 40%，输入/输出为每百万 token 4 美元与 20 美元，缓存读取 0.2 美元、降 60%，输出速度提升三成以上；Sonnet 5.5 定位更快更便宜。【值得关注】旗舰模型发布一个月内进入谷歌的开发平台，等于把“模型选择”从平台绑定变成按成本切换；对 Anthropic 而言，多云分发也是换取算力与分成议价权的筹码。",
+      "sourceName": "财联社",
+      "sourceUrl": "https://www.cls.cn/detail/2510401",
+      "publishedAt": "2026-10-20T19:27:14.000Z",
+      "summaryFull": "谷歌 10 月 21 日宣布，Claude Opus 5.5 与 Claude Sonnet 5.5 已接入其智能体开发平台 Antigravity，开发者可在其中直接调用这两款模型。Opus 5.5 于 9 月 22 日发布，Anthropic 称其典型负载成本比 Opus 5 低 40%，输入/输出为每百万 token 4 美元与 20 美元，缓存读取 0.2 美元、降 60%，输出速度提升三成以上；Sonnet 5.5 定位更快更便宜。【值得关注】旗舰模型发布一个月内进入谷歌的开发平台，等于把“模型选择”从平台绑定变成按成本切换；对 Anthropic 而言，多云分发也是换取算力与分成议价权的筹码。"
+    },
+    {
+      "title": "Claude 不到 30 分钟破解 26 年悬案：NIST 曲线种子源自 1997 年时间戳",
+      "summary": "Anthropic 10 月 16 日披露，内部研究模型用不到 30 分钟追出 NIST P-192、P-224、P-256、P-384、P-521 五条标准椭圆曲线“种子”的来源：它们并非哈希，而是 1990 年代 C 库伪随机数生成器 lrand48 的输出，反推初值对应 1997 至 1998 年的 Unix 时间戳，P-256 种子对应 1997 年 8 月 16 日第 1842 个候选值。团队已公开复现代码，并强调未破解 ECDSA、用户无需采取措施。【值得关注】被削弱的不是曲线本身，而是“种子不可解释”这一信任假设；这也是模型自主产出可复现科学发现的一次干净样本。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/014/191.htm",
+      "publishedAt": "2026-10-16T22:53:05.000Z",
+      "summaryFull": "Anthropic 10 月 16 日披露，内部研究模型用不到 30 分钟追出 NIST P-192、P-224、P-256、P-384、P-521 五条标准椭圆曲线“种子”的来源：它们并非哈希，而是 1990 年代 C 库伪随机数生成器 lrand48 的输出，反推初值对应 1997 至 1998 年的 Unix 时间戳，P-256 种子对应 1997 年 8 月 16 日第 1842 个候选值。团队已公开复现代码，并强调未破解 ECDSA、用户无需采取措施。【值得关注】被削弱的不是曲线本身，而是“种子不可解释”这一信任假设；这也是模型自主产出可复现科学发现的一次干净样本。"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 收购 Orchestra Bio：累融 2000 万美元，团队并入 Rosalind",
+      "summary": "OpenAI 于当地时间 10 月 20 日宣布收购成立四年的生物医药 AI 平台 Orchestra Bio，交易金额未披露。该公司用 AI 智能体帮药企管理临床试验排期、研发资金追踪等碎活；截至 2025 年已从 a16z、Atria、8VC 等募资约 2000 万美元。收购后团队与技术并入 OpenAI 生命科学项目 Rosalind，其模型与 Rosalind Workbench 已服务莫德纳、诺和诺德等客户。【值得关注】这是 OpenAI 把“替药企跑流程”的执行层收进自身体系，Rosalind 由模型供应商变成端到端平台，与 Anthropic 在制药业的争夺将从模型能力转向工作流绑定。",
+      "summaryFull": "OpenAI 于当地时间 10 月 20 日宣布收购成立四年的生物医药 AI 平台 Orchestra Bio，交易金额未披露。该公司用 AI 智能体帮药企管理临床试验排期、研发资金追踪等碎活；截至 2025 年已从 a16z、Atria、8VC 等募资约 2000 万美元。收购后团队与技术并入 OpenAI 生命科学项目 Rosalind，其模型与 Rosalind Workbench 已服务莫德纳、诺和诺德等客户。【值得关注】这是 OpenAI 把“替药企跑流程”的执行层收进自身体系，Rosalind 由模型供应商变成端到端平台，与 Anthropic 在制药业的争夺将从模型能力转向工作流绑定。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://m.ithome.com/html/1015621.htm",
+      "publishedAt": "2026-10-20T22:51:00.000Z"
+    },
+    {
+      "title": "ChatGPT 上线锁定聊天：四位 PIN 或生物识别，重置即全删",
+      "summary": "OpenAI 10 月 20 日宣布为 ChatGPT 上线“锁定聊天”：用户可用四位 PIN 或 Face ID/Touch ID 保护敏感对话；锁定后移入独立分区，与常规历史、置顶和搜索结果隔离，并有独立记忆空间，新信息不会串入普通对话。重置 PIN 会永久删除全部锁定内容且不可恢复。功能面向 Free 至 Enterprise/Edu 全套餐逐步推送，但不等于端到端加密，也不改变数据保留与训练设置。【值得关注】它补上了共用设备、公共场合的隐私短板，但 OpenAI 明确不做加密隔离，说明优先级仍是可运维与合规留痕，而非绝对私密。",
+      "summaryFull": "OpenAI 10 月 20 日宣布为 ChatGPT 上线“锁定聊天”：用户可用四位 PIN 或 Face ID/Touch ID 保护敏感对话；锁定后移入独立分区，与常规历史、置顶和搜索结果隔离，并有独立记忆空间，新信息不会串入普通对话。重置 PIN 会永久删除全部锁定内容且不可恢复。功能面向 Free 至 Enterprise/Edu 全套餐逐步推送，但不等于端到端加密，也不改变数据保留与训练设置。【值得关注】它补上了共用设备、公共场合的隐私短板，但 OpenAI 明确不做加密隔离，说明优先级仍是可运维与合规留痕，而非绝对私密。",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/10/20/chatgpt-now-lets-you-lock-your-chats/",
+      "publishedAt": "2026-10-20T18:36:53.000Z"
+    },
+    {
+      "title": "OpenAI 低资源语言评测：COBOL 迁移最高 97.9%，前代仅 5.4%",
+      "summary": "OpenAI 10 月 20 日发布低资源编程语言研究报告。MultiLangBench 要求用 20 种语言从零构建兼容 SQLite 的数据库引擎，GPT-6 Astra 平均通过率 87.4%，远高于 GPT-5.6 Sol 的 26.8%，COBOL 从 10.9% 升至 72.1%。在保持业务行为不变的 COBOL 迁移评测中，GPT-6.1 Sol 低推理强度准确率 86.6%，高推理强度达 97.9%，接近评测上限，但生产落地仍需专家审查。【值得关注】COBOL 支撑逾四成网上银行与九成 ATM 交易，97.9% 让核心系统现代化从“不敢动”变成“可试点”，字节级一致要求也决定人机复核短期不会消失。",
+      "summaryFull": "OpenAI 10 月 20 日发布低资源编程语言研究报告。MultiLangBench 要求用 20 种语言从零构建兼容 SQLite 的数据库引擎，GPT-6 Astra 平均通过率 87.4%，远高于 GPT-5.6 Sol 的 26.8%，COBOL 从 10.9% 升至 72.1%。在保持业务行为不变的 COBOL 迁移评测中，GPT-6.1 Sol 低推理强度准确率 86.6%，高推理强度达 97.9%，接近评测上限，但生产落地仍需专家审查。【值得关注】COBOL 支撑逾四成网上银行与九成 ATM 交易，97.9% 让核心系统现代化从“不敢动”变成“可试点”，字节级一致要求也决定人机复核短期不会消失。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://m.ithome.com/html/1015633.htm",
+      "publishedAt": "2026-10-20T23:45:00.000Z"
+    },
+    {
+      "title": "ChatGPT 上线 Slides：可协作导出 PPT，仅 Pro/Business/Enterprise 可用",
+      "summary": "OpenAI 10 月 20 日在 ChatGPT 中上线 Slides：可基于对话、上传文件或大纲生成演示文稿，也支持内置模板；团队能实时协同编辑、评论，并可指令 ChatGPT 按反馈自动修改；成品可在 PowerPoint、Google Slides 打开，或导出 PDF 与 .pptx。Slides 隶属 ChatGPT Space，仅向 Pro、Business、Enterprise 开放，Plus 与免费用户暂不可用。【值得关注】OpenAI 把竞争从“生成内容”推进到“多人协作的交付物”，直接对标 Google Slides 与 Microsoft 365；把 Plus 挡在门外，说明企业级变现优先于用户规模。",
+      "summaryFull": "OpenAI 10 月 20 日在 ChatGPT 中上线 Slides：可基于对话、上传文件或大纲生成演示文稿，也支持内置模板；团队能实时协同编辑、评论，并可指令 ChatGPT 按反馈自动修改；成品可在 PowerPoint、Google Slides 打开，或导出 PDF 与 .pptx。Slides 隶属 ChatGPT Space，仅向 Pro、Business、Enterprise 开放，Plus 与免费用户暂不可用。【值得关注】OpenAI 把竞争从“生成内容”推进到“多人协作的交付物”，直接对标 Google Slides 与 Microsoft 365；把 Plus 挡在门外，说明企业级变现优先于用户规模。",
+      "sourceName": "凤凰网科技",
+      "sourceUrl": "https://tech.ifeng.com/c/8xNQCTuCdcz",
+      "publishedAt": "2026-10-20T06:30:16.000Z"
+    }
+  ]
+}

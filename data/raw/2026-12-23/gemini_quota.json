@@ -1,0 +1,42 @@
+[
+  {
+    "title": "12/22 Gemini 客户端灰度测试闲时提额：12–22 时 PT 限额更高，对应北京时间 4–14 时",
+    "summary": "IT之家 12 月 22 日报道，网友晒出的客户端弹窗显示 Gemini 正灰度测试“限时畅享更高用量限额”：太平洋时间中午 12 点至晚上 10 点（PST、UTC-8，对应北京时间凌晨 4 点至 14 点）可享更高额度。谷歌尚未公布提升幅度、适用套餐、覆盖地区与开放时间，官方也未公开确认，帮助页此前仅称限额会随测试、容量和用户活动调整。报道并引 Wokey.ai 测试称，12 月 1 日 Gemini 4 Carbon 扣除倍率从 1.5 倍官方 API 定价升至 3 倍，Neon 与 Hydrogen 未下调。【值得关注】这是 Gemini 应用按时段差异化限额的灰度信号，但幅度与范围未定，闲时余量只宜作临时窗口。",
+    "sourceName": "IT之家",
+    "sourceUrl": "https://www.sohu.com/a/1118382398_114760",
+    "publishedAt": "2026-12-22T11:45:00.000Z",
+    "summaryFull": "IT之家 12 月 22 日报道，网友晒出的客户端弹窗显示 Gemini 正灰度测试“限时畅享更高用量限额”：太平洋时间中午 12 点至晚上 10 点（PST、UTC-8，对应北京时间凌晨 4 点至 14 点）可享更高额度。谷歌尚未公布提升幅度、适用套餐、覆盖地区与开放时间，官方也未公开确认，帮助页此前仅称限额会随测试、容量和用户活动调整。报道并引 Wokey.ai 测试称，12 月 1 日 Gemini 4 Carbon 扣除倍率从 1.5 倍官方 API 定价升至 3 倍，Neon 与 Hydrogen 未下调。【值得关注】这是 Gemini 应用按时段差异化限额的灰度信号，但幅度与范围未定，闲时余量只宜作临时窗口。"
+  },
+  {
+    "title": "12/22 AI Studio 修复 Ultra 触日限时误弹升级提示：版主称已部署更新，请刷新重试",
+    "summary": "Google AI Developers Forum 12 月 22 日帖：在实测 AI Studio 每日 token 限额（Free 对比 Ultra）长帖中，版主 Payal_Sharma2 回复称，官方近期已部署更新，修复 Ultra 订阅者触达每日限额时出现的升级提示，请刷新 AI Studio，若仍出现继续反馈。用户 Gladiator7G 回应称存在误解：Pro 与 Ultra 限额极低，TPD 仍在干扰正常工作流，问题不只是提示文案；帖中未给更新后的额度数值。【值得关注】官方只确认修的是触限后的升级引导提示，未承认放宽 Pro/Ultra 的 TPD，提示消失不等于额度提升。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/210752/16",
+    "publishedAt": "2026-12-22T11:45:45.280Z",
+    "summaryFull": "Google AI Developers Forum 12 月 22 日帖：在实测 AI Studio 每日 token 限额（Free 对比 Ultra）长帖中，版主 Payal_Sharma2 回复称，官方近期已部署更新，修复 Ultra 订阅者触达每日限额时出现的升级提示，请刷新 AI Studio，若仍出现继续反馈。用户 Gladiator7G 回应称存在误解：Pro 与 Ultra 限额极低，TPD 仍在干扰正常工作流，问题不只是提示文案；帖中未给更新后的额度数值。【值得关注】官方只确认修的是触限后的升级引导提示，未承认放宽 Pro/Ultra 的 TPD，提示消失不等于额度提升。"
+  },
+  {
+    "title": "12/22 Ultra 20TB 实测 8.26M 非缓存 token 耗 19% 周额：轻模型 63 次调用再掉 3%",
+    "summary": "Google AI Developers Forum 12/22 帖：Ultra 用户 Richard_Kim 称，Antigravity CLI 1.6.2 未开 AI Credits，12 月 20 日两段共耗约 8.26M 非缓存 token，周额 0%→16%→19%。首段 614 次调用、非缓存约 685 万 token；次段仅 Hydrogen/Helium、无 Carbon/Opus，63 次调用耗约 140 万 token，再扣 3%。按轻模型外推整周仅约 46.8M token，疑为档位或计量错误。【值得关注】零 Carbon/Opus 窗口仍扣 3%，若账本无误，更像扣费权重或档位问题，宜留账本与截图报后台核对。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/217035",
+    "publishedAt": "2026-12-22T14:54:33.698Z",
+    "summaryFull": "Google AI Developers Forum 12/22 帖：Ultra 用户 Richard_Kim 称，Antigravity CLI 1.6.2 未开 AI Credits，12 月 20 日两段共耗约 8.26M 非缓存 token，周额 0%→16%→19%。首段 614 次调用、非缓存约 685 万 token；次段仅 Hydrogen/Helium、无 Carbon/Opus，63 次调用耗约 140 万 token，再扣 3%。按轻模型外推整周仅约 46.8M token，疑为档位或计量错误。【值得关注】零 Carbon/Opus 窗口仍扣 3%，若账本无误，更像扣费权重或档位问题，宜留账本与截图报后台核对。"
+  },
+  {
+    "title": "12/23 论坛回复否认 12/1 额度削减：Ultra 基线随容量调整，未公布前缀缓存修复",
+    "summary": "Google AI Developers Forum 12/22 帖：Ultra 用户称周额蒸发后，论坛回复者 Rebbanpalli_Naveen 称无法查看日志或恢复额度；Ultra 每 5 小时刷新，触周上限须等周重置；用量按模型档位、思考强度、上下文、工具调用规模计，基线限额可随容量调整。其称发布说明未宣布 12 月 1 日削减额度或修复前缀缓存；Gemini 3.1 Pro 与 3.8 Flash 仅 Enterprise 可用，改用 12 月 18 日上线的 Helium 或 Neon/Carbon 低中思考强度可少扣重模型额度。【值得关注】社区回复非官方公告：否认公告削减、承认基线可调；宜压低重模型用量并带日志报障。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/214966/7",
+    "publishedAt": "2026-12-22T20:14:10.514Z",
+    "summaryFull": "Google AI Developers Forum 12/22 帖：Ultra 用户称周额蒸发后，论坛回复者 Rebbanpalli_Naveen 称无法查看日志或恢复额度；Ultra 每 5 小时刷新，触周上限须等周重置；用量按模型档位、思考强度、上下文、工具调用规模计，基线限额可随容量调整。其称发布说明未宣布 12 月 1 日削减额度或修复前缀缓存；Gemini 3.1 Pro 与 3.8 Flash 仅 Enterprise 可用，改用 12 月 18 日上线的 Helium 或 Neon/Carbon 低中思考强度可少扣重模型额度。【值得关注】社区回复非官方公告：否认公告削减、承认基线可调；宜压低重模型用量并带日志报障。"
+  },
+  {
+    "title": "12/23 论坛回复者：Ultra 周额不随闲置回补，未用完的 5 小时窗口不补周池",
+    "summary": "Google AI Developers Forum 12 月 22 日回复：针对 Ultra 用户要求恢复闲置时自动滚动周限的帖子，论坛回复者 Rebbanpalli_Naveen 称，按现行 Plans，5 小时池每 5 小时刷新，周限跟踪周窗口累计用量并在完整倒计时结束后才重置；离开可让 5 小时池回到 100%，但闲置的 5 小时窗口不回补周限。其称限额可随容量管理调整，若倒计时归零仍未重置应反馈核查。发帖用户回应称这等于确认 Google 悄然取消 Ultra 原有滚动周额恢复且无公告。【值得关注】若该口径稳定执行，AFK 攒 5 小时池无意义，周限触顶只能等完整 7 天计时归零，只有倒计时到点未重置才算故障。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/216780/2",
+    "publishedAt": "2026-12-22T17:33:13.027Z",
+    "summaryFull": "Google AI Developers Forum 12 月 22 日回复：针对 Ultra 用户要求恢复闲置时自动滚动周限的帖子，论坛回复者 Rebbanpalli_Naveen 称，按现行 Plans，5 小时池每 5 小时刷新，周限跟踪周窗口累计用量并在完整倒计时结束后才重置；离开可让 5 小时池回到 100%，但闲置的 5 小时窗口不回补周限。其称限额可随容量管理调整，若倒计时归零仍未重置应反馈核查。发帖用户回应称这等于确认 Google 悄然取消 Ultra 原有滚动周额恢复且无公告。【值得关注】若该口径稳定执行，AFK 攒 5 小时池无意义，周限触顶只能等完整 7 天计时归零，只有倒计时到点未重置才算故障。"
+  }
+]

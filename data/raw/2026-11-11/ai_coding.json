@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Gemini 4 Carbon 上线：CursorBench 4.0 登顶，Antigravity 预览 /swarm",
+    "summary": "谷歌正式推出 Gemini 4 Carbon，面向开发者、企业与科学家，主打复杂多步骤编码与调试、长周期智能体工作流；日常软件工程仍建议用 Gemini 4 Argon。官方称其在 CursorBench 4.0、WANDR 与 Zapier AutomationBench 均列第一，单任务成本比次优同类模型低 2 倍以上；首发价与 Argon 相同，每百万输入 2 美元、输出 10 美元。Antigravity 同步预览 /swarm：单个提示词转为协同智能体团队，Carbon 负责架构、协调与审计，搭配轻量模型与对抗性验证器。【值得关注】多智能体编排把写代码变成调度问题，成本与审查链路会比模型分数更早决定团队是否敢用。",
+    "summaryFull": "谷歌正式推出 Gemini 4 Carbon，面向开发者、企业与科学家，主打复杂多步骤编码与调试、长周期智能体工作流；日常软件工程仍建议用 Gemini 4 Argon。官方称其在 CursorBench 4.0、WANDR 与 Zapier AutomationBench 均列第一，单任务成本比次优同类模型低 2 倍以上；首发价与 Argon 相同，每百万输入 2 美元、输出 10 美元。Antigravity 同步预览 /swarm：单个提示词转为协同智能体团队，Carbon 负责架构、协调与审计，搭配轻量模型与对抗性验证器。【值得关注】多智能体编排把写代码变成调度问题，成本与审查链路会比模型分数更早决定团队是否敢用。",
+    "sourceName": "谷歌黑板报",
+    "sourceUrl": "https://news.qq.com/rain/a/20261111A019OU00",
+    "publishedAt": "2026-11-10T17:23:00.000Z"
+  },
+  {
+    "title": "美团开源 LongCat-2.5：1.6 万亿参数、百万上下文，MIT 协议可商用",
+    "summary": "美团正式开源 LongCat-2.5，采用 MIT 协议，可商用部署与二次训练、无需额外授权。模型面向长程智能体任务，总参数 1.6 万亿、每 token 激活约 480 亿，支持 100 万 token 上下文；官方称复杂代码库开发、完整项目构建与 Visual Coding 的端到端交付均有明显提升。推理用 W4A4（权重与激活均 4 bit），针对单卡不足 80GB 的国产算力优化长序列训练，单卡吞吐较 DDP 基线提升 86%。权重已上 Hugging Face。【值得关注】MIT 权重让万亿参数编码底座可进私有环境，门槛在显存与量化工程，评估应先跑自家仓库。",
+    "summaryFull": "美团正式开源 LongCat-2.5，采用 MIT 协议，可商用部署与二次训练、无需额外授权。模型面向长程智能体任务，总参数 1.6 万亿、每 token 激活约 480 亿，支持 100 万 token 上下文；官方称复杂代码库开发、完整项目构建与 Visual Coding 的端到端交付均有明显提升。推理用 W4A4（权重与激活均 4 bit），针对单卡不足 80GB 的国产算力优化长序列训练，单卡吞吐较 DDP 基线提升 86%。权重已上 Hugging Face。【值得关注】MIT 权重让万亿参数编码底座可进私有环境，门槛在显存与量化工程，评估应先跑自家仓库。",
+    "sourceName": "美团技术团队",
+    "sourceUrl": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
+    "publishedAt": "2026-11-10T02:00:00.000Z"
+  },
+  {
+    "title": "Kiro IDE 1.4.154 上线 Approve for me：模型代批常规操作、拦截危险动作",
+    "summary": "Kiro 11 月 10 日发布 IDE 1.4.154，新增 Approve for me 权限模式：先按既有 deny/ask/allow 规则判定，规则未覆盖的动作交给模型——安全则放行、危险则拦截、不确定转人工确认。Autopilot 开关改为权限模式菜单，含 Supervised、Accept file changes（原 Autopilot）与 Approve for me，可设为新会话默认。同版加入组织托管设置、Memory 视图排序筛选与 workflow 运行改进，并修复停止回合、spec 任务与工作区信任问题。【值得关注】审批从全手动转向模型预审，团队需把放行边界写进规则，否则自动化会跑在审计前面。",
+    "summaryFull": "Kiro 11 月 10 日发布 IDE 1.4.154，新增 Approve for me 权限模式：先按既有 deny/ask/allow 规则判定，规则未覆盖的动作交给模型——安全则放行、危险则拦截、不确定转人工确认。Autopilot 开关改为权限模式菜单，含 Supervised、Accept file changes（原 Autopilot）与 Approve for me，可设为新会话默认。同版加入组织托管设置、Memory 视图排序筛选与 workflow 运行改进，并修复停止回合、spec 任务与工作区信任问题。【值得关注】审批从全手动转向模型预审，团队需把放行边界写进规则，否则自动化会跑在审计前面。",
+    "sourceName": "Kiro 官方更新日志",
+    "sourceUrl": "https://kiro.dev/changelog/ide/1-4-154/",
+    "publishedAt": "2026-11-10T02:00:00.000Z"
+  }
+]

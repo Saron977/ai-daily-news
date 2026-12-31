@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/08 AI Studio 每日 token 上限实测：Ultra 25.8M，约免费版 6.4 倍",
+    "summary": "Google AI 开发者论坛 12 月 7 日帖：Ultra 订阅者称 AI Studio 不显示用量也不公布每日 token 上限，只能自测。其以约 93 万 token 代码库、Thinking 设 Medium 逐条压测：Ultra（$99.99）跑 3.8-flash 完成 26 段对话共 25.80M raw（31.68M 五倍加权），免费版同模型仅 4.01M，约 6.4 倍；各模型额度独立，免费号打满 Hydrogen 后换 3.8-flash 仍能用 4 段；工作日峰值把上限压低约 25~30%；安全拦截仍计入日限。【值得关注】官方既不给日限数字也无进度条，额度只能靠自测反推，付费用户无法预判何时被锁。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/benchmark-diy-meter-measured-ai-studio-daily-token-limits-free-vs-ultra-and-why-ai-studio-needs-the-gemini-apps-usage-limits-ui/210752",
+    "publishedAt": "2026-12-07T20:06:47.000Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 7 日帖：Ultra 订阅者称 AI Studio 不显示用量也不公布每日 token 上限，只能自测。其以约 93 万 token 代码库、Thinking 设 Medium 逐条压测：Ultra（$99.99）跑 3.8-flash 完成 26 段对话共 25.80M raw（31.68M 五倍加权），免费版同模型仅 4.01M，约 6.4 倍；各模型额度独立，免费号打满 Hydrogen 后换 3.8-flash 仍能用 4 段；工作日峰值把上限压低约 25~30%；安全拦截仍计入日限。【值得关注】官方既不给日限数字也无进度条，额度只能靠自测反推，付费用户无法预判何时被锁。"
+  },
+  {
+    "title": "12/08 Ultra 5x 周重置被推到 12/12，额度又在 12/07 瞬间清零",
+    "summary": "Google AI Developers Forum 12 月 8 日帖：Google AI Ultra（英国）用户称，原定 12 月 8 日（周二）的周额度重置被平移到约 12 月 12 日，且周额度在 12 月 7 日 19:00 UTC 前后再次清零、账号被锁。跟帖分析指 12 月 5 日 22:05 UTC 的全员重置同时重启了 7 天计时器，因此 12/8 的刷新被推到约 12/12 22:00 UTC，与用户看到的约 6 天倒计时吻合；额度瞬耗被列为独立问题。【值得关注】补额顺手重启计时器会把即将到期的周周期整体后移，付费用户原本固定的刷新节奏反而被打乱。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/google-ai-ultra-5x-weekly-reset-pushed-back-instant-quota-drain-after-dec-5-6-reset/210757",
+    "publishedAt": "2026-12-07T20:17:54.196Z",
+    "summaryFull": "Google AI Developers Forum 12 月 8 日帖：Google AI Ultra（英国）用户称，原定 12 月 8 日（周二）的周额度重置被平移到约 12 月 12 日，且周额度在 12 月 7 日 19:00 UTC 前后再次清零、账号被锁。跟帖分析指 12 月 5 日 22:05 UTC 的全员重置同时重启了 7 天计时器，因此 12/8 的刷新被推到约 12/12 22:00 UTC，与用户看到的约 6 天倒计时吻合；额度瞬耗被列为独立问题。【值得关注】补额顺手重启计时器会把即将到期的周周期整体后移，付费用户原本固定的刷新节奏反而被打乱。"
+  },
+  {
+    "title": "12/07 Gemini Pro 周额度再缩水：周限约只够两个 5 小时窗口",
+    "summary": "CocoLoop AI 社区 12 月 7 日帖：多名用户反映 Gemini Pro 额度本周再度缩水。有人用的是 Gemini 4 Hydrogen 而非 Carbon，随手几个任务就把 5 小时额度用光；有人测算周额度大约只够两个 5 小时窗口，认真干一天就见底；Antigravity 付费用户称 Pro 体感已接近免费档。跟帖有人称周二下午额度即耗尽，并讨论年付用户是否开小号轮换。【值得关注】若周限真只够两个 5 小时窗口，Pro 相对免费层的价值已被压得很薄，续费松动会先于官方说明出现。",
+    "sourceName": "CocoLoop AI 社区",
+    "sourceUrl": "https://www.cocoloop.cn/t/topic/27690",
+    "publishedAt": "2026-12-07T12:01:10.401Z",
+    "summaryFull": "CocoLoop AI 社区 12 月 7 日帖：多名用户反映 Gemini Pro 额度本周再度缩水。有人用的是 Gemini 4 Hydrogen 而非 Carbon，随手几个任务就把 5 小时额度用光；有人测算周额度大约只够两个 5 小时窗口，认真干一天就见底；Antigravity 付费用户称 Pro 体感已接近免费档。跟帖有人称周二下午额度即耗尽，并讨论年付用户是否开小号轮换。【值得关注】若周限真只够两个 5 小时窗口，Pro 相对免费层的价值已被压得很薄，续费松动会先于官方说明出现。"
+  },
+  {
+    "title": "12/08 AI Ultra 月初重置后周额度暗降约 40%：20x 由 2200 降到 1300",
+    "summary": "Yahoo 新闻 12 月 8 日转载 PC3 Magazine：Google AI Ultra 订户质疑月初额度重置后，谷歌在未明确告知下把每周可用额度削减约 40%。有用户按标准 API 权重比对重置前后，旗舰 20x 由每周约 2,200 个 API 等值单位降至接近 1,300，5x 降至每周 325；5 小时限制也被指可能只是削峰而非保护用户。报道猜测与 Gemini 4 Live 等新模型带来的负载有关，但属外界推测。【值得关注】官方始终没有额度变更说明，缩水只能由用户自测发现，高阶订阅的额度透明度正成为续费信任的关键。",
+    "sourceName": "PC3 Magazine（Yahoo 新闻转载）",
+    "sourceUrl": "https://hk.news.yahoo.com/%E6%9C%88%E5%88%9D-gemini-%E9%87%8D%E7%BD%AE%E7%94%A8%E9%87%8F-%E6%9C%89-ai-003021138.html",
+    "publishedAt": "2026-12-08T00:30:21.000Z",
+    "summaryFull": "Yahoo 新闻 12 月 8 日转载 PC3 Magazine：Google AI Ultra 订户质疑月初额度重置后，谷歌在未明确告知下把每周可用额度削减约 40%。有用户按标准 API 权重比对重置前后，旗舰 20x 由每周约 2,200 个 API 等值单位降至接近 1,300，5x 降至每周 325；5 小时限制也被指可能只是削峰而非保护用户。报道猜测与 Gemini 4 Live 等新模型带来的负载有关，但属外界推测。【值得关注】官方始终没有额度变更说明，缩水只能由用户自测发现，高阶订阅的额度透明度正成为续费信任的关键。"
+  }
+]

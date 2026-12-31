@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Gemini Live 语速滑块推送稳定版：0.75–2 倍可调，新增 6 个音色",
+    "summary": "9to5Google 12月17日报道，谷歌在 Android 与 iOS 版 Gemini 应用中向稳定版用户推送 Gemini Live 语速滑块，可在 0.75 至 2 倍之间以 0.05 倍为步长调节；语音设置页改为横滑音色卡，美式英语共 10 种音色，其中 Koda、Horizon、Mist、Eris、Axis、Equinox 6 种为新增。【值得关注】语速滑块从灰度测试进入稳定版，意味着 Gemini Live 1 新音频模型配套的交互正在定型，实时语音的可控性提升，也更适合通勤、学习和听读等场景。",
+    "summaryFull": "9to5Google 12月17日报道，谷歌在 Android 与 iOS 版 Gemini 应用中向稳定版用户推送 Gemini Live 语速滑块，可在 0.75 至 2 倍之间以 0.05 倍为步长调节；语音设置页改为横滑音色卡，美式英语共 10 种音色，其中 Koda、Horizon、Mist、Eris、Axis、Equinox 6 种为新增。【值得关注】语速滑块从灰度测试进入稳定版，意味着 Gemini Live 1 新音频模型配套的交互正在定型，实时语音的可控性提升，也更适合通勤、学习和听读等场景。",
+    "sourceName": "9to5Google",
+    "sourceUrl": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+    "publishedAt": "2026-12-17T19:41:43.000Z"
+  },
+  {
+    "title": "Gemini Helium 现身 Antigravity 内部版：API 新增 MAX 思考档，或定位 Flash-Lite",
+    "summary": "TestingCatalog 12月17日报道，Antigravity 最新内部构建中出现 gemini-helium-medium 模型标识，公开的 Gemini API 定义也新增 MAX 思考档。文章称 Helium 早先被指可能为 Flash-Lite 级模型，也可能只是另一检查点，正式名称与发布时间未定；Antigravity 代理选择器还新增 Agents 分类，出现 Main agent 与 Firebase Rules Auditor。【值得关注】若 Helium 与 MAX 档位落地，谷歌将在 Gemini 4 之外补齐更轻量或更深推理的档位，但目前仅是客户端线索，未获官方确认。",
+    "summaryFull": "TestingCatalog 12月17日报道，Antigravity 最新内部构建中出现 gemini-helium-medium 模型标识，公开的 Gemini API 定义也新增 MAX 思考档。文章称 Helium 早先被指可能为 Flash-Lite 级模型，也可能只是另一检查点，正式名称与发布时间未定；Antigravity 代理选择器还新增 Agents 分类，出现 Main agent 与 Firebase Rules Auditor。【值得关注】若 Helium 与 MAX 档位落地，谷歌将在 Gemini 4 之外补齐更轻量或更深推理的档位，但目前仅是客户端线索，未获官方确认。",
+    "sourceName": "TestingCatalog",
+    "sourceUrl": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+    "publishedAt": "2026-12-17T16:22:39.000Z"
+  },
+  {
+    "title": "Polestar 4 接入 Gemini：32 项车载语音指令可调悬架、充电与座舱",
+    "summary": "Polestar 与谷歌12月17日宣布，在搭载 Google built-in 的 Polestar 4 上推出基于 Gemini 的 Custom Vehicle Actions（CVA），首发支持 32 项上下文语音指令。驾驶员可用自然语言调节悬架软硬、转向响应、驾驶模式与单踏板，设置充电上限和电流、露营模式，并控制氛围灯、空气净化等座舱功能，此前这些操作需通过触摸屏完成。【值得关注】Gemini 正从座舱问答走向车辆控制层，语音开始替代触屏完成高频设置；若 CVA 扩展到更多车型，车端将成为 Gemini 产品落地的重要增量场景。",
+    "summaryFull": "Polestar 与谷歌12月17日宣布，在搭载 Google built-in 的 Polestar 4 上推出基于 Gemini 的 Custom Vehicle Actions（CVA），首发支持 32 项上下文语音指令。驾驶员可用自然语言调节悬架软硬、转向响应、驾驶模式与单踏板，设置充电上限和电流、露营模式，并控制氛围灯、空气净化等座舱功能，此前这些操作需通过触摸屏完成。【值得关注】Gemini 正从座舱问答走向车辆控制层，语音开始替代触屏完成高频设置；若 CVA 扩展到更多车型，车端将成为 Gemini 产品落地的重要增量场景。",
+    "sourceName": "Polestar 官方新闻室",
+    "sourceUrl": "https://media.polestar.com/releases/1036",
+    "publishedAt": "2026-12-17T12:04:57.000Z"
+  },
+  {
+    "title": "Gemini 网页版新工具「Google で検索」：对话内直接调用 AI 模式搜索",
+    "summary": "Jetstream 12月17日发现，Gemini 网页版提示词输入框的「+」菜单新增「Google で検索」选项，选中后输入框左下出现带放大镜图标的同名工具标签；提问后 Gemini 会先收集网页信息，再给出标题与要点后附来源站点的回答，相当于把 Google 搜索的 AI 模式直接嵌入 Gemini 对话。【值得关注】这是 Gemini 与搜索 AI 模式的进一步合流，用户在 Gemini 内即可按需调用搜索型回答，默认对话与搜索增强的分工被重新划分；该功能目前仅在网页端被观察到陆续展开，谷歌尚未发布正式公告。",
+    "summaryFull": "Jetstream 12月17日发现，Gemini 网页版提示词输入框的「+」菜单新增「Google で検索」选项，选中后输入框左下出现带放大镜图标的同名工具标签；提问后 Gemini 会先收集网页信息，再给出标题与要点后附来源站点的回答，相当于把 Google 搜索的 AI 模式直接嵌入 Gemini 对话。【值得关注】这是 Gemini 与搜索 AI 模式的进一步合流，用户在 Gemini 内即可按需调用搜索型回答，默认对话与搜索增强的分工被重新划分；该功能目前仅在网页端被观察到陆续展开，谷歌尚未发布正式公告。",
+    "sourceName": "Jetstream",
+    "sourceUrl": "https://jetstream.blog/2026/12/17/gemini-search-with-google-rollout/",
+    "publishedAt": "2026-12-17T03:32:30.000Z"
+  }
+]

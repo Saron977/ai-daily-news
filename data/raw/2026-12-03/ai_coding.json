@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Code 2.1.334：1M 上下文自动压缩阈值升至约 400K，Bedrock 可分段缓存系统提示",
+    "summary": "12 月 1 日，Claude Code 发布 v2.1.334，共 283 项变更（修复 201 项）。本版把多数 1M 上下文模型的 auto-compact 阈值提高到约 400K，约 367K token 时压缩，交互会话与 -p、SDK 执行均生效；/config 新增 Auto-compact window 行，/autocompact 可查看并改回 1M。经 Bedrock 等第三方渠道调用时，--system-prompt 里加 __SYSTEM_PROMPT_DYNAMIC_BOUNDARY__ 行可让固定段单独打缓存断点。【值得关注】长会话压缩时点后移，按旧阈值估算的 token 成本与延迟需要重算。",
+    "summaryFull": "12 月 1 日，Claude Code 发布 v2.1.334，共 283 项变更（修复 201 项）。本版把多数 1M 上下文模型的 auto-compact 阈值提高到约 400K，约 367K token 时压缩，交互会话与 -p、SDK 执行均生效；/config 新增 Auto-compact window 行，/autocompact 可查看并改回 1M。经 Bedrock 等第三方渠道调用时，--system-prompt 里加 __SYSTEM_PROMPT_DYNAMIC_BOUNDARY__ 行可让固定段单独打缓存断点。【值得关注】长会话压缩时点后移，按旧阈值估算的 token 成本与延迟需要重算。",
+    "sourceName": "DevelopersIO",
+    "sourceUrl": "https://dev.classmethod.jp/articles/20261202-cc-updates-v2-1-334/",
+    "publishedAt": "2026-12-02T00:00:00.000Z"
+  },
+  {
+    "title": "GitHub Copilot CLI 1.0.118：工具调用默认折叠成一行，可禁运行时启动子进程",
+    "summary": "12 月 1 日，GitHub 发布 Copilot CLI 1.0.118。新版默认使用精简会话记录，把每组工具调用折叠成一行，按 Ctrl+O 可在折叠、分组、详细视图间切换，/settings 的 timelineExpansion 可改默认值；SDK 会话新增排除会话自带扩展的选项。启动前设 COPILOT_ALLOW_PROCESS_SPAWN=0 可禁止运行时启动子进程，包括 shell 命令与 Git，并修复插件设置变更后不加载等问题。【值得关注】可关子进程让 CLI 更适合受限沙箱与 CI，但依赖 shell 的自动化要换执行路径，脚本抓屏与日志解析也可能受默认视图变化影响。",
+    "summaryFull": "12 月 1 日，GitHub 发布 Copilot CLI 1.0.118。新版默认使用精简会话记录，把每组工具调用折叠成一行，按 Ctrl+O 可在折叠、分组、详细视图间切换，/settings 的 timelineExpansion 可改默认值；SDK 会话新增排除会话自带扩展的选项。启动前设 COPILOT_ALLOW_PROCESS_SPAWN=0 可禁止运行时启动子进程，包括 shell 命令与 Git，并修复插件设置变更后不加载等问题。【值得关注】可关子进程让 CLI 更适合受限沙箱与 CI，但依赖 shell 的自动化要换执行路径，脚本抓屏与日志解析也可能受默认视图变化影响。",
+    "sourceName": "GitHub 官方发布说明",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.118",
+    "publishedAt": "2026-12-01T12:34:00.000Z"
+  },
+  {
+    "title": "Codex CLI 0.173.0：MCP 连接默认共享，PreToolUse 钩子失败可阻断工具执行",
+    "summary": "12 月 2 日，OpenAI 发布 Codex CLI 0.173.0。本版默认复用 MCP 连接，并兼容要求首个请求为 initialize 的旧本地服务器；同步命令与 MCP 工具钩子可把 onFailure 设为 block，PreToolUse 校验失败即阻止工具执行。管理员可在托管 requirements.toml 或本地 MDM 策略设 features.daemon_updates=false，同时封禁定时与手动守护进程更新。【值得关注】MCP 连接默认共享会改变并发会话下的进程与鉴权模型，daemon 更新开关则让企业第一次能把 CLI 自升级纳入 MDM 统一管控。",
+    "summaryFull": "12 月 2 日，OpenAI 发布 Codex CLI 0.173.0。本版默认复用 MCP 连接，并兼容要求首个请求为 initialize 的旧本地服务器；同步命令与 MCP 工具钩子可把 onFailure 设为 block，PreToolUse 校验失败即阻止工具执行。管理员可在托管 requirements.toml 或本地 MDM 策略设 features.daemon_updates=false，同时封禁定时与手动守护进程更新。【值得关注】MCP 连接默认共享会改变并发会话下的进程与鉴权模型，daemon 更新开关则让企业第一次能把 CLI 自升级纳入 MDM 统一管控。",
+    "sourceName": "GitHub Releases（Codex）",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+    "publishedAt": "2026-12-02T02:16:00.000Z"
+  },
+  {
+    "title": "亚马逊 Ergo 开放权重：兼容 Claude Code/Codex/Kiro，模型即服务收入超 2000 万美元需单独授权",
+    "summary": "12 月 2 日，亚马逊发布开放权重模型 Ergo：1.1 万亿参数、每 token 激活 550 亿、100 万上下文，可经 vLLM 或 SGLang 本地部署，称兼容 Claude Code、Codex、OpenCode 与 Kiro。官方称 DeepSWE 得 74.2%，内部 AI SWE 基准单任务 14.3 分钟、1.41 美元；Bedrock 上每百万 token 输入 1 美元、输出 3 美元。许可允许免费商用，但对外提供模型即服务且过去 12 个月合计收入超 2000 万美元者须另签协议。【值得关注】开放权重首次把 MaaS 收入门槛写进编码模型许可，把 Ergo 嵌进对外产品的团队需先确认是否触发。",
+    "summaryFull": "12 月 2 日，亚马逊发布开放权重模型 Ergo：1.1 万亿参数、每 token 激活 550 亿、100 万上下文，可经 vLLM 或 SGLang 本地部署，称兼容 Claude Code、Codex、OpenCode 与 Kiro。官方称 DeepSWE 得 74.2%，内部 AI SWE 基准单任务 14.3 分钟、1.41 美元；Bedrock 上每百万 token 输入 1 美元、输出 3 美元。许可允许免费商用，但对外提供模型即服务且过去 12 个月合计收入超 2000 万美元者须另签协议。【值得关注】开放权重首次把 MaaS 收入门槛写进编码模型许可，把 Ergo 嵌进对外产品的团队需先确认是否触发。",
+    "sourceName": "品玩",
+    "sourceUrl": "https://www.pingwest.com/w/320128",
+    "publishedAt": "2026-12-02T00:00:00.000Z"
+  }
+]

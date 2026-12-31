@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Codex CLI 0.174.0：codex --cloud 开云端会话，任务栏可停靠在对话旁",
+    "summary": "12 月 4 日，OpenAI 发布 Codex CLI 0.174.0。新增 codex --cloud 开云端会话、codex resume --cloud 续接，--env 选环境且终端按项目记住；Agent Command Center 可并列本地与云端任务，开启 features.tui_workspace 后宽终端能把任务列表停靠在对话旁；/status 改为标签页报告，显示用量、限流与已确认权限。云端断线可找回漏掉的回复并保留草稿，只读会话跨 resume 保持限制，沙箱对符号链接生效。【值得关注】云端会话与本地任务合并后，CLI 更像多端任务控制台，团队需先明确权限与断线恢复策略。",
+    "sourceName": "OpenAI Codex 官方发布说明",
+    "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+    "publishedAt": "2026-12-04T02:05:00.000Z",
+    "summaryFull": "12 月 4 日，OpenAI 发布 Codex CLI 0.174.0。新增 codex --cloud 开云端会话、codex resume --cloud 续接，--env 选环境且终端按项目记住；Agent Command Center 可并列本地与云端任务，开启 features.tui_workspace 后宽终端能把任务列表停靠在对话旁；/status 改为标签页报告，显示用量、限流与已确认权限。云端断线可找回漏掉的回复并保留草稿，只读会话跨 resume 保持限制，沙箱对符号链接生效。【值得关注】云端会话与本地任务合并后，CLI 更像多端任务控制台，团队需先明确权限与断线恢复策略。"
+  },
+  {
+    "title": "Claude Code 2.1.337：/plugin install 可贴 Git 地址，自动模式检查失败即报错退出",
+    "summary": "12 月 4 日，Anthropic 发布 Claude Code 2.1.337。终端 /plugin install 可直接粘贴 Git 地址装插件并立即使用；claude -p 与 SDK 运行中，自动模式无法检查动作时改为以 is_error: true、退出码 1 结束，可设 CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1 关闭。运行中的 skill 可转后台，frontmatter 设 background: false 可保持前台。【值得关注】自动模式检查失败改为退出码 1 会让 CI 更早失败，依赖旧行为的流水线需先设环境变量兼容。",
+    "sourceName": "Anthropic Claude Code 官方发布说明",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "publishedAt": "2026-12-04T19:25:00.000Z",
+    "summaryFull": "12 月 4 日，Anthropic 发布 Claude Code 2.1.337。终端 /plugin install 可直接粘贴 Git 地址装插件并立即使用；claude -p 与 SDK 运行中，自动模式无法检查动作时改为以 is_error: true、退出码 1 结束，可设 CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1 关闭。运行中的 skill 可转后台，frontmatter 设 background: false 可保持前台。【值得关注】自动模式检查失败改为退出码 1 会让 CI 更早失败，依赖旧行为的流水线需先设环境变量兼容。"
+  },
+  {
+    "title": "Mistral 把 Le Chat 重构为编程代理 Vibe：Pro 每月 14.99 美元、Team 24.99 美元",
+    "summary": "12 月 5 日，Mistral 把消费级助手 Le Chat 重构为编程代理 Vibe，定位面向大代码库（chonky codebases）与长周期任务，原有对话与订阅计划保留。定价为免费档、Pro 每月 14.99 美元、Team 每用户每月 24.99 美元（不含税），企业版可私有部署与数据驻留；编码走终端、受支持编辑器与远程 agent，桌面端 macOS、Windows 已可下载，Linux、iOS、Android 即将推出；CLI 为 Apache 2.0 开源，agent 运行在 Mistral Large 4 上。【值得关注】聊天入口被改造成工程代理后，卖点转向异步执行与工具覆盖，选型应测自家大仓库上的长任务完成率。",
+    "sourceName": "Tech & Business",
+    "sourceUrl": "https://techandbusiness.org/newswire/k4KQi2jShtKBdCLsyRUDPq",
+    "publishedAt": "2026-12-05T15:38:00.000Z",
+    "summaryFull": "12 月 5 日，Mistral 把消费级助手 Le Chat 重构为编程代理 Vibe，定位面向大代码库（chonky codebases）与长周期任务，原有对话与订阅计划保留。定价为免费档、Pro 每月 14.99 美元、Team 每用户每月 24.99 美元（不含税），企业版可私有部署与数据驻留；编码走终端、受支持编辑器与远程 agent，桌面端 macOS、Windows 已可下载，Linux、iOS、Android 即将推出；CLI 为 Apache 2.0 开源，agent 运行在 Mistral Large 4 上。【值得关注】聊天入口被改造成工程代理后，卖点转向异步执行与工具覆盖，选型应测自家大仓库上的长任务完成率。"
+  },
+  {
+    "title": "Databricks 重试评测：GPT-6 第 5 次尝试多解 63%，首轮榜首被翻转",
+    "summary": "12 月 4 日 i10X News 报道 Databricks 12 月 3 日的 “Try Again” 评测：agent 失败后只被告知结果不对和通过的检查数，在同一工作区最多重试 5 次。SWE-bench-Live 97 题上，GPT-6 Sol 从 32% 升到 52%（+63%），Astra 37%→58%；首轮领先的 Opus 5 五轮后被反超；Databricks Bench V2 接近饱和，重试抹平 95%–99% 的差距。作者提示：该榜用了防污染退回的旧模型，未拆分 harness 影响，也未公布 token 与成本。【值得关注】增益主要来自前一两轮重试，选型应按每解决一题的美元成本，而非首轮通过率。",
+    "sourceName": "i10X News",
+    "sourceUrl": "https://i10x.ai/news/databricks-try-again-coding-agents-retries-swe-bench-live-ranking",
+    "publishedAt": "2026-12-04T13:51:00.000Z",
+    "summaryFull": "12 月 4 日 i10X News 报道 Databricks 12 月 3 日的 “Try Again” 评测：agent 失败后只被告知结果不对和通过的检查数，在同一工作区最多重试 5 次。SWE-bench-Live 97 题上，GPT-6 Sol 从 32% 升到 52%（+63%），Astra 37%→58%；首轮领先的 Opus 5 五轮后被反超；Databricks Bench V2 接近饱和，重试抹平 95%–99% 的差距。作者提示：该榜用了防污染退回的旧模型，未拆分 harness 影响，也未公布 token 与成本。【值得关注】增益主要来自前一两轮重试，选型应按每解决一题的美元成本，而非首轮通过率。"
+  }
+]

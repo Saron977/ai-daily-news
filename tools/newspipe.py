@@ -36,6 +36,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, "tools")
 DATA_DIR = os.path.join(ROOT, "data")
 TEMPLATE = os.path.join(TOOLS, "template.html")
+ARCHIVE_DIR = os.path.join(ROOT, "archive")   # archive/YYYY-MM-Wn/AI新闻速览_YYYY-MM-DD.html
 
 REPORT_GLOB = re.compile(r"^AI新闻速览_(\d{4}-\d{2}-\d{2})\.html$")
 DATA_RE = re.compile(r"^const DATA = (\{.*\});$", re.M)
@@ -51,6 +52,8 @@ DEFAULT_SKELETON = [
     ("一周大事", False, "本周窗口"),
     ("Anthropic（A社）", False, "本周窗口"),
     ("OpenAI", False, "本周窗口"),
+    ("Gemini（谷歌）", False, "本周窗口"),
+    ("Gemini · 额度与重置信号", False, "本周窗口"),
     ("Tibo · Codex 额度重置信号", False, "本周窗口"),
 ]
 
@@ -73,8 +76,24 @@ def data_path(date: str) -> str:
     return os.path.join(DATA_DIR, f"{date}.json")
 
 
+def week_name(date: str) -> str:
+    """2026-09-14 -> 2026-09-W2（每月 1-7 为 W1，8-14 为 W2，依此类推）。"""
+    y, m, d = (int(x) for x in date.split("-"))
+    return f"{y:04d}-{m:02d}-W{(d - 1) // 7 + 1}"
+
+
 def report_path(date: str) -> str:
-    return os.path.join(ROOT, f"AI新闻速览_{date}.html")
+    return os.path.join(ARCHIVE_DIR, week_name(date), f"AI新闻速览_{date}.html")
+
+
+def report_rel(date: str) -> str:
+    return os.path.relpath(report_path(date), ROOT).replace(os.sep, "/")
+
+
+def cmd_path(args) -> int:
+    """打印当日报告的相对路径（供 shell 脚本调用）。"""
+    print(report_rel(args.date))
+    return 0
 
 
 def load_data(date: str) -> dict:
@@ -113,6 +132,22 @@ def age_days(published: str, report_date: str):
 def is_bare_homepage(url: str) -> bool:
     m = re.match(r"^https?://[^/]+/?$", url or "")
     return bool(m)
+
+
+def prev_report_date(date: str) -> str | None:
+    """返回比 date 早的最近一期数据文件日期。"""
+    best = None
+    for fn in os.listdir(DATA_DIR):
+        if not fn.endswith(".json"):
+            continue
+        d = fn[:-5]
+        try:
+            dt.date.fromisoformat(d)
+        except ValueError:
+            continue
+        if d < date and (best is None or d > best):
+            best = d
+    return best
 
 
 def history_items(date: str, days: int = 7) -> list[tuple[str, str, str]]:
@@ -245,6 +280,29 @@ def validate(data: dict, date: str, *, strict: bool = True) -> tuple[list, list]
                     f"{where} 超出新鲜度窗口：{age} 天前 > {limit} 天（{kind}板块）· {title[:26]}…"
                 )
 
+    # 跳期后不得回捞：距上一期 >=2 天时，禁止再报上一期日期及更早的新闻。
+    # 否则周末断更后，周一的报会把周五的旧闻再捞一遍（2026-12-07 实际踩过）。
+    prev = prev_report_date(date)
+    if prev:
+        gap = (dt.date.fromisoformat(date) - dt.date.fromisoformat(prev)).days
+        # 日更：不得早于上一期日期；跳期（>=2 天）：不得早于上一期次日
+        floor = (dt.date.fromisoformat(prev) + (dt.timedelta(days=1) if gap >= 2 else dt.timedelta(0))).isoformat()
+        if True:
+            stale = []
+            for sec in sections:
+                for it in sec.get("items", []):
+                    pub = it.get("publishedAt", "")
+                    try:
+                        d = parse_iso(pub).astimezone(BJ).date().isoformat()
+                    except Exception:
+                        continue
+                    if d < floor:
+                        stale.append(f"[{sec.get('label')}] {it.get('title','')[:26]}…（{d}）")
+            if stale:
+                errors.append(
+                    f"距上一期（{prev}）已 {gap} 天，不得再报 {floor} 之前的新闻：\n      "
+                    + "\n      ".join(stale[:8]))
+
     # 骨架对比（板块名/顺序/数量）
     want = [s[0] for s in DEFAULT_SKELETON]
     got = [s.get("label") for s in sections]
@@ -349,6 +407,8 @@ RAW_FILES = [
     ("weekly_tibo.json", "一周大事", False, "weekly"),
     ("companies.json", "Anthropic（A社）", False, "anthropic"),
     ("companies.json", "OpenAI", False, "openai"),
+    ("gemini.json", "Gemini（谷歌）", False, "list"),
+    ("gemini_quota.json", "Gemini · 额度与重置信号", False, "list"),
     ("weekly_tibo.json", "Tibo · Codex 额度重置信号", False, "tibo"),
 ]
 
@@ -447,15 +507,23 @@ def cmd_assemble(args) -> int:
 
 # ---------------------------------------------------------------- index
 def scan_reports() -> list[dict]:
-    """扫描根目录所有报告，从文件名取日期、从内嵌 DATA 取元信息。"""
+    """扫描 archive/**/ 与根目录（兼容旧布局）的报告，从文件名取日期、从内嵌 DATA 取元信息。"""
     out = []
+    cands = []
+    if os.path.isdir(ARCHIVE_DIR):
+        for base, _dirs, files in os.walk(ARCHIVE_DIR):
+            for fn in files:
+                cands.append((fn, os.path.join(base, fn)))
     for fn in os.listdir(ROOT):
+        if REPORT_GLOB.match(fn):
+            cands.append((fn, os.path.join(ROOT, fn)))
+    for fn, p in cands:
         m = REPORT_GLOB.match(fn)
         if not m:
             continue
-        p = os.path.join(ROOT, fn)
         date = m.group(1)
-        meta = {"date": date, "file": fn, "total": None, "highlights": [], "sections": []}
+        rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
+        meta = {"date": date, "file": rel, "total": None, "highlights": [], "sections": []}
         try:
             with open(p, encoding="utf-8") as fh:
                 head = fh.read(400_000)
@@ -481,11 +549,12 @@ def cmd_index(args) -> int:
 
     groups: dict[str, list] = {}
     for r in reports:
-        groups.setdefault(r["date"][:7], []).append(r)
+        groups.setdefault(week_name(r["date"]), []).append(r)
 
     blocks = []
-    for ym in sorted(groups, reverse=True):
-        items = groups[ym]
+    for wk in sorted(groups, reverse=True):
+        items = groups[wk]
+        y, m, w = wk.split("-")[0], wk.split("-")[1], wk.split("-")[2][1:]
         lis = []
         for r in items:
             total = f"{r['total']} 条" if r["total"] else ""
@@ -496,7 +565,8 @@ def cmd_index(args) -> int:
                 f'<span class="d">{r["date"]}</span>'
                 f'<span class="n">{total}</span>{hl_html}</a></li>'
             )
-        blocks.append(f'<h2>{ym.replace("-", " 年 ")} 月</h2>\n<ul class="list">\n' + "\n".join(lis) + "\n</ul>")
+        blocks.append(f'<h2>{y} 年 {int(m)} 月 · 第 {w} 周</h2>\n<ul class="list">\n'
+                      + "\n".join(lis) + "\n</ul>")
 
     latest = reports[0] if reports else None
     latest_btn = (f'<a class="btn" href="{html.escape(latest["file"])}">查看最新一期 · {latest["date"]} →</a>'
@@ -569,7 +639,70 @@ def cmd_index(args) -> int:
 
 
 # ---------------------------------------------------------------- links
+LINK_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+           "(KHTML, like Gecko) Chrome/125 Safari/537.36")
+
+
+def _curl_probe(url: str):
+    """urllib 被反爬或 TLS 拦截时，用 curl 复核一次。"""
+    import shutil
+    import subprocess
+    if not shutil.which("curl"):
+        return None
+    try:
+        out = subprocess.run(
+            ["curl", "-sS", "-o", "/dev/null", "-w", "%{http_code}", "-L",
+             "--max-time", "15", "-A", LINK_UA, url],
+            capture_output=True, text=True, timeout=20)
+        code = out.stdout.strip()
+        return int(code) if code.isdigit() else None
+    except Exception:
+        return None
+
+
+def _probe_inner(url: str) -> tuple:
+    """HEAD 探测，失败再用 GET 复核（部分站点对 HEAD 直接 404）。"""
+    def _get():
+        req = urllib.request.Request(url, headers={"User-Agent": LINK_UA})
+        with urllib.request.urlopen(req, timeout=12) as r:
+            return r.status
+
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": LINK_UA})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            return r.status, ""
+    except urllib.error.HTTPError as e:
+        try:
+            return _get(), "(GET 复核)"
+        except urllib.error.HTTPError as e2:
+            return e2.code, "(GET)"
+        except Exception as e2:
+            c = _curl_probe(url)
+            return (c, "(curl)") if c else (e.code, f"({type(e2).__name__})")
+    except Exception:
+        try:
+            return _get(), "(GET 复核)"
+        except urllib.error.HTTPError as e2:
+            return e2.code, "(GET)"
+        except Exception as e2:
+            c = _curl_probe(url)
+            return (c, "(curl)") if c else ("ERR", f"({type(e2).__name__})")
+
+
+def _probe(url: str) -> tuple:
+    """先用 urllib，失败或 >=400 时用 curl 复核一次（绕开反爬与 TLS 差异）。"""
+    code, note = _probe_inner(url)
+    if not isinstance(code, int) or code >= 400:
+        c = _curl_probe(url)
+        if c and c < 400:
+            return c, "(curl 复核)"
+    return code, note
+
+
 def cmd_check_links(args) -> int:
+    """并发探测来源链接可达性（--sample N 只抽查 N 条）。"""
+    from concurrent.futures import ThreadPoolExecutor
+
     data = load_data(args.date)
     urls = []
     for sec in data.get("sections", []):
@@ -577,44 +710,26 @@ def cmd_check_links(args) -> int:
             u = it.get("sourceUrl")
             if u and u not in urls:
                 urls.append(u)
-    log(f"检查 {len(urls)} 个链接…\n")
+
+    total = len(urls)
+    sample = getattr(args, "sample", 0) or 0
+    if sample and sample < total:
+        stride = max(1, total // sample)
+        urls = urls[::stride][:sample]
+        log(f"抽查 {len(urls)}/{total} 个链接（--sample {sample}）…\n")
+    else:
+        log(f"检查 {len(urls)} 个链接（并发 8）…\n")
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(_probe, urls))
+
     bad = 0
-    for u in urls:
-        code, note = "—", ""
-        UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/125 Safari/537.36")
-
-        def _get():
-            with urllib.request.urlopen(
-                    urllib.request.Request(u, headers={"User-Agent": UA}), timeout=20) as r:
-                return r.status
-
-        try:
-            with urllib.request.urlopen(
-                    urllib.request.Request(u, method="HEAD", headers={"User-Agent": UA}), timeout=15) as r:
-                code = r.status
-        except urllib.error.HTTPError as e:
-            code = e.code
-            # 有些站点（如 m.ithome.com）不支持 HEAD，会对 HEAD 直接返回 404，
-            # 但 GET 正常。因此任何 HEAD 失败都再用 GET 复核一次，避免误报。
-            try:
-                code, note = _get(), "(GET 复核)"
-            except urllib.error.HTTPError as e2:
-                code, note = e2.code, "(GET)"
-            except Exception as e2:
-                code, note = "ERR", f"({type(e2).__name__})"
-        except Exception:
-            try:
-                code, note = _get(), "(GET 复核)"
-            except urllib.error.HTTPError as e2:
-                code, note = e2.code, "(GET)"
-            except Exception as e2:
-                code, note = "ERR", f"({type(e2).__name__})"
-
+    for u, (code, note) in zip(urls, results):
         ok = isinstance(code, int) and code < 400
         if not ok:
             bad += 1
         log(f"  {'✓' if ok else '✗'} {code} {note} {u}", C_GRN if ok else C_RED)
+
     log("")
     if bad:
         log(f"{bad}/{len(urls)} 个链接不可达（403/404 可能只是反爬，需人工确认）", C_YEL)
@@ -684,6 +799,7 @@ def main() -> int:
     for name, fn, needs_date in (("all", cmd_all, True), ("validate", cmd_validate, True),
                                  ("render", cmd_render, True), ("check-links", cmd_check_links, True),
                                  ("new", cmd_new, True), ("assemble", cmd_assemble, True),
+                                 ("path", cmd_path, True),
                                  ("index", cmd_index, False)):
         p = sub.add_parser(name, help=fn.__doc__ or "")
         if needs_date:
@@ -697,6 +813,9 @@ def main() -> int:
             p.add_argument("--window-days", default=GENERAL_MAX_DAYS, help="收录窗口天数（默认 7）")
             p.add_argument("--allow-missing", action="store_true", help="缺板块也生成")
             p.add_argument("--force", action="store_true", help="覆盖已存在的日期文件")
+        if name == "check-links":
+            p.add_argument("--sample", type=int, default=0,
+                           help="只抽查 N 条（默认 0 = 全量并发）")
         p.set_defaults(func=fn)
 
     args = ap.parse_args()

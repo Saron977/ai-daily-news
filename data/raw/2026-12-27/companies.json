@@ -1,0 +1,78 @@
+{
+  "anthropic": [
+    {
+      "title": "英矽智能停用Claude：股价两日跌12%，Anthropic曾洽谈入股",
+      "summary": "每日经济新闻12月26日消息，港股AI制药企业英矽智能创始人扎沃洛科夫称，公司正按政策彻底停用Anthropic的Claude。他透露，Anthropic曾探讨收购或入股，如今已成竞争对手；12月23日、24日股价两日累计跌12.07%。公司称，导火索是Anthropic限制外部用户用Claude开展预训练研究引发的信任危机，深层顾虑在于其收购Mithril Medicine后既供技术又下场制药，涉及数据安全与知识产权边界；公司强调Claude并非核心基础设施，未对研发合作造成可观测实质冲击。【值得关注】当通用大模型厂商跨界制药、与客户变对手，英矽智能停用Claude划清数据与管线边界，或引发垂直AI企业跟进“去Claude化”。",
+      "sourceName": "每日经济新闻",
+      "sourceUrl": "https://finance.eastmoney.com/a/202612263964899168.html",
+      "publishedAt": "2026-12-26T01:20:00.000Z",
+      "summaryFull": "每日经济新闻12月26日消息，港股AI制药企业英矽智能创始人扎沃洛科夫称，公司正按政策彻底停用Anthropic的Claude。他透露，Anthropic曾探讨收购或入股，如今已成竞争对手；12月23日、24日股价两日累计跌12.07%。公司称，导火索是Anthropic限制外部用户用Claude开展预训练研究引发的信任危机，深层顾虑在于其收购Mithril Medicine后既供技术又下场制药，涉及数据安全与知识产权边界；公司强调Claude并非核心基础设施，未对研发合作造成可观测实质冲击。【值得关注】当通用大模型厂商跨界制药、与客户变对手，英矽智能停用Claude划清数据与管线边界，或引发垂直AI企业跟进“去Claude化”。"
+    },
+    {
+      "title": "多家中国公司反制Anthropic：声湃、蚂蚁、原点星辉限制授权，MITNC-1.0获2.48万星",
+      "summary": "环球时报报道，声湃、蚂蚁集团inclusionAI、原点星辉等多家中国公司出手，抵制Anthropic使用其成果。声湃22日公告限制Claude及代理访问，称过去一年与Claude相关音频请求逾99.2%来自云机房爬虫；inclusionAI将表格基础模型RefineICL-2等改为MITNC-1.0许可，禁止Anthropic利用其代码抓取、训练、评估；原点星辉24日发布StartLux-Prism v1.1时加入拒绝授权Anthropic的条款。截至26日，MITNC-1.0在GitHub获2.48万收藏。【值得关注】反制从舆论批评升级为开源许可与内容访问的实质围堵，若开发者跟进，Anthropic的数据获取与生态成本恐上升。",
+      "sourceName": "环球时报",
+      "sourceUrl": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstm5371953.shtml",
+      "publishedAt": "2026-12-27T01:26:00.000Z",
+      "summaryFull": "环球时报报道，声湃、蚂蚁集团inclusionAI、原点星辉等多家中国公司出手，抵制Anthropic使用其成果。声湃22日公告限制Claude及代理访问，称过去一年与Claude相关音频请求逾99.2%来自云机房爬虫；inclusionAI将表格基础模型RefineICL-2等改为MITNC-1.0许可，禁止Anthropic利用其代码抓取、训练、评估；原点星辉24日发布StartLux-Prism v1.1时加入拒绝授权Anthropic的条款。截至26日，MITNC-1.0在GitHub获2.48万收藏。【值得关注】反制从舆论批评升级为开源许可与内容访问的实质围堵，若开发者跟进，Anthropic的数据获取与生态成本恐上升。"
+    },
+    {
+      "title": "参考消息：斯坦福教授曼宁等批Anthropic“抽梯子”，#declaude抵制升温",
+      "summary": "参考消息网12月26日援引《华盛顿邮报》报道称，Anthropic限制新版Claude参与若干类AI研究，引发学界与开发者不满。斯坦福大学自然语言处理团队创办者克里斯托弗·曼宁称，其学术圈、创业圈、开源圈的朋友都非常不满；即将赴哈佛任助理教授的安卡·鲁埃尔认为，此举触及人们对权力集中于少数大型AI公司的担忧；延龄草实验室创始人内森·兰伯特称，Anthropic试图控制信息的做法会减少好想法公开传播，反而让AI更不安全。批评者在“#declaude”标签下鼓励改用其他AI服务商，并晒出取消订阅截图。【值得关注】从学者批评到带标签的取消订阅，Anthropic的预训练限制正从技术争议演变为用户与学界的信任危机，其声誉与科研市场面临考验。",
+      "sourceName": "参考消息",
+      "sourceUrl": "https://www.163.com/dy/article/LF3TI0BM0514BQ68.html",
+      "publishedAt": "2026-12-26T13:38:15.000Z",
+      "summaryFull": "参考消息网12月26日援引《华盛顿邮报》报道称，Anthropic限制新版Claude参与若干类AI研究，引发学界与开发者不满。斯坦福大学自然语言处理团队创办者克里斯托弗·曼宁称，其学术圈、创业圈、开源圈的朋友都非常不满；即将赴哈佛任助理教授的安卡·鲁埃尔认为，此举触及人们对权力集中于少数大型AI公司的担忧；延龄草实验室创始人内森·兰伯特称，Anthropic试图控制信息的做法会减少好想法公开传播，反而让AI更不安全。批评者在“#declaude”标签下鼓励改用其他AI服务商，并晒出取消订阅截图。【值得关注】从学者批评到带标签的取消订阅，Anthropic的预训练限制正从技术争议演变为用户与学界的信任危机，其声誉与科研市场面临考验。"
+    },
+    {
+      "title": "东吴证券41页报告首予Anthropic“增持”：称企业AI闭环驱动ARR高增",
+      "summary": "东吴证券12月26日发布41页首次覆盖研报，给予Anthropic“增持”评级，分析师为张良卫、周良玖，题为《B端商业化跑通、高粘性工作流与全栈壁垒：企业AI闭环驱动ARR高增》。研报摘要称，Anthropic以约1/12的流量实现ARR反超，全球知识工作者年薪酬总额达40.89万亿美元，企业AI应用支出由2025年的190亿美元跃升至2026年9月的770亿美元；公司避开C端免费流量战，凭企业大模型API 55%的领先份额构筑壁垒。【值得关注】东吴证券以B端高粘性与ARR高增为核心逻辑加入看多阵营，与多家外资行形成呼应；但在2万亿美元市值之上，估值能否消化仍取决于企业AI支出兑现与份额守住。",
+      "sourceName": "东吴证券",
+      "sourceUrl": "http://www.huitouyan.com/doc-60d021d4f11c7a9cadc7854a558ed1c6.html",
+      "publishedAt": "2026-12-26T00:22:42.000Z",
+      "summaryFull": "东吴证券12月26日发布41页首次覆盖研报，给予Anthropic“增持”评级，分析师为张良卫、周良玖，题为《B端商业化跑通、高粘性工作流与全栈壁垒：企业AI闭环驱动ARR高增》。研报摘要称，Anthropic以约1/12的流量实现ARR反超，全球知识工作者年薪酬总额达40.89万亿美元，企业AI应用支出由2025年的190亿美元跃升至2026年9月的770亿美元；公司避开C端免费流量战，凭企业大模型API 55%的领先份额构筑壁垒。【值得关注】东吴证券以B端高粘性与ARR高增为核心逻辑加入看多阵营，与多家外资行形成呼应；但在2万亿美元市值之上，估值能否消化仍取决于企业AI支出兑现与份额守住。"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI总裁Brockman：2027年最可能IPO，将推二进制扫描服务",
+      "summary": "12月26日，OpenAI联合创始人兼总裁Greg Brockman在《财富》杂志刊发的专访中表示，2027年仍是公司认为最有可能的IPO时间窗口，目前ChatGPT已拥有12亿消费者。他透露OpenAI计划推出二进制扫描服务，与厂商合作排查固件漏洞；GPT-6.2 Cyber曾数小时内无线攻破一台旅行路由器，并自行编写安装补丁。他还称公司抗量子加密迁移定在2027年上半年，并承认思维链可监控性“不会持久”，正研发替代方案。【值得关注】把IPO节奏、安全能力商业化与下一代监控并列，说明OpenAI正将前沿网络安全能力做成企业级新收入线。",
+      "sourceName": "Fortune",
+      "sourceUrl": "https://fortune.com/2026/12/26/openai-chatgpt-greg-brockman-ipo-encryption/",
+      "publishedAt": "2026-12-26T21:00:00.000Z",
+      "summaryFull": "12月26日，OpenAI联合创始人兼总裁Greg Brockman在《财富》杂志刊发的专访中表示，2027年仍是公司认为最有可能的IPO时间窗口，目前ChatGPT已拥有12亿消费者。他透露OpenAI计划推出二进制扫描服务，与厂商合作排查固件漏洞；GPT-6.2 Cyber曾数小时内无线攻破一台旅行路由器，并自行编写安装补丁。他还称公司抗量子加密迁移定在2027年上半年，并承认思维链可监控性“不会持久”，正研发替代方案。【值得关注】把IPO节奏、安全能力商业化与下一代监控并列，说明OpenAI正将前沿网络安全能力做成企业级新收入线。"
+    },
+    {
+      "title": "OpenAI被曝小范围测试新Sol模型：代号haylo-alpha与hanova-alpha",
+      "summary": "12月27日，TestingCatalog援引X平台爆料称，OpenAI正与部分合作伙伴测试新Sol模型，代号为haylo-alpha和hanova-alpha，早期访问定价为每百万输入Token 2美元、每百万输出Token 10美元，与GPT-6.2 Sol一致。有用户称少量GPT-6.2 Sol请求已被路由至新模型；也有爆料者推测新模型或为GPT-6.3 Sol、ECI约170至171分。OpenAI尚未宣布或确认上述代号、测试与路由情况。【值得关注】若爆料属实，说明OpenAI在假期窗口仍小步推进Sol迭代，且延续原价，竞争重点落在能力提升而非降价。",
+      "sourceName": "TestingCatalog AI News",
+      "sourceUrl": "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+      "publishedAt": "2026-12-27T00:14:36.000Z",
+      "summaryFull": "12月27日，TestingCatalog援引X平台爆料称，OpenAI正与部分合作伙伴测试新Sol模型，代号为haylo-alpha和hanova-alpha，早期访问定价为每百万输入Token 2美元、每百万输出Token 10美元，与GPT-6.2 Sol一致。有用户称少量GPT-6.2 Sol请求已被路由至新模型；也有爆料者推测新模型或为GPT-6.3 Sol、ECI约170至171分。OpenAI尚未宣布或确认上述代号、测试与路由情况。【值得关注】若爆料属实，说明OpenAI在假期窗口仍小步推进Sol迭代，且延续原价，竞争重点落在能力提升而非降价。"
+    },
+    {
+      "title": "巴西法院判OpenAI恢复律师账号，并赔3000雷亚尔精神损害",
+      "summary": "12月26日，巴西戈亚尼亚小额索赔民事法院法官Letícia Silva Carneiro de Oliveira裁定，OpenAI须恢复律师Woshington Luiz dos Reis被禁用的账号，并支付3000雷亚尔精神损害赔偿。该律师9月30日、即2026年大选首轮前四天在课堂讨论后询问ChatGPT如何伪造电子投票机结果，随后其个人及整个办公室企业环境被封锁，同事无法访问文件、项目和对话记录。法院认为封禁惩罚过重，无证据表明其试图干预选举或传播有害内容。【值得关注】巴西法院以比例原则审视账号封禁：针对选举安全提问的风控若连带封锁企业工作区，可能被认定处罚失当。",
+      "sourceName": "Jurinews",
+      "sourceUrl": "https://jurinews.com.br/en/destaques-em-goias/judge-condemns-openai-for-blocking-attorney-after-questions-about-fraud-to-the-electronic-ballot-boxes",
+      "publishedAt": "2026-12-26T18:17:00.000Z",
+      "summaryFull": "12月26日，巴西戈亚尼亚小额索赔民事法院法官Letícia Silva Carneiro de Oliveira裁定，OpenAI须恢复律师Woshington Luiz dos Reis被禁用的账号，并支付3000雷亚尔精神损害赔偿。该律师9月30日、即2026年大选首轮前四天在课堂讨论后询问ChatGPT如何伪造电子投票机结果，随后其个人及整个办公室企业环境被封锁，同事无法访问文件、项目和对话记录。法院认为封禁惩罚过重，无证据表明其试图干预选举或传播有害内容。【值得关注】巴西法院以比例原则审视账号封禁：针对选举安全提问的风控若连带封锁企业工作区，可能被认定处罚失当。"
+    },
+    {
+      "title": "OpenAI东京、首尔招硬件营销负责人，筹备产品在日本韩国上市",
+      "summary": "12月26日，CNET Japan报道，OpenAI正在东京招聘硬件营销负责人，负责为产品发售做市场准备、调研日本消费者需求并统筹亚太区硬件营销；首尔同时招聘韩国市场同类岗位。招聘要求具备日本消费级产品营销领导经验及日英双语能力，职责还包括广告、官网、社交媒体和门店推广，雇用形式为全职混合办公，未披露薪资。OpenAI正与乔尼·艾维团队开发新硬件，但招聘未说明是否服务于该产品。【值得关注】在首款硬件尚未发布前就同步搭建日韩本地化与上市团队，显示OpenAI正把消费硬件从设计推向渠道和消费者调研的落地阶段。",
+      "sourceName": "CNET Japan",
+      "sourceUrl": "https://japan.cnet.com/article/35257052/",
+      "publishedAt": "2026-12-26T06:10:00.000Z",
+      "summaryFull": "12月26日，CNET Japan报道，OpenAI正在东京招聘硬件营销负责人，负责为产品发售做市场准备、调研日本消费者需求并统筹亚太区硬件营销；首尔同时招聘韩国市场同类岗位。招聘要求具备日本消费级产品营销领导经验及日英双语能力，职责还包括广告、官网、社交媒体和门店推广，雇用形式为全职混合办公，未披露薪资。OpenAI正与乔尼·艾维团队开发新硬件，但招聘未说明是否服务于该产品。【值得关注】在首款硬件尚未发布前就同步搭建日韩本地化与上市团队，显示OpenAI正把消费硬件从设计推向渠道和消费者调研的落地阶段。"
+    },
+    {
+      "title": "亚马逊据悉与OpenAI、Meta洽谈接入AI购物智能体",
+      "summary": "12月26日，Latin Times援引《金融时报》报道，亚马逊正分别与OpenAI和Meta洽谈，允许其AI智能体接入亚马逊搜索和推荐商品，目前尚未达成协议。分歧集中在数据共享范围与是否抽取佣金；亚马逊还担心外部智能体直接跳到单一商品推荐，冲击依赖品牌付费展位的广告收入。此前12月21日亚马逊已有限开放个人助理Instinct接入Alexa购物数据，9月则封禁了Meta的Muse；CEO贾西此前称任何合作都需“公平的价值交换”。【值得关注】若与OpenAI谈成，ChatGPT将首次直连全球最大电商平台之一，代理式购物的入口与佣金规则面临重写。",
+      "sourceName": "Latin Times",
+      "sourceUrl": "https://www.latintimes.com/amazon-ai-shopping-partnerships-meta-openai-talks-603463",
+      "publishedAt": "2026-12-26T14:45:56.000Z",
+      "summaryFull": "12月26日，Latin Times援引《金融时报》报道，亚马逊正分别与OpenAI和Meta洽谈，允许其AI智能体接入亚马逊搜索和推荐商品，目前尚未达成协议。分歧集中在数据共享范围与是否抽取佣金；亚马逊还担心外部智能体直接跳到单一商品推荐，冲击依赖品牌付费展位的广告收入。此前12月21日亚马逊已有限开放个人助理Instinct接入Alexa购物数据，9月则封禁了Meta的Muse；CEO贾西此前称任何合作都需“公平的价值交换”。【值得关注】若与OpenAI谈成，ChatGPT将首次直连全球最大电商平台之一，代理式购物的入口与佣金规则面临重写。"
+    }
+  ]
+}

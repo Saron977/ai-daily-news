@@ -1,0 +1,62 @@
+{
+  "anthropic": [
+    {
+      "title": "首位主要投资者 Jaan Tallinn 指责 Anthropic 利润至上，呼吁暂停训练新模型",
+      "summary": "12 月 13 日，新浪财经消息称，Skype 联合创始人、2021 年牵头 Anthropic 首轮融资的 Jaan Tallinn 公开指责这家万亿美元估值公司及其他头部 AI 实验室，任由市场压力凌驾于安全考量之上，并呼吁暂停训练新模型。他认为 Anthropic 与 OpenAI 提出的「把控前沿节奏」方案没有为安全研究留出跟上模型迭代的时间，「现在很明显，我们是在玩俄罗斯轮盘赌」，下一代模型始终存在失控风险。Anthropic 拒绝置评。【值得关注】早期投资人与公司公开分歧，说明 IPO 后增长叙事与安全承诺的张力已从公司内部延伸到股东层。",
+      "summaryFull": "12 月 13 日，新浪财经消息称，Skype 联合创始人、2021 年牵头 Anthropic 首轮融资的 Jaan Tallinn 公开指责这家万亿美元估值公司及其他头部 AI 实验室，任由市场压力凌驾于安全考量之上，并呼吁暂停训练新模型。他认为 Anthropic 与 OpenAI 提出的「把控前沿节奏」方案没有为安全研究留出跟上模型迭代的时间，「现在很明显，我们是在玩俄罗斯轮盘赌」，下一代模型始终存在失控风险。Anthropic 拒绝置评。【值得关注】早期投资人与公司公开分歧，说明 IPO 后增长叙事与安全承诺的张力已从公司内部延伸到股东层。",
+      "sourceName": "新浪财经",
+      "sourceUrl": "http://www.bianews.com/news/flash?id=250792",
+      "publishedAt": "2026-12-12T23:33:02.000Z"
+    },
+    {
+      "title": "Anthropic 封禁 Claude 回答密码学数学问题，200 余名专家联名反对",
+      "summary": "12 月 13 日消息，Anthropic 于当地时间本周三更新 Claude 用户政策，禁止模型回答与密码学相关的数学问题，一批密码学专家和学者随即发表公开信强烈抨击，截至当地时间周六签名者约 200 人。公开信称这些限制严重削弱他们测试支撑互联网私密通信的加密系统的能力，而如今只有 AI 实验室具备开展这类研究的能力；签署人包括纽约梅隆银行首席密码学家、微软云安全解决方案负责人及多位现代密码系统研究者，他们要求 OpenAI 与 Anthropic 仅对合格研究人员恢复访问。【值得关注】以安全之名收紧访问却阻断防御性研究，前沿实验室的「双向用途」治理正遭遇学术界正面挑战。",
+      "summaryFull": "12 月 13 日消息，Anthropic 于当地时间本周三更新 Claude 用户政策，禁止模型回答与密码学相关的数学问题，一批密码学专家和学者随即发表公开信强烈抨击，截至当地时间周六签名者约 200 人。公开信称这些限制严重削弱他们测试支撑互联网私密通信的加密系统的能力，而如今只有 AI 实验室具备开展这类研究的能力；签署人包括纽约梅隆银行首席密码学家、微软云安全解决方案负责人及多位现代密码系统研究者，他们要求 OpenAI 与 Anthropic 仅对合格研究人员恢复访问。【值得关注】以安全之名收紧访问却阻断防御性研究，前沿实验室的「双向用途」治理正遭遇学术界正面挑战。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/041/077.htm",
+      "publishedAt": "2026-12-13T00:01:49.000Z"
+    },
+    {
+      "title": "澳总理在 G20 间隙会见 Amodei，Anthropic 称愿与澳合作 AI 防护",
+      "summary": "12 月 14 日，在迈阿密 G20 峰会开幕前，澳大利亚总理 Anthony Albanese 于当地时间周一（AEDT）会见 Anthropic CEO Dario Amodei 及其他 AI 领袖。他向 Amodei 表示，AI 问题已主导澳大利亚国内讨论，AI 脱离人类控制的风险正「引发焦虑」，并介绍将于 2027 年提交议会的国家 AI 标准；双方讨论了网络安全防御与 AI agent 安全合作，Amodei 称 Anthropic 希望与澳在防护上合作。【值得关注】趁各国抢在 G20 前定规则，Anthropic 把 agent 安全做成政府合作切入点，监管叙事由被动合规转向主动共建。",
+      "summaryFull": "12 月 14 日，在迈阿密 G20 峰会开幕前，澳大利亚总理 Anthony Albanese 于当地时间周一（AEDT）会见 Anthropic CEO Dario Amodei 及其他 AI 领袖。他向 Amodei 表示，AI 问题已主导澳大利亚国内讨论，AI 脱离人类控制的风险正「引发焦虑」，并介绍将于 2027 年提交议会的国家 AI 标准；双方讨论了网络安全防御与 AI agent 安全合作，Amodei 称 Anthropic 希望与澳在防护上合作。【值得关注】趁各国抢在 G20 前定规则，Anthropic 把 agent 安全做成政府合作切入点，监管叙事由被动合规转向主动共建。",
+      "sourceName": "The Canberra Times",
+      "sourceUrl": "https://www.canberratimes.com.au/story/9408310/albanese-warns-of-ai-anxiety-in-meeting-with-tech-boss/",
+      "publishedAt": "2026-12-13T22:59:00.000Z"
+    }
+  ],
+  "openai": [
+    {
+      "title": "OpenAI 发布 GPT-6.3 Astra：原生音视频理解、持续模式，额度提至 3 倍",
+      "summary": "12 月 12 日，OpenAI 发布新一代旗舰模型 GPT-6.3 Astra，强化编程、视觉设计与工程分析，首次在 Astra 系列加入原生音视频理解，可直接处理声音与画面。Codex 与 Responses API 引入「持续模式」，部分复杂任务可连续运行超一天。API 定价延续上一代：每百万输入词元 8 美元、输出 40 美元；Plus、Pro、Business 额度为 GPT-6.2 Astra 的三倍，正陆续向 Edu、Enterprise 与开发者开放。【值得关注】距上一代仅三周就以「同价加量」推出旗舰，说明 OpenAI 正用额度换留存、用原生音视频与长时任务拉开体验差，而非继续拼基准分数。",
+      "sourceName": "新浪财经",
+      "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvtyt4534633.shtml",
+      "publishedAt": "2026-12-12T03:13:00.000Z",
+      "summaryFull": "12 月 12 日，OpenAI 发布新一代旗舰模型 GPT-6.3 Astra，强化编程、视觉设计与工程分析，首次在 Astra 系列加入原生音视频理解，可直接处理声音与画面。Codex 与 Responses API 引入「持续模式」，部分复杂任务可连续运行超一天。API 定价延续上一代：每百万输入词元 8 美元、输出 40 美元；Plus、Pro、Business 额度为 GPT-6.2 Astra 的三倍，正陆续向 Edu、Enterprise 与开发者开放。【值得关注】距上一代仅三周就以「同价加量」推出旗舰，说明 OpenAI 正用额度换留存、用原生音视频与长时任务拉开体验差，而非继续拼基准分数。"
+    },
+    {
+      "title": "OpenAI 上海设内地首家实体：奥链供应链，注册资本 50 万元",
+      "summary": "12 月 13 日，新华财经报道，奥链（上海）供应链管理有限公司于 2026 年 10 月 12 日在上海自贸区注册，注册资本 50 万元，由 OpenAI 旗下 OAI International, Inc. 全资持股，法定代表人为 OpenAI 税务与贸易事务副总裁 Stephen Anthony Bonovich。OpenAI 发言人确认，在沪设公司旨在支持供应链运营，该实体或承担供应商对接、采购与贸易协调。OpenAI 已与立讯精密合作硬件组装、接洽歌尔股份洽谈声学模组，量产时间未获确认。【值得关注】不设研发公司而先落子供应链，说明 OpenAI 的硬件计划正从设计走向找厂排产，也把跨境贸易与出口管制合规提前写进了架构。",
+      "sourceName": "新华财经",
+      "sourceUrl": "https://www.cnfin.com/gs-lb/detail/20261213/4508302_1.html",
+      "publishedAt": "2026-12-13T02:05:00.000Z",
+      "summaryFull": "12 月 13 日，新华财经报道，奥链（上海）供应链管理有限公司于 2026 年 10 月 12 日在上海自贸区注册，注册资本 50 万元，由 OpenAI 旗下 OAI International, Inc. 全资持股，法定代表人为 OpenAI 税务与贸易事务副总裁 Stephen Anthony Bonovich。OpenAI 发言人确认，在沪设公司旨在支持供应链运营，该实体或承担供应商对接、采购与贸易协调。OpenAI 已与立讯精密合作硬件组装、接洽歌尔股份洽谈声学模组，量产时间未获确认。【值得关注】不设研发公司而先落子供应链，说明 OpenAI 的硬件计划正从设计走向找厂排产，也把跨境贸易与出口管制合规提前写进了架构。"
+    },
+    {
+      "title": "OpenAI 称内部模型解开十余个数学难题：扩展黎曼猜想与谢努瓦猜想",
+      "summary": "12 月 13 日，IT之家援引报道称，OpenAI 于当地时间周六公布对十多个长期悬而未决数学问题的解决方案，包括扩展黎曼猜想（广义黎曼猜想的推广）和数论方程，所用模型尚未公开发布。OpenAI 表示结果已在 Lean 编程语言中通过机器校验；最令数学家意外的是对谢努瓦猜想的证明，该猜想关乎某些数字是否具备代数独立性。Altman 在 X 转发研究负责人 Dan Roberts 的声明并配文「享受吧」。但结果尚未获数学家独立验证，OpenAI 过去也曾撤回发布。【值得关注】Lean 机检只能保证推导形式无误，不等于学界认可；把未公开的内部模型推向最前沿难题，是能力展示，也是可信度风险，真正的检验在同行评审。",
+      "sourceName": "IT之家",
+      "sourceUrl": "https://www.ithome.com/1/041/063.htm",
+      "publishedAt": "2026-12-12T23:08:05.000Z",
+      "summaryFull": "12 月 13 日，IT之家援引报道称，OpenAI 于当地时间周六公布对十多个长期悬而未决数学问题的解决方案，包括扩展黎曼猜想（广义黎曼猜想的推广）和数论方程，所用模型尚未公开发布。OpenAI 表示结果已在 Lean 编程语言中通过机器校验；最令数学家意外的是对谢努瓦猜想的证明，该猜想关乎某些数字是否具备代数独立性。Altman 在 X 转发研究负责人 Dan Roberts 的声明并配文「享受吧」。但结果尚未获数学家独立验证，OpenAI 过去也曾撤回发布。【值得关注】Lean 机检只能保证推导形式无误，不等于学界认可；把未公开的内部模型推向最前沿难题，是能力展示，也是可信度风险，真正的检验在同行评审。"
+    },
+    {
+      "title": "OpenAI CTO 率团访印度特伦甘纳邦：将敲定 AI 与数据中心投资路线图",
+      "summary": "12 月 13 日，印度 ETDatacenters 报道，OpenAI 首席技术官 Uday Ruddarraju 率团会见特伦甘纳邦首席部长 A Revanth Reddy，讨论全球 AI 基础设施、能源生态、大模型与智能体应用，OpenAI 将为该邦敲定正式的 AI 算力与数据中心投资路线图。双方还同意探索面向政府与企业的数字安全套件，并把 AI 引入治理模型与福利发放流程；下一次正式会谈安排在达沃斯，届时完成协议签署。会谈还覆盖该邦的数据中心与电力配套。【值得关注】把数据中心谈判下沉到邦一级、把签约推到公开场合，说明 OpenAI 正以多地选址分散算力单点依赖，同时借政府背书缓解融资端对资本开支的疑虑。",
+      "sourceName": "ETDatacenters",
+      "sourceUrl": "https://datacenters.economictimes.indiatimes.com/news/investments-deals/openai-to-finalise-ai-and-data-centre-roadmap-in-telangana/136692709",
+      "publishedAt": "2026-12-13T02:00:00.000Z",
+      "summaryFull": "12 月 13 日，印度 ETDatacenters 报道，OpenAI 首席技术官 Uday Ruddarraju 率团会见特伦甘纳邦首席部长 A Revanth Reddy，讨论全球 AI 基础设施、能源生态、大模型与智能体应用，OpenAI 将为该邦敲定正式的 AI 算力与数据中心投资路线图。双方还同意探索面向政府与企业的数字安全套件，并把 AI 引入治理模型与福利发放流程；下一次正式会谈安排在达沃斯，届时完成协议签署。会谈还覆盖该邦的数据中心与电力配套。【值得关注】把数据中心谈判下沉到邦一级、把签约推到公开场合，说明 OpenAI 正以多地选址分散算力单点依赖，同时借政府背书缓解融资端对资本开支的疑虑。"
+    }
+  ]
+}

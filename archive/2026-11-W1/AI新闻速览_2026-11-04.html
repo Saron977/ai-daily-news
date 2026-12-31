@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>2026-11-04 AI 晨报 · 25 条</title>
+<meta name="description" content="Anthropic 向 IPO 投资者推介芯片能力：15 人团队用 Claude 设计定制芯片；年底算力将超 3.5 吉瓦、明年翻倍至 7 吉瓦，谷歌承诺 1213 亿美元居首。；OpenAI：ChatGPT 搜索查询量已达谷歌的 20%；路透称员工多年前已警告安全漏洞；聘 Uber 总裁 Hazelbaker 任首席企业事务官。"/>
+<meta name="color-scheme" content="light dark"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="2026-11-04 AI 晨报 · 25 条"/>
+<meta property="og:description" content="Anthropic 向 IPO 投资者推介芯片能力：15 人团队用 Claude 设计定制芯片；年底算力将超 3.5 吉瓦、明年翻倍至 7 吉瓦，谷歌承诺 1213 亿美元居首。；OpenAI：ChatGPT 搜索查询量已达谷歌的 20%；路透称员工多年前已警告安全漏洞；聘 Uber 总裁 Hazelbaker 任首席企业事务官。"/>
+<style>
+  :root{
+    --bg:#f6f7fb; --surface:#ffffff; --ink:#1f2430; --muted:#6b7280;
+    --line:#e7e9f0; --soft:#f1f2f7; --body:#3a4252;
+    --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+    --radius:16px;
+    --hero-a:#1e1b4b; --hero-b:#312e81; --hero-c:#4f46e5;
+    --accent:#4f46e5; --link:#4f46e5;
+    --nav-bg:rgba(255,255,255,.92); --mark:#fde68a;
+  }
+  html[data-theme="dark"]{
+    --bg:#0e1117; --surface:#161b26; --ink:#e8ebf2; --muted:#9aa4b8;
+    --line:#252c3b; --soft:#1d2431; --body:#c3cad9;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+    --hero-a:#141a2e; --hero-b:#1b2340; --hero-c:#312e81;
+    --accent:#6366f1; --link:#a5b4fc;
+    --nav-bg:rgba(14,17,23,.9); --mark:#7c5c00;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 20px}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative; overflow:hidden;
+    background:linear-gradient(135deg,var(--hero-a) 0%,var(--hero-b) 45%,var(--hero-c) 100%);
+    color:#fff; padding:46px 0 38px;
+  }
+  .hero::after{
+    content:""; position:absolute; right:-80px; top:-80px; width:340px; height:340px;
+    background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);
+  }
+  .hero .wrap{position:relative; z-index:1}
+  .eyebrow{font-size:13px; letter-spacing:.18em; text-transform:uppercase; opacity:.82; margin:0 0 10px}
+  .hero h1{margin:0; font-size:34px; font-weight:800; letter-spacing:.5px}
+  .hero .sub{margin:8px 0 0; opacity:.9; font-size:15px}
+  .total-badge{
+    display:inline-flex; align-items:baseline; gap:8px; margin-top:18px;
+    background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25);
+    padding:8px 16px; border-radius:999px; font-size:14px;
+  }
+  .total-badge b{font-size:22px; font-weight:800}
+  .stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:12px; margin-top:22px}
+  .stat{
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2);
+    border-radius:14px; padding:14px 12px; text-align:left; cursor:pointer;
+    text-decoration:none; color:inherit; display:block; transition:.15s;
+  }
+  .stat:hover{background:rgba(255,255,255,.2)}
+  .stat .num{font-size:26px; font-weight:800; line-height:1}
+  .stat .lbl{font-size:12.5px; opacity:.9; margin-top:6px; min-height:34px}
+
+  /* ===== Highlights ===== */
+  .brief{background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent);
+    border-radius:var(--radius); padding:16px 20px; margin:22px 0 0; box-shadow:var(--shadow)}
+  .brief h2{margin:0 0 8px; font-size:15px; font-weight:800; color:var(--ink)}
+  .brief ul{margin:0; padding-left:20px}
+  .brief li{font-size:14px; color:var(--body); margin:5px 0}
+
+  /* ===== Sticky nav ===== */
+  .nav{
+    position:sticky; top:0; z-index:20; background:var(--nav-bg);
+    backdrop-filter:saturate(180%) blur(10px); border-bottom:1px solid var(--line);
+  }
+  .nav .wrap{display:flex; gap:8px; overflow-x:auto; padding:10px 20px; align-items:center}
+  .nav a.tab{
+    flex:0 0 auto; text-decoration:none; font-size:13.5px; font-weight:600;
+    color:var(--muted); padding:7px 13px; border-radius:999px; border:1px solid var(--line);
+    white-space:nowrap; transition:.15s;
+  }
+  .nav a.tab:hover{color:var(--ink); border-color:#c9cde0}
+  .nav a.tab.active{color:#fff; background:var(--accent); border-color:var(--accent)}
+  .nav a.tab .cnt{opacity:.7; font-weight:700; margin-left:4px}
+  .nav .tools{margin-left:auto; display:flex; gap:6px; flex:0 0 auto}
+  .nav input[type=search]{
+    font:inherit; font-size:13px; padding:6px 12px; border-radius:999px;
+    border:1px solid var(--line); background:var(--surface); color:var(--ink); width:150px;
+  }
+  .nav input[type=search]:focus{outline:2px solid var(--accent); outline-offset:1px; width:190px}
+  .nav button{
+    font:inherit; font-size:13px; font-weight:700; cursor:pointer; padding:6px 11px;
+    border-radius:999px; border:1px solid var(--line); background:var(--surface); color:var(--muted);
+  }
+  .nav button:hover{color:var(--ink); border-color:#c9cde0}
+
+  /* ===== Sections ===== */
+  main{padding:26px 0 10px}
+  .section{margin-bottom:34px; scroll-margin-top:64px}
+  .section-head{display:flex; align-items:center; gap:12px; margin:0 0 16px}
+  .section-head .bar{width:6px; height:26px; border-radius:4px}
+  .section-head h2{margin:0; font-size:21px; font-weight:800}
+  .section-head .count{
+    font-size:13px; color:var(--muted); background:var(--soft); padding:3px 10px; border-radius:999px; font-weight:700;
+  }
+  .section-head .hint{font-size:12.5px; color:var(--muted); margin-left:auto}
+
+  /* ===== Cards grid ===== */
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:16px}
+  .card{
+    position:relative; background:var(--surface); border:1px solid var(--line);
+    border-radius:var(--radius); padding:18px 18px 16px; box-shadow:var(--shadow);
+    display:flex; flex-direction:column; transition:transform .15s, box-shadow .15s;
+    scroll-margin-top:70px;
+  }
+  .card:hover{transform:translateY(-3px); box-shadow:0 4px 8px rgba(16,24,40,.08),0 16px 36px rgba(16,24,40,.12)}
+  .card:target{border-color:var(--accent); box-shadow:0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent)}
+  .card .top{display:flex; align-items:flex-start; justify-content:space-between; gap:10px; margin-bottom:10px}
+  .serial{
+    font-size:13px; font-weight:800; color:#fff; min-width:30px; height:30px;
+    border-radius:9px; display:inline-flex; align-items:center; justify-content:center; padding:0 8px;
+    text-decoration:none; flex:0 0 auto;
+  }
+  .chip{
+    display:inline-flex; align-items:center; gap:5px; max-width:100%;
+    font-size:12px; font-weight:600; color:var(--muted);
+    background:var(--soft); border:1px solid var(--line); border-radius:999px; padding:4px 10px;
+    overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+  }
+  .chip .dot{width:7px; height:7px; border-radius:50%; flex:0 0 auto}
+  .card h3{margin:2px 0 8px; font-size:16.5px; font-weight:700; line-height:1.4}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover{text-decoration:underline}
+  .meta{display:flex; align-items:center; gap:8px; font-size:12.5px; color:var(--muted); margin-bottom:10px; flex-wrap:wrap}
+  .meta .time{font-weight:600}
+  .age{background:var(--soft); border-radius:999px; padding:1px 8px; font-weight:700}
+  .age.fresh{color:#047857} html[data-theme="dark"] .age.fresh{color:#34d399}
+  .age.stale{color:#b45309} html[data-theme="dark"] .age.stale{color:#fbbf24}
+  .summary{font-size:14px; color:var(--body); margin:0 0 14px; flex:1}
+  .read{
+    align-self:flex-start; text-decoration:none; font-size:13.5px; font-weight:700;
+    display:inline-flex; align-items:center; gap:5px; color:var(--link);
+  }
+  .read:hover{gap:8px}
+  .empty-hit{display:none; padding:40px 0; text-align:center; color:var(--muted)}
+  mark{background:var(--mark); color:inherit; border-radius:3px; padding:0 2px}
+
+  /* ===== Footer ===== */
+  footer{border-top:1px solid var(--line); margin-top:18px; padding:26px 0 50px; color:var(--muted); font-size:13.5px}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:8px 22px; align-items:center; justify-content:space-between}
+  footer a{color:var(--link); text-decoration:none; font-weight:600}
+  footer a:hover{text-decoration:underline}
+  .foot-total{font-weight:800; color:var(--ink); font-size:15px}
+  .to-top{position:fixed; right:18px; bottom:18px; z-index:30; width:42px; height:42px; border-radius:50%;
+    border:1px solid var(--line); background:var(--surface); color:var(--muted); cursor:pointer;
+    font-size:18px; box-shadow:var(--shadow); opacity:0; pointer-events:none; transition:.2s}
+  .to-top.on{opacity:1; pointer-events:auto}
+
+  @media (max-width:680px){
+    .hero h1{font-size:27px}
+    .grid{grid-template-columns:1fr}
+    .nav .tools{margin-left:0}
+    .nav input[type=search]{width:110px}
+    .nav input[type=search]:focus{width:130px}
+  }
+  @media print{
+    .nav,.to-top,.read{display:none!important}
+    body{background:#fff}
+    .card{break-inside:avoid; box-shadow:none; border-color:#ccc}
+    .hero{background:#312e81!important; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+    .grid{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow" id="hero-eyebrow">AI HOT · 每日晨报</p>
+      <h1 id="hero-date">—</h1>
+      <p class="sub" id="hero-window">—</p>
+      <div class="total-badge">本期共 <b id="hero-total">0</b> 条 AI 动态</div>
+      <div class="stats" id="hero-stats"></div>
+    </div>
+  </header>
+
+  <nav class="nav" id="nav">
+    <div class="wrap">
+      <div id="nav-inner" style="display:flex;gap:8px"></div>
+      <div class="tools">
+        <input type="search" id="q" placeholder="搜索…  (/)" aria-label="搜索本期条目"/>
+        <button id="theme" type="button" title="切换深色模式">◐</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div id="main"></div>
+    <div class="empty-hit" id="empty-hit">没有匹配的条目</div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span class="foot-total" id="foot-total">共 0 条</span>
+      <span>数据源：<a id="foot-source" href="#" target="_blank" rel="noopener noreferrer">AI HOT</a> · 时间均为北京时间</span>
+      <span id="foot-note">—</span>
+    </div>
+  </footer>
+  <button class="to-top" id="to-top" type="button" title="回到顶部" aria-label="回到顶部">↑</button>
+
+<script>
+const DATA = {"date":"2026-11-04","reportName":"AI 晨报","source":"AI HOT","canonical":"https://aihot.virxact.com/daily/2026-11-04","eyebrow":"AI HOT · 每日晨报","focusNote":"侧重方向：AI Coding 与 具身智能","windowStart":"2026-10-29T00:00:00+08:00","windowEnd":"2026-11-04T23:59:00+08:00","focusWindowDays":3,"generalWindowDays":7,"highlights":["Anthropic 向 IPO 投资者推介芯片能力：15 人团队用 Claude 设计定制芯片；年底算力将超 3.5 吉瓦、明年翻倍至 7 吉瓦，谷歌承诺 1213 亿美元居首。","OpenAI：ChatGPT 搜索查询量已达谷歌的 20%；路透称员工多年前已警告安全漏洞；聘 Uber 总裁 Hazelbaker 任首席企业事务官。","发改委称「十五五」末新兴支柱产业产值超 10 万亿、加快 AI 综合性立法；英伟达被曝要求数据中心客户至少 51% 服务售予非中企。","AMD Q3 营收 133.8 亿美元增 45%、数据中心 85.5 亿近翻倍；Meta 启动 200–250 亿美元双币债发行、首次涉足欧元债。","小米人形机器人首战 8 小时工厂班；简智机器人完成 1 亿美元 A+ 轮，上汽、百度、银河通用入股。"],"sections":[{"label":"AI Coding","focus":true,"hint":"每日焦点 · 近 3 天","items":[{"title":"Claude Code 2.1.318：IDE 终端不再自动装扩展，登录到期前 10 天告警","summary":"Anthropic 11 月 4 日发布 Claude Code 2.1.318：在 IDE 终端里启动时不再自动安装或更新 IDE 扩展，需改用 /ide 或编辑器扩展市场；后台子代理的 shell 命令跑满 3 分钟即转后台，避免提示缓存过期；「标记消息时切换模型」设为「每次询问」时子代理改为停下而非换模型。另新增登录到期时间 loginExpiresAt 与提前 10 天告警、网关 mantle 上游 assume_role 按开发者归集 AWS 成本、云会话可不选仓库，含 15 项改进、47 项修复。【值得关注】扩展安装方式的变化会打断依赖自动装插件的团队流程；登录到期告警则把「突然掉登录」提前暴露，值得写进 CI 巡检。","summaryFull":"Anthropic 11 月 4 日发布 Claude Code 2.1.318：在 IDE 终端里启动时不再自动安装或更新 IDE 扩展，需改用 /ide 或编辑器扩展市场；后台子代理的 shell 命令跑满 3 分钟即转后台，避免提示缓存过期；「标记消息时切换模型」设为「每次询问」时子代理改为停下而非换模型。另新增登录到期时间 loginExpiresAt 与提前 10 天告警、网关 mantle 上游 assume_role 按开发者归集 AWS 成本、云会话可不选仓库，含 15 项改进、47 项修复。【值得关注】扩展安装方式的变化会打断依赖自动装插件的团队流程；登录到期告警则把「突然掉登录」提前暴露，值得写进 CI 巡检。","sourceName":"GitHub Releases","sourceUrl":"https://github.com/anthropics/claude-code/releases/tag/v2.1.318","publishedAt":"2026-11-04T00:01:03.000Z","n":1},{"title":"Kiro CLI 3.0.0：V3 成默认，Classic 界面与桌面版、内联补全退场","summary":"AWS 的 Kiro CLI 3.0.0 于 11 月 3 日发布：交互式会话默认切到 V3 框架，存量 V2 用户先被询问；只留单一 kiro-cli 二进制，Classic（V1）界面、CLI 桌面版与内联补全全部退役，autocomplete、inline、translate 等命令不可用。V3 带来云会话断线续跑、跨会话记忆、Approve for me、/sandbox、/autonomous 与 Workflows；用 --trust-all-tools 的脚本默认走 V3，其余仍留 V2。【值得关注】一次砍掉 Classic 与桌面端，把存量脚本与自定义安装方式推上迁移路径，升级前先查 alias 与 CI 的旧命令。","summaryFull":"AWS 的 Kiro CLI 3.0.0 于 11 月 3 日发布：交互式会话默认切到 V3 框架，存量 V2 用户先被询问；只留单一 kiro-cli 二进制，Classic（V1）界面、CLI 桌面版与内联补全全部退役，autocomplete、inline、translate 等命令不可用。V3 带来云会话断线续跑、跨会话记忆、Approve for me、/sandbox、/autonomous 与 Workflows；用 --trust-all-tools 的脚本默认走 V3，其余仍留 V2。【值得关注】一次砍掉 Classic 与桌面端，把存量脚本与自定义安装方式推上迁移路径，升级前先查 alias 与 CI 的旧命令。","sourceName":"Kiro 官方更新日志","sourceUrl":"https://kiro.dev/changelog/cli/3-0/","publishedAt":"2026-11-03T00:00:00.000Z","n":2},{"title":"GitHub Copilot 接入 JetBrains Air：走 ACP，云任务用 Copilot 套餐计费","summary":"GitHub 11 月 3 日宣布 Copilot 进入 JetBrains Air：经 Agent Client Protocol（ACP）接入，在 Air 的 agent picker 选 Copilot 即可用现有订阅跑任务，支持 IDE 内本地执行或经 Air Teams 的云端执行。云端任务跑在一次性虚拟机的 Docker 容器里，流量走代理、任务间不留状态；计费用 Copilot 套餐而非 JetBrains AI credits。【值得关注】两套订阅在同一 IDE 并行，账单与用量视图却割裂——Air 的治理与统计不含 Copilot 用量，管理员也无法在 Air 内设 Copilot 花费上限，企业需另建对账口径。","summaryFull":"GitHub 11 月 3 日宣布 Copilot 进入 JetBrains Air：经 Agent Client Protocol（ACP）接入，在 Air 的 agent picker 选 Copilot 即可用现有订阅跑任务，支持 IDE 内本地执行或经 Air Teams 的云端执行。云端任务跑在一次性虚拟机的 Docker 容器里，流量走代理、任务间不留状态；计费用 Copilot 套餐而非 JetBrains AI credits。【值得关注】两套订阅在同一 IDE 并行，账单与用量视图却割裂——Air 的治理与统计不含 Copilot 用量，管理员也无法在 Air 内设 Copilot 花费上限，企业需另建对账口径。","sourceName":"GitHub Changelog","sourceUrl":"https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air","publishedAt":"2026-11-03T15:11:46.000Z","n":3},{"title":"高盛收紧 Claude Code 与 GitHub 工具权限：主要留给工程师，交易员不满","summary":"彭博社 11 月 3 日报道，高盛 10 月更新的内部指引把原先开放给银行家的 Claude Code 与微软 GitHub 相关工具收归工程师主要使用，交易、量化研究与软件工程交叉岗位的 strats 员工不受此限。部分交易员此前用它们监控客户交易流、模拟头寸、制作图文材料。高盛发言人 Nick Carcaterra 称会通过试验评估各工具在不同部门的用途，兼顾生产力与风险。其自研 GS AI Assistant 2025 年 6 月上线，整合 OpenAI、Anthropic 与 Alphabet 的模型。【值得关注】投行按岗位给编码 agent 收权，说明企业采购正从「全员开放」转向按角色授权，权限与审计将成下一轮选型门槛。","summaryFull":"彭博社 11 月 3 日报道，高盛 10 月更新的内部指引把原先开放给银行家的 Claude Code 与微软 GitHub 相关工具收归工程师主要使用，交易、量化研究与软件工程交叉岗位的 strats 员工不受此限。部分交易员此前用它们监控客户交易流、模拟头寸、制作图文材料。高盛发言人 Nick Carcaterra 称会通过试验评估各工具在不同部门的用途，兼顾生产力与风险。其自研 GS AI Assistant 2025 年 6 月上线，整合 OpenAI、Anthropic 与 Alphabet 的模型。【值得关注】投行按岗位给编码 agent 收权，说明企业采购正从「全员开放」转向按角色授权，权限与审计将成下一轮选型门槛。","sourceName":"凤凰网科技","sourceUrl":"https://i.ifeng.com/c/8xkj4pZCBW0","publishedAt":"2026-11-03T08:56:47.000Z","n":4}]},{"label":"具身智能","focus":true,"hint":"每日焦点 · 近 3 天","items":[{"title":"小米人形机器人首战 8 小时工厂班：侧盖板排序工站满足全天生产，公寓跑通 50+ 任务","summary":"小米 11 月 3 日披露机器人业务两项进展：人形机器人在汽车工厂中控台侧盖板排序工站首次挑战 8 小时作业，满足工站全天生产需求，并实现异常自主纠偏与产线系统级协同；具身基座模型 Xiaomi-Robotics-1 在小米青年公寓试运营，用 Agent 系统完成连续超 30 分钟、覆盖 3 个房间、50+ 任务的长程任务。官方称 Robotics-1 以 10 万小时真实操作轨迹预训练，Xiaomi-Robotics-0 采用大小脑混合架构，消费级显卡即可做到 80 毫秒推理延迟。【值得关注】工厂考的是连续 8 小时的纠偏与协同，家庭考的是跨房间记忆与规划，同一套模型要同时过关，才算跨过「演示」到「上岗」的门槛。","summaryFull":"小米 11 月 3 日披露机器人业务两项进展：人形机器人在汽车工厂中控台侧盖板排序工站首次挑战 8 小时作业，满足工站全天生产需求，并实现异常自主纠偏与产线系统级协同；具身基座模型 Xiaomi-Robotics-1 在小米青年公寓试运营，用 Agent 系统完成连续超 30 分钟、覆盖 3 个房间、50+ 任务的长程任务。官方称 Robotics-1 以 10 万小时真实操作轨迹预训练，Xiaomi-Robotics-0 采用大小脑混合架构，消费级显卡即可做到 80 毫秒推理延迟。【值得关注】工厂考的是连续 8 小时的纠偏与协同，家庭考的是跨房间记忆与规划，同一套模型要同时过关，才算跨过「演示」到「上岗」的门槛。","sourceName":"IT之家","sourceUrl":"https://www.ithome.com/1/021/525.htm","publishedAt":"2026-11-03T06:01:46.000Z","n":5},{"title":"蚂蚁灵波开源机器人大脑下载破 220 万：乌镇展出智慧药房，80 厘米窄道全流程","summary":"2026 年世界互联网大会乌镇峰会（11 月 2—5 日）期间，蚂蚁集团旗下蚂蚁灵波展出全栈开源机器人通用大脑。官方称 LingBot 系列开源 9 个月下载量突破 220 万、GitHub Star 超 3.3 万；LingBot-World 成为首个同时获 vLLM、SGLang 支持的世界模型。乌镇现场与国大药房搭建智慧药房，机器人在 80 厘米窄通道完成订单接收、分拣到交付全流程，方案已在上海国大药房多家门店常态化运营。【值得关注】开源下载量与海外工具链适配，正成为中国具身模型争夺「默认底座」的硬指标；先进入别人的开发栈，比单点 demo 更难被替换。","summaryFull":"2026 年世界互联网大会乌镇峰会（11 月 2—5 日）期间，蚂蚁集团旗下蚂蚁灵波展出全栈开源机器人通用大脑。官方称 LingBot 系列开源 9 个月下载量突破 220 万、GitHub Star 超 3.3 万；LingBot-World 成为首个同时获 vLLM、SGLang 支持的世界模型。乌镇现场与国大药房搭建智慧药房，机器人在 80 厘米窄通道完成订单接收、分拣到交付全流程，方案已在上海国大药房多家门店常态化运营。【值得关注】开源下载量与海外工具链适配，正成为中国具身模型争夺「默认底座」的硬指标；先进入别人的开发栈，比单点 demo 更难被替换。","sourceName":"凤凰网","sourceUrl":"https://finance.ifeng.com/c/8xl7kYngj5t","publishedAt":"2026-11-03T13:20:49.000Z","n":6},{"title":"简智机器人完成 1 亿美元 A+ 轮：上汽、百度、银河通用等入股，加码数据基建","summary":"简智机器人（GenRobot）11 月 3 日披露完成 1 亿美元 A+ 轮融资，产业方包括上汽集团、马来西亚 Eastworlds、百度集团、首程控股、GALBOT（银河通用），财务方包括光合创投、SUNHELM、中信金石投资、中证投、建银国际、华泰紫金。公司面向具身智能与世界模型提供数据与评测基础设施，已构建人类技能数据采集、Data Foundation Model 训练处理、真机集群评测验证的闭环。【值得关注】产业资本集体下注「卖数据」的公司，说明瓶颈正从本体转向高质量真机数据与评测；数据层可能先于本体层跑出规模化收入。","summaryFull":"简智机器人（GenRobot）11 月 3 日披露完成 1 亿美元 A+ 轮融资，产业方包括上汽集团、马来西亚 Eastworlds、百度集团、首程控股、GALBOT（银河通用），财务方包括光合创投、SUNHELM、中信金石投资、中证投、建银国际、华泰紫金。公司面向具身智能与世界模型提供数据与评测基础设施，已构建人类技能数据采集、Data Foundation Model 训练处理、真机集群评测验证的闭环。【值得关注】产业资本集体下注「卖数据」的公司，说明瓶颈正从本体转向高质量真机数据与评测；数据层可能先于本体层跑出规模化收入。","sourceName":"投中网","sourceUrl":"https://www.chinaventure.com.cn/news/113-20261103-393877.html","publishedAt":"2026-11-03T06:36:36.000Z","n":7},{"title":"人形机器人实景实训挑战赛 11 月 16 日开赛：13 个赛项进工厂、超市、酒店和社区","summary":"响应工信部、国务院国资委 2026 年度人形机器人与具身智能实景实训专项行动，马鞍山市人民政府、中国电子学会、世界机器人合作组织共同主办的挑战赛 11 月 2 日在北京召开新闻发布会：测试赛 11 月 16 日至 12 月 3 日把 13 个赛项放进当地制造企业、物流企业、酒店、超市和社区，决赛 12 月 4—6 日在马鞍山市体育会展中心举行。马鞍山称已具备每年 50 万小时真机数据供给、1600P 算力，并梳理 190 余个可推广场景。【值得关注】把「考场」搬进产线，意味着评测从实验室基准转向真实工况；能提供可复现真机数据与场景的地方和平台，会先拿到下一轮产业话语权。","summaryFull":"响应工信部、国务院国资委 2026 年度人形机器人与具身智能实景实训专项行动，马鞍山市人民政府、中国电子学会、世界机器人合作组织共同主办的挑战赛 11 月 2 日在北京召开新闻发布会：测试赛 11 月 16 日至 12 月 3 日把 13 个赛项放进当地制造企业、物流企业、酒店、超市和社区，决赛 12 月 4—6 日在马鞍山市体育会展中心举行。马鞍山称已具备每年 50 万小时真机数据供给、1600P 算力，并梳理 190 余个可推广场景。【值得关注】把「考场」搬进产线，意味着评测从实验室基准转向真实工况；能提供可复现真机数据与场景的地方和平台，会先拿到下一轮产业话语权。","sourceName":"工人日报","sourceUrl":"https://www.workercn.cn/c/2026-11-03/8931688.shtml","publishedAt":"2026-11-03T00:52:00.000Z","n":8}]},{"label":"一周大事","focus":false,"hint":"本周窗口","items":[{"title":"发改委：“十五五”末新兴支柱产业产值超10万亿，加快AI综合性立法","summary":"11月3日国家发改委新闻发布会，创新和高技术发展司副司长任中保称，到“十五五”末新兴支柱产业产值有望达10万亿元以上，将支持有能力的民营企业牵头国家重大技术攻关。副司长王若蒙称，“人工智能+”应用攻关优先聚焦矿山开采、高空作业、应急救灾，推进制造、能源、交通、医疗中试基地，并加快人工智能基础性综合性立法、建立全生命周期安全标准和伦理准则、支持监管沙盒，推动模型训练师、数据标注员纳入国家职业分类。世界人工智能合作组织已有38国创始成员。【值得关注】政策重心从“给算力”转向“给规则与场景”，立法与标准前置会抬高合规成本，但矿山、应急等场景的准入路径更清晰。","summaryFull":"11月3日国家发改委新闻发布会，创新和高技术发展司副司长任中保称，到“十五五”末新兴支柱产业产值有望达10万亿元以上，将支持有能力的民营企业牵头国家重大技术攻关。副司长王若蒙称，“人工智能+”应用攻关优先聚焦矿山开采、高空作业、应急救灾，推进制造、能源、交通、医疗中试基地，并加快人工智能基础性综合性立法、建立全生命周期安全标准和伦理准则、支持监管沙盒，推动模型训练师、数据标注员纳入国家职业分类。世界人工智能合作组织已有38国创始成员。【值得关注】政策重心从“给算力”转向“给规则与场景”，立法与标准前置会抬高合规成本，但矿山、应急等场景的准入路径更清晰。","sourceName":"新华网","sourceUrl":"http://www.news.cn/20261103/f12570eb387d41b2887cf567721aa5da/c.html","publishedAt":"2026-11-03T11:08:44.000Z","n":9},{"title":"英伟达被曝要求数据中心客户至少51%服务售予非中企，外交部回应","summary":"英国《金融时报》11月3日报道，英伟达近月要求数据中心及云服务客户至少51%的服务须售予非中国企业，此前并无该限制；指示由销售和地区团队口头传达，适用于全球新签合同，现有租赁协议不受影响。外交部发言人毛宁当日回应称，具体情况不了解，各方应按公平、透明、非歧视原则开展合作。【值得关注】管制从芯片清单延伸到算力服务去向，等于要求全球数据中心在中美之间选边，中东、东南亚项目合规成本上升，也可能加速中国客户转向国产芯片。","summaryFull":"英国《金融时报》11月3日报道，英伟达近月要求数据中心及云服务客户至少51%的服务须售予非中国企业，此前并无该限制；指示由销售和地区团队口头传达，适用于全球新签合同，现有租赁协议不受影响。外交部发言人毛宁当日回应称，具体情况不了解，各方应按公平、透明、非歧视原则开展合作。【值得关注】管制从芯片清单延伸到算力服务去向，等于要求全球数据中心在中美之间选边，中东、东南亚项目合规成本上升，也可能加速中国客户转向国产芯片。","sourceName":"央广网","sourceUrl":"https://news.cnr.cn/native/gd/20261103/t20261103_527861450.shtml","publishedAt":"2026-11-03T11:24:38.000Z","n":10},{"title":"Meta启动200亿至250亿美元双币债发行，首次涉足欧元债","summary":"Meta当地时间11月3日启动美元、欧元双币债发行，知情人士称合计募资200亿至250亿美元：美元债约150亿美元、分5档5至30年期，30年期初始指导价约较美国国债收益率上浮2.5个百分点，由花旗与摩根士丹利牵头；欧元债为首次发行，期限逾4年至逾38年。此前一周Meta已发225亿美元普通股和125亿美元优先股，并拟通过ATM再募至多600亿美元；2026年资本开支预计1350亿至1450亿美元，租约与合同承诺约8250亿美元，标普将AA-展望下调至负面。【值得关注】最优质发行人也需更高溢价、更长期限换资金，AI基建的边际融资成本正被重新定价，估值对利率的敏感度随之上升。","summaryFull":"Meta当地时间11月3日启动美元、欧元双币债发行，知情人士称合计募资200亿至250亿美元：美元债约150亿美元、分5档5至30年期，30年期初始指导价约较美国国债收益率上浮2.5个百分点，由花旗与摩根士丹利牵头；欧元债为首次发行，期限逾4年至逾38年。此前一周Meta已发225亿美元普通股和125亿美元优先股，并拟通过ATM再募至多600亿美元；2026年资本开支预计1350亿至1450亿美元，租约与合同承诺约8250亿美元，标普将AA-展望下调至负面。【值得关注】最优质发行人也需更高溢价、更长期限换资金，AI基建的边际融资成本正被重新定价，估值对利率的敏感度随之上升。","sourceName":"财联社","sourceUrl":"https://www.cls.cn/detail/2524272","publishedAt":"2026-11-03T15:16:00.000Z","n":11},{"title":"Brookfield联手Drax建英国1GW AI数据中心，总投资或超200亿英镑","summary":"Drax 11月3日宣布与Brookfield及其云基建平台Radiant合作，在英格兰北约克郡Drax电站厂区开发AI数据中心：首期最高100兆瓦、计划2028年一季度投用，2028—2031年再增500兆瓦，最终目标超1吉瓦。Brookfield估算含芯片采购的总投资或超200亿英镑（约268亿美元），首期初始投资25亿英镑；Drax伦敦股价早盘涨8.2%。英国正为战略级数据中心提供优先并网和审批支持。【值得关注】欧洲算力瓶颈已从芯片转向并网与土地，“电力+地产+资本”三方结构可能成为GW级园区扩张的标准模板。","summaryFull":"Drax 11月3日宣布与Brookfield及其云基建平台Radiant合作，在英格兰北约克郡Drax电站厂区开发AI数据中心：首期最高100兆瓦、计划2028年一季度投用，2028—2031年再增500兆瓦，最终目标超1吉瓦。Brookfield估算含芯片采购的总投资或超200亿英镑（约268亿美元），首期初始投资25亿英镑；Drax伦敦股价早盘涨8.2%。英国正为战略级数据中心提供优先并网和审批支持。【值得关注】欧洲算力瓶颈已从芯片转向并网与土地，“电力+地产+资本”三方结构可能成为GW级园区扩张的标准模板。","sourceName":"新浪财经","sourceUrl":"http://www.xincai.com/article/nixncmu6641415","publishedAt":"2026-11-03T09:06:38.000Z","n":12},{"title":"AMD Q3营收133.8亿美元增45%，数据中心85.5亿近翻倍、Q4指引170亿","summary":"美东11月3日盘后，AMD公布2026财年三季度财报：营收133.77亿美元、同比增45%创单季新高，数据中心收入85.46亿美元、同比增97%，占总营收64%；非GAAP每股收益2.09美元、同比增74%。四季度指引约170亿美元（±3%），中值对应同比增约66%，高于分析师预期；苏姿丰称2027年服务器收入将翻倍。当季自由现金流5.54亿美元、同比降64%。财报后盘后股价一度涨近10%。【值得关注】在英伟达主导的训练市场之外，EPYC与Helios证明推理和agent调度需求正在放量，但现金流与备货压力说明“抢产能”的代价已开始显现。","summaryFull":"美东11月3日盘后，AMD公布2026财年三季度财报：营收133.77亿美元、同比增45%创单季新高，数据中心收入85.46亿美元、同比增97%，占总营收64%；非GAAP每股收益2.09美元、同比增74%。四季度指引约170亿美元（±3%），中值对应同比增约66%，高于分析师预期；苏姿丰称2027年服务器收入将翻倍。当季自由现金流5.54亿美元、同比降64%。财报后盘后股价一度涨近10%。【值得关注】在英伟达主导的训练市场之外，EPYC与Helios证明推理和agent调度需求正在放量，但现金流与备货压力说明“抢产能”的代价已开始显现。","sourceName":"华尔街见闻","sourceUrl":"https://m.163.com/dy/article/LASFFRKK05198NMR.html","publishedAt":"2026-11-03T23:15:00.000Z","n":13}]},{"label":"Anthropic（A社）","focus":false,"hint":"本周窗口","items":[{"title":"Anthropic 开源 FlashProve：给模型办密码学「身份证」，单卡 H100 每秒出证 100+ token","summary":"Anthropic 前沿红队发布开源原型 FlashProve：用 zkSNARK 为「这条回复由哪款模型生成」出具密码学证明，可识破路由服务偷换便宜模型或篡改 token 流，且证明不泄露权重。400B MoE（Llama 4 Maverick、4bit）实测，单张 H100 证明速度超 100 token/s、每 1024 token 证明约 19MB，GPU 耗时约为 vLLM 推理的 70–95 倍；代码与 Lean 证明以 Apache 2.0 开源，官方称暂无部署计划。【值得关注】它把「模型身份」变成可审计事实，为评测与监管提供抓手，但 70–95 倍的证明开销决定其短期只能用于审计与高价值场景，难成日常默认项。","summaryFull":"Anthropic 前沿红队发布开源原型 FlashProve：用 zkSNARK 为「这条回复由哪款模型生成」出具密码学证明，可识破路由服务偷换便宜模型或篡改 token 流，且证明不泄露权重。400B MoE（Llama 4 Maverick、4bit）实测，单张 H100 证明速度超 100 token/s、每 1024 token 证明约 19MB，GPU 耗时约为 vLLM 推理的 70–95 倍；代码与 Lean 证明以 Apache 2.0 开源，官方称暂无部署计划。【值得关注】它把「模型身份」变成可审计事实，为评测与监管提供抓手，但 70–95 倍的证明开销决定其短期只能用于审计与高价值场景，难成日常默认项。","sourceName":"TechCrunch","sourceUrl":"https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/","publishedAt":"2026-11-03T22:41:00.000Z","n":14},{"title":"Anthropic 向 IPO 投资者推介芯片能力：15 人团队用 Claude 设计定制芯片","summary":"据 The Information，Anthropic 在 IPO 前投资者会面中把「AI 辅助半导体工程」列为核心优势：新组建 15 人硬件团队正用 Claude 加速定制芯片开发，称相较英伟达、AMD 的传统流程可显著缩短设计周期；公司还在接触 EDA 厂商，寻求专有设计数据集。风险有二：AI 设计工具若商业化或冲击 EDA 市场；自研芯片也可能让 Anthropic 与累计投入约 900 亿美元的亚马逊、英伟达等云与芯片供应商关系复杂化。此次估值或近 1.5 万亿美元。【值得关注】这是 IPO 叙事从「算力买家」转向「自研芯片」的信号，短期难改对英伟达、谷歌的依赖，但足以让 EDA 与定制芯片产业链重新定价。","summaryFull":"据 The Information，Anthropic 在 IPO 前投资者会面中把「AI 辅助半导体工程」列为核心优势：新组建 15 人硬件团队正用 Claude 加速定制芯片开发，称相较英伟达、AMD 的传统流程可显著缩短设计周期；公司还在接触 EDA 厂商，寻求专有设计数据集。风险有二：AI 设计工具若商业化或冲击 EDA 市场；自研芯片也可能让 Anthropic 与累计投入约 900 亿美元的亚马逊、英伟达等云与芯片供应商关系复杂化。此次估值或近 1.5 万亿美元。【值得关注】这是 IPO 叙事从「算力买家」转向「自研芯片」的信号，短期难改对英伟达、谷歌的依赖，但足以让 EDA 与定制芯片产业链重新定价。","sourceName":"财联社","sourceUrl":"https://www.cls.cn/detail/2524317","publishedAt":"2026-11-03T16:45:00.000Z","n":15},{"title":"Claude Code 与 Cowork 产品负责人 Cat Wu 离职，距 Anthropic IPO 仅数周","summary":"Business Insider 11 月 3 日报道，Anthropic 已确认 Claude Code 产品负责人 Cat Wu 离职：上周五离开、11 月 3 日下午在 X 发文告别；2024 年 8 月加入，先做研究向产品经理，与 Boris Cherny 把 Claude Code 做成核心产品，并负责 Cowork。另一名 Claude Code 成员 Thariq Shihipar 上月也已离开。距本月稍晚的 IPO 仅数周，Anthropic 未说明原因。【值得关注】Claude Code 是 Anthropic 收入与估值叙事的支柱，两位核心产品成员接连出走，市场会追问产品路线与团队稳定性。","summaryFull":"Business Insider 11 月 3 日报道，Anthropic 已确认 Claude Code 产品负责人 Cat Wu 离职：上周五离开、11 月 3 日下午在 X 发文告别；2024 年 8 月加入，先做研究向产品经理，与 Boris Cherny 把 Claude Code 做成核心产品，并负责 Cowork。另一名 Claude Code 成员 Thariq Shihipar 上月也已离开。距本月稍晚的 IPO 仅数周，Anthropic 未说明原因。【值得关注】Claude Code 是 Anthropic 收入与估值叙事的支柱，两位核心产品成员接连出走，市场会追问产品路线与团队稳定性。","sourceName":"Business Insider","sourceUrl":"https://www.businessinsider.com/claude-code-leader-cat-wu-exits-anthropic-before-big-ipo-2026-11","publishedAt":"2026-11-03T23:55:00.000Z","n":16},{"title":"Anthropic 年底算力超 3.5 吉瓦、明年翻倍至 7 吉瓦：谷歌承诺 1213 亿美元居首","summary":"《纽约时报》11 月 3 日援引知情人士称，Anthropic 预计今年底算力规模超过 3.5 吉瓦，明年翻倍至 7 吉瓦，相当于芝加哥全部家庭用电量。更新后的招股书显示，公司至 2045 年算力与芯片承诺达 8954 亿美元，其中近 700 亿在未来 12 个月生效；拆分看，谷歌 1213 亿、SpaceX 1205 亿、亚马逊 1100 亿、微软 449 亿美元。除巨头外，Anthropic 还向 Fluidstack、Lambda、Nscale 等 neocloud 采购，并自建团队采购冷却设备。【值得关注】电力与机柜正取代模型能力成为扩张瓶颈，承诺额高度集中于少数供应商，也让其 IPO 后的现金流与议价风险更受审视。","summaryFull":"《纽约时报》11 月 3 日援引知情人士称，Anthropic 预计今年底算力规模超过 3.5 吉瓦，明年翻倍至 7 吉瓦，相当于芝加哥全部家庭用电量。更新后的招股书显示，公司至 2045 年算力与芯片承诺达 8954 亿美元，其中近 700 亿在未来 12 个月生效；拆分看，谷歌 1213 亿、SpaceX 1205 亿、亚马逊 1100 亿、微软 449 亿美元。除巨头外，Anthropic 还向 Fluidstack、Lambda、Nscale 等 neocloud 采购，并自建团队采购冷却设备。【值得关注】电力与机柜正取代模型能力成为扩张瓶颈，承诺额高度集中于少数供应商，也让其 IPO 后的现金流与议价风险更受审视。","sourceName":"Yahoo Finance","sourceUrl":"https://finance.yahoo.com/technology/ai/articles/anthropic-targets-doubling-computing-capacity-133220675.html","publishedAt":"2026-11-03T13:32:00.000Z","n":17}]},{"label":"OpenAI","focus":false,"hint":"本周窗口","items":[{"title":"OpenAI GPT-6.2 Astra 疑灰度测试：Codex 用量页现独立标识，单账户占 19.8%","summary":"11 月 3 日，大量 Codex 用户反馈使用量统计页出现未公开标识「gpt-6.2-astra」，其中一个账户的调用占比达 19.8%，相关记录主要集中在 10 月 31 日。OpenAI 的 API 模型目录、更新日志与公开公告均未列出该型号，也未公布发布时间，TestingCatalog 判断为灰度或 A/B 测试。作为参照，GPT-6 Astra 于 9 月 3 日发布，Terminal-Bench 4.0 得分 57.9%。【值得关注】若灰度属实，GPT-6.2 有望在 11 月内转正，但部分用户已反馈 GPT-6 Astra 额度消耗变快，推理成本仍是订阅体系的硬约束，需等官方定价与上下文规格。","summaryFull":"11 月 3 日，大量 Codex 用户反馈使用量统计页出现未公开标识「gpt-6.2-astra」，其中一个账户的调用占比达 19.8%，相关记录主要集中在 10 月 31 日。OpenAI 的 API 模型目录、更新日志与公开公告均未列出该型号，也未公布发布时间，TestingCatalog 判断为灰度或 A/B 测试。作为参照，GPT-6 Astra 于 9 月 3 日发布，Terminal-Bench 4.0 得分 57.9%。【值得关注】若灰度属实，GPT-6.2 有望在 11 月内转正，但部分用户已反馈 GPT-6 Astra 额度消耗变快，推理成本仍是订阅体系的硬约束，需等官方定价与上下文规格。","sourceName":"IT之家","sourceUrl":"https://www.ithome.com/1/021/352.htm","publishedAt":"2026-11-03T02:32:47.000Z","n":18},{"title":"OpenAI 称 ChatGPT 搜索查询量达谷歌 20%，远超必应当年 3% 份额","summary":"OpenAI ChatGPT 消费者产品负责人 Adam Fry 在 11 月 2 日的媒体活动上称，ChatGPT 承接的搜索类查询量已相当于谷歌的 20%；口径是用户输入查询并触发联网搜索，不含定义术语或操作说明，但他未说明谷歌数据的来源。The Verge 以纳德拉 2023 年反垄断庭审时「必应约 3% 份额」作对比，并指出 OpenAI 搜索仍大量依赖必应。Fry 称广告未对产品造成负面影响，OpenAI 或在明年初启动 IPO。【值得关注】20% 是 OpenAI 自定口径，查询量不等于广告收入；若趋势延续，谷歌以搜索为入口的广告模式将首次面对规模化替代，也会成为 OpenAI IPO 叙事的关键支撑。","summaryFull":"OpenAI ChatGPT 消费者产品负责人 Adam Fry 在 11 月 2 日的媒体活动上称，ChatGPT 承接的搜索类查询量已相当于谷歌的 20%；口径是用户输入查询并触发联网搜索，不含定义术语或操作说明，但他未说明谷歌数据的来源。The Verge 以纳德拉 2023 年反垄断庭审时「必应约 3% 份额」作对比，并指出 OpenAI 搜索仍大量依赖必应。Fry 称广告未对产品造成负面影响，OpenAI 或在明年初启动 IPO。【值得关注】20% 是 OpenAI 自定口径，查询量不等于广告收入；若趋势延续，谷歌以搜索为入口的广告模式将首次面对规模化替代，也会成为 OpenAI IPO 叙事的关键支撑。","sourceName":"The Verge","sourceUrl":"https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search","publishedAt":"2026-11-03T18:30:00.000Z","n":19},{"title":"路透：OpenAI 员工多年前已警告安全漏洞，5 名知情人士称代码权限过宽","summary":"路透社 11 月 3 日援引 5 名知情人士称，早在 2022 年底 ChatGPT 发布前，OpenAI 员工就向高管和董事会反映安全管理松懈，认为管理层更在意追赶谷歌、Anthropic；任何有代码权限的员工都能查看大量项目底层细节，研究文档曾散落在 GitHub 与 Slack。10 月高管会议室被装录音设备、35 岁沙特籍工程师 Alfozan 被捕后，多名前员工称「并不意外」。路透社报道称，高级主管 Thibault Sottiaux 已牵头整改，8 月将约四分之一生产工程师调往安全基础设施。【值得关注】整改与 IPO 节奏存在张力，若访问控制和内部工具审查补不齐，这类内部人风险会直接冲击估值叙事。","summaryFull":"路透社 11 月 3 日援引 5 名知情人士称，早在 2022 年底 ChatGPT 发布前，OpenAI 员工就向高管和董事会反映安全管理松懈，认为管理层更在意追赶谷歌、Anthropic；任何有代码权限的员工都能查看大量项目底层细节，研究文档曾散落在 GitHub 与 Slack。10 月高管会议室被装录音设备、35 岁沙特籍工程师 Alfozan 被捕后，多名前员工称「并不意外」。路透社报道称，高级主管 Thibault Sottiaux 已牵头整改，8 月将约四分之一生产工程师调往安全基础设施。【值得关注】整改与 IPO 节奏存在张力，若访问控制和内部工具审查补不齐，这类内部人风险会直接冲击估值叙事。","sourceName":"金融界","sourceUrl":"https://finance.jrj.com.cn/2026/11/04080759002489.shtml","publishedAt":"2026-11-04T00:07:12.000Z","n":20},{"title":"OpenAI 聘 Uber 总裁 Hazelbaker 任首席企业事务官：空缺 10 个月、12 月到任","summary":"OpenAI 于 11 月 3 日宣布，聘请 Uber 总裁兼首席企业事务官 Jill Hazelbaker 出任首席企业事务官，负责全球传播事务，直接向联合创始人兼总裁 Greg Brockman 汇报，12 月初到任。该职位在前任 Hannah Wong 离任后空缺约 10 个月，Hazelbaker 在 Uber 任职 11 年，此前在 Snap 与谷歌担任高管，将常驻东海岸并定期前往旧金山。【值得关注】在监管压力与 IPO 推进的关键窗口补齐对外事务一把手，说明 OpenAI 正把「赢得公众信任」当成与算力、模型并列的基础设施来投入，公关与政策博弈将更前置。","summaryFull":"OpenAI 于 11 月 3 日宣布，聘请 Uber 总裁兼首席企业事务官 Jill Hazelbaker 出任首席企业事务官，负责全球传播事务，直接向联合创始人兼总裁 Greg Brockman 汇报，12 月初到任。该职位在前任 Hannah Wong 离任后空缺约 10 个月，Hazelbaker 在 Uber 任职 11 年，此前在 Snap 与谷歌担任高管，将常驻东海岸并定期前往旧金山。【值得关注】在监管压力与 IPO 推进的关键窗口补齐对外事务一把手，说明 OpenAI 正把「赢得公众信任」当成与算力、模型并列的基础设施来投入，公关与政策博弈将更前置。","sourceName":"Fortune","sourceUrl":"https://fortune.com/2026/11/03/openai-hires-uber-jill-hazelbaker-to-to-lead-communications/","publishedAt":"2026-11-03T22:28:00.000Z","n":21}]},{"label":"Tibo · Codex 额度重置信号","focus":false,"hint":"本周窗口","items":[{"title":"11/04 官方定价文档补齐 Plus 五小时消息区间与 credits 费率，仍无并池总量","summary":"OpenAI 定价文档页标注 11/04 08:45（北京）更新：Plus 与 Business 标准席位每 5 小时本地消息为 Astra 5–45 条、6.1 Sol 15–160 条、6 Luna 350–3000 条，Pro 100/200/500 无 5 小时限额；credits 按每百万 token 计，Astra 输入 250/缓存 25/输出 1250，6.1 Sol 为 50/2.5/250。仍只写「12 月起」共用，无生效日、无各档 token 总量。【值得关注】官方给的是消息区间＋费率双轨估算而非承诺值，把并池争议转向「同一任务烧多少 token」，12 月前不补总量口径，Plus 落差会被放大。","summaryFull":"OpenAI 定价文档页标注 11/04 08:45（北京）更新：Plus 与 Business 标准席位每 5 小时本地消息为 Astra 5–45 条、6.1 Sol 15–160 条、6 Luna 350–3000 条，Pro 100/200/500 无 5 小时限额；credits 按每百万 token 计，Astra 输入 250/缓存 25/输出 1250，6.1 Sol 为 50/2.5/250。仍只写「12 月起」共用，无生效日、无各档 token 总量。【值得关注】官方给的是消息区间＋费率双轨估算而非承诺值，把并池争议转向「同一任务烧多少 token」，12 月前不补总量口径，Plus 落差会被放大。","sourceName":"OpenAI 官方文档","sourceUrl":"https://learn.chatgpt.com/docs/pricing","publishedAt":"2026-11-04T00:45:47.000Z","n":22},{"title":"11/04 两张重置卡用后额度掉得更快？大佬说帖引同感，回复讽 Plus 被砍半","summary":"11/04 09:13，大佬说用户 TimeMachine 称领了 Tibo 收官的两张重置卡后额度「蹭蹭往下掉」，任务量与平时差不多；跟帖 WindGoesOn 表示「跟用不用卡没关系，这两天就是掉得快」，Dev_Leo 讽刺「把 Plus 砍掉一半额度，就实现了 Pro 以上翻倍的承诺」。帖内无官方回应，也无人贴 token 账单。【值得关注】这是收官后第一波「重置卡是否真恢复原量」的体感反馈，与同日 GitHub 异常消耗报告同向；若只是计量口径变化，OpenAI 需尽快给出可核对账单，否则「翻倍靠砍 Plus」会固化。","summaryFull":"11/04 09:13，大佬说用户 TimeMachine 称领了 Tibo 收官的两张重置卡后额度「蹭蹭往下掉」，任务量与平时差不多；跟帖 WindGoesOn 表示「跟用不用卡没关系，这两天就是掉得快」，Dev_Leo 讽刺「把 Plus 砍掉一半额度，就实现了 Pro 以上翻倍的承诺」。帖内无官方回应，也无人贴 token 账单。【值得关注】这是收官后第一波「重置卡是否真恢复原量」的体感反馈，与同日 GitHub 异常消耗报告同向；若只是计量口径变化，OpenAI 需尽快给出可核对账单，否则「翻倍靠砍 Plus」会固化。","sourceName":"大佬说","sourceUrl":"https://locdd.com/t/topic/106563","publishedAt":"2026-11-04T01:13:33.000Z","n":23},{"title":"11/04 GitHub：Plus 用户 30–90 分钟任务，周额度被指异常流失","summary":"11/04 07:56（北京），openai/codex 出现 Plus 用户报告：11/3–11/4 起常规任务耗时升至 30–90 分钟，一次只改 10 个文件、净增 110 行的改动用了 37 分 50 秒，另一次 CSS/SVG/JS 改动跑了约 89 分钟并重写整份 site-runtime.js，产生 +2418/−2350 行 diff；作者称周额度被异常消耗，issue 开放、3 条评论、暂无官方回复。【值得关注】它与大佬说的体感互相印证，指向并池前计量过渡期风险：同样任务在 11 月被记更多 token，12 月并池后 Plus 更难判断自己买了多少量。","summaryFull":"11/04 07:56（北京），openai/codex 出现 Plus 用户报告：11/3–11/4 起常规任务耗时升至 30–90 分钟，一次只改 10 个文件、净增 110 行的改动用了 37 分 50 秒，另一次 CSS/SVG/JS 改动跑了约 89 分钟并重写整份 site-runtime.js，产生 +2418/−2350 行 diff；作者称周额度被异常消耗，issue 开放、3 条评论、暂无官方回复。【值得关注】它与大佬说的体感互相印证，指向并池前计量过渡期风险：同样任务在 11 月被记更多 token，12 月并池后 Plus 更难判断自己买了多少量。","sourceName":"GitHub","sourceUrl":"https://github.com/openai/codex/issues/59262","publishedAt":"2026-11-03T23:56:14.000Z","n":24},{"title":"11/02 Plus 退订潮登 Reddit 千分热帖：实测 5 页 PPT 吃掉周额度 5–10%","summary":"11/02 12:05（北京），動區 BlockTempo 报道：12 月起 Plus/Pro/Business 的 ChatGPT 与 Codex 共用额度、按 token 计量、仅 Instant 不扣，消息自 11/1 传开后引发退订声浪。Reddit r/ChatGPT 热帖 1,054 分、602 条留言；有用户按其假设推算 Plus 每周只剩 33–67 题复杂提问，笔者实测用 Codex 做 5 页简报约耗周额度 5%–10%。官方未公布各档 token 数，也未提补偿。【值得关注】情绪已从「求重置」转为「算账退订」，Plus 是并池里唯一没拿到翻倍的档位；12 月前不给过渡额度或折算示例，退订会从口号变成实际流失。","summaryFull":"11/02 12:05（北京），動區 BlockTempo 报道：12 月起 Plus/Pro/Business 的 ChatGPT 与 Codex 共用额度、按 token 计量、仅 Instant 不扣，消息自 11/1 传开后引发退订声浪。Reddit r/ChatGPT 热帖 1,054 分、602 条留言；有用户按其假设推算 Plus 每周只剩 33–67 题复杂提问，笔者实测用 Codex 做 5 页简报约耗周额度 5%–10%。官方未公布各档 token 数，也未提补偿。【值得关注】情绪已从「求重置」转为「算账退订」，Plus 是并池里唯一没拿到翻倍的档位；12 月前不给过渡额度或折算示例，退订会从口号变成实际流失。","sourceName":"動區 BlockTempo","sourceUrl":"https://coinmarketcap.com/community/zh/articles/6ae80bed43122e02a9cbb921/","publishedAt":"2026-11-02T04:05:01.000Z","n":25}]}],"total":25};
+const BUILD = "2026-11-04 09:29";
+
+const COLORS = ["#4f46e5","#0891b2","#059669","#d97706","#7c3aed","#db2777","#dc2626","#0d9488"];
+const WEEK = ["星期日","星期一","星期二","星期三","星期四","星期五","星期六"];
+
+function pad(x){return x<10?"0"+x:x;}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));}
+
+function fmtDateHuman(isoDate){
+  const [y,m,d] = isoDate.split("-").map(Number);
+  return `${y}年${m}月${d}日 ${WEEK[new Date(Date.UTC(y,m-1,d)).getUTCDay()]}`;
+}
+// 收录窗口
+function fmtWindow(ws, we){
+  if(!ws||!we) return "";
+  const a = ws.slice(5,10).replace("-","月")+"日";
+  const b = we.slice(5,10).replace("-","月")+"日";
+  const days = Math.round((new Date(we) - new Date(ws))/86400000);
+  return `收录窗口：${a} — ${b}（${days} 天 · 北京时间）`;
+}
+// ISO -> 北京时间人话 + 相对日期 + 距报告日天数
+// 返回 {text, age}  age = 距报告日的天数（>=0 为窗口内，<0 表示未来日期）
+function fmtTime(iso, refDate){
+  if(!iso) return {text:"本期收录", age:null};
+  const u = new Date(iso);
+  if(isNaN(u)) return {text:"本期收录", age:null};
+  const bj = new Date(u.getTime() + 8*3600*1000);          // 移到北京时间
+  const h = bj.getUTCHours(), mi = bj.getUTCMinutes();
+  const mon = bj.getUTCMonth()+1, day = bj.getUTCDate(), yr = bj.getUTCFullYear();
+  const period = h<6?"凌晨":h<12?"上午":h<14?"中午":h<18?"下午":"晚上";
+  let rel = "", age = null;
+  if(refDate){
+    const [ry,rm,rd] = refDate.split("-").map(Number);
+    age = Math.round((Date.UTC(yr,mon-1,day) - Date.UTC(ry,rm-1,rd))/86400000);
+    if(age===0) rel = "今天 ";
+    else if(age===-1) rel = "昨天 ";
+    else if(age===-2) rel = "前天 ";
+  }
+  return {text:`${rel}${mon}月${day}日 ${period}${h}:${pad(mi)}`, age};
+}
+
+const total = DATA.sections.reduce((a,s)=>a+s.items.length,0);
+
+document.getElementById("hero-eyebrow").textContent = (DATA.eyebrow || "AI HOT · 每日晨报");
+document.getElementById("hero-date").textContent = fmtDateHuman(DATA.date) + " · " + (DATA.reportName || "AI 晨报");
+document.getElementById("hero-window").textContent =
+  (DATA.focusNote || "") + (DATA.focusNote ? "　|　" : "") + fmtWindow(DATA.windowStart, DATA.windowEnd);
+document.getElementById("hero-total").textContent = String(total);
+document.title = `${DATA.date} ${DATA.reportName || "AI 晨报"} · ${total} 条`;
+
+// Hero 统计（可点击跳转）
+const statsEl = document.getElementById("hero-stats");
+DATA.sections.forEach((s,i)=>{
+  const c = COLORS[i%COLORS.length];
+  const a = document.createElement("a");
+  a.className="stat"; a.href="#sec-"+i;
+  a.innerHTML = `<div class="num" style="color:${c}">${s.items.length}</div><div class="lbl">${esc(s.label)}</div>`;
+  statsEl.appendChild(a);
+});
+
+// 导航
+const navInner = document.getElementById("nav-inner");
+DATA.sections.forEach((s,i)=>{
+  const a = document.createElement("a");
+  a.className="tab"; a.href="#sec-"+i; a.dataset.sec="sec-"+i;
+  a.innerHTML = `${esc(s.label)}<span class="cnt">${s.items.length}</span>`;
+  navInner.appendChild(a);
+});
+
+// 正文
+const main = document.getElementById("main");
+
+// 本期主线
+if(Array.isArray(DATA.highlights) && DATA.highlights.length){
+  const b = document.createElement("div");
+  b.className = "brief";
+  b.innerHTML = `<h2>📌 本期主线</h2><ul>${DATA.highlights.map(h=>`<li>${esc(h)}</li>`).join("")}</ul>`;
+  main.appendChild(b);
+}
+
+DATA.sections.forEach((s,i)=>{
+  const c = COLORS[i%COLORS.length];
+  const sec = document.createElement("section");
+  sec.className="section"; sec.id="sec-"+i;
+  const hint = s.hint ? `<span class="hint">${esc(s.hint)}</span>` : "";
+  sec.innerHTML = `<div class="section-head"><span class="bar" style="background:${c}"></span>`
+    + `<h2>${esc(s.label)}</h2><span class="count">${s.items.length} 条</span>${hint}</div>`;
+  const grid = document.createElement("div");
+  grid.className="grid";
+  s.items.forEach(it=>{
+    const t = fmtTime(it.publishedAt, DATA.date);
+    const card = document.createElement("article");
+    card.className="card"; card.id = "n" + it.n;
+    card.dataset.search = [it.title, it.summary, it.sourceName, s.label].join(" ").toLowerCase();
+    const ageBadge = (t.age===null||t.age===undefined) ? ""
+      : `<span class="age ${t.age<=1?"fresh":"stale"}">${t.age<=0 ? "窗口内" : t.age+" 天前"}</span>`;
+    card.innerHTML = `
+      <div class="top">
+        <a class="serial" style="background:${c}" href="#n${it.n}" title="本条永久链接">${it.n}</a>
+        <span class="chip" title="${esc(it.sourceName)}"><span class="dot" style="background:${c}"></span>${esc(it.sourceName)}</span>
+      </div>
+      <h3><a href="${esc(it.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(it.title)}</a></h3>
+      <div class="meta"><span class="time">🕒 北京时间 ${esc(t.text)}</span>${ageBadge}</div>
+      <p class="summary" title="${esc(it.summaryFull||it.summary)}">${esc(it.summary)}</p>
+      <a class="read" href="${esc(it.sourceUrl)}" target="_blank" rel="noopener noreferrer">查看原文 →</a>
+    `;
+    grid.appendChild(card);
+  });
+  sec.appendChild(grid);
+  main.appendChild(sec);
+});
+
+// 页脚
+document.getElementById("foot-total").textContent = "共 " + total + " 条 · " + DATA.sections.length + " 个板块";
+const src = document.getElementById("foot-source");
+src.textContent = DATA.source || "AI HOT";
+src.href = DATA.canonical || "#";
+document.getElementById("foot-note").textContent =
+  (DATA.footnote || "由 newspipe 生成") + " · " + BUILD;
+
+// 导航高亮
+const navLinks = Array.from(navInner.children);
+const obs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      navLinks.forEach(a=>a.classList.toggle("active", a.dataset.sec===e.target.id));
+    }
+  });
+},{rootMargin:"-45% 0px -50% 0px", threshold:0});
+DATA.sections.forEach((_,i)=>{ const el=document.getElementById("sec-"+i); if(el) obs.observe(el); });
+
+// ---- 搜索过滤（支持多关键词，空格分隔，全部命中） ----
+const qEl = document.getElementById("q");
+const emptyHit = document.getElementById("empty-hit");
+const cards = Array.from(document.querySelectorAll(".card"));
+const sections = Array.from(document.querySelectorAll(".section"));
+qEl.addEventListener("input", ()=>{
+  const terms = qEl.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let hits = 0;
+  cards.forEach(card=>{
+    const hay = card.dataset.search;
+    const ok = terms.every(t=>hay.includes(t));
+    card.style.display = ok ? "" : "none";
+    if(ok) hits++;
+  });
+  sections.forEach(sec=>{
+    const vis = Array.from(sec.querySelectorAll(".card")).filter(c=>c.style.display!=="none").length;
+    sec.style.display = vis ? "" : "none";
+    const cnt = sec.querySelector(".count");
+    if(cnt) cnt.textContent = terms.length ? `${vis}/${sec.querySelectorAll(".card").length} 条` : `${sec.querySelectorAll(".card").length} 条`;
+  });
+  emptyHit.style.display = (terms.length && !hits) ? "block" : "none";
+});
+document.addEventListener("keydown", e=>{
+  if(e.key==="/" && document.activeElement!==qEl){ e.preventDefault(); qEl.focus(); }
+  else if(e.key==="Escape" && document.activeElement===qEl){ qEl.value=""; qEl.dispatchEvent(new Event("input")); qEl.blur(); }
+});
+
+// ---- 深色模式 ----
+const themeBtn = document.getElementById("theme");
+const saved = (()=>{ try{ return localStorage.getItem("news-theme"); }catch(_){ return null; } })();
+function applyTheme(t){ document.documentElement.dataset.theme = t; try{ localStorage.setItem("news-theme", t); }catch(_){} }
+if(saved) applyTheme(saved);
+else if(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) applyTheme("dark");
+themeBtn.addEventListener("click", ()=>{
+  applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+});
+
+// ---- 回到顶部 ----
+const toTop = document.getElementById("to-top");
+toTop.addEventListener("click", ()=>window.scrollTo({top:0,behavior:"smooth"}));
+window.addEventListener("scroll", ()=>{ toTop.classList.toggle("on", window.scrollY > 600); }, {passive:true});
+</script>
+</body>
+</html>

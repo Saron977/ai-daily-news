@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Daytona 完成 6000 万美元 B 轮：估值 10 亿美元，Cursor、Cognition 都是其沙箱客户",
+    "summary": "《财富》10 月 20 日报道，为 AI agent 提供云端沙箱的 Daytona 完成 6000 万美元 B 轮、估值 10 亿美元，FirstMark 领投，多位硅谷创始人跟投，约 5000 万美元来自老股东，累计融资约 9100 万美元。客户含 Anthropic、OpenAI、英伟达、Cursor、Cognition、Meta；Snorkel 已开出逾 100 万个沙箱，公司称 1 至 9 月营收年化增 25 倍。【值得关注】编码 agent 的竞争正从「用哪个模型」转向「在哪台机器上跑」，只装必要软件、只开必要网络的最小权限沙箱既是安全边界，也正成为按任务计费的新单位。",
+    "summaryFull": "《财富》10 月 20 日报道，为 AI agent 提供云端沙箱的 Daytona 完成 6000 万美元 B 轮、估值 10 亿美元，FirstMark 领投，多位硅谷创始人跟投，约 5000 万美元来自老股东，累计融资约 9100 万美元。客户含 Anthropic、OpenAI、英伟达、Cursor、Cognition、Meta；Snorkel 已开出逾 100 万个沙箱，公司称 1 至 9 月营收年化增 25 倍。【值得关注】编码 agent 的竞争正从「用哪个模型」转向「在哪台机器上跑」，只装必要软件、只开必要网络的最小权限沙箱既是安全边界，也正成为按任务计费的新单位。",
+    "sourceName": "Fortune",
+    "sourceUrl": "https://fortune.com/2026/10/20/daytona-startup-building-the-agentic-cloud-valued-at-1-billion-in-latest-funding-round/",
+    "publishedAt": "2026-10-20T12:00:00.000Z"
+  },
+  {
+    "title": "Claude Code 2.1.305：修复 2.1.304 致 Vertex/Bedrock 全量请求失败",
+    "summary": "Claude Code 2.1.305 北京时间 10 月 21 日凌晨发布。日志称修复 2.1.304 的回归：当网关拒绝 tool search 或 ToolSearch 未列入 --tools 时，发往 Vertex、Bedrock 等供应商的请求会全部失败，现改为去掉该能力重试。新增 sandbox.allowNestedUserNamespaces，允许 Linux 沙箱内命令创建用户命名空间，官方注明这会绕过沙箱文件保护；并修复裸仓库 worktree 起点、同名 MCP 覆盖等问题。【值得关注】回归修复比新功能更救命：前一版让走企业网关的团队全线不可用；而「绕开沙箱」默认关闭，等于把可用性与隔离的取舍交回运维。",
+    "summaryFull": "Claude Code 2.1.305 北京时间 10 月 21 日凌晨发布。日志称修复 2.1.304 的回归：当网关拒绝 tool search 或 ToolSearch 未列入 --tools 时，发往 Vertex、Bedrock 等供应商的请求会全部失败，现改为去掉该能力重试。新增 sandbox.allowNestedUserNamespaces，允许 Linux 沙箱内命令创建用户命名空间，官方注明这会绕过沙箱文件保护；并修复裸仓库 worktree 起点、同名 MCP 覆盖等问题。【值得关注】回归修复比新功能更救命：前一版让走企业网关的团队全线不可用；而「绕开沙箱」默认关闭，等于把可用性与隔离的取舍交回运维。",
+    "sourceName": "GitHub Releases",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.305",
+    "publishedAt": "2026-10-20T20:46:50.000Z"
+  },
+  {
+    "title": "Copilot CLI 1.0.101：工作流子代理支持结构化输出，团队插件走 GitHub 市场",
+    "summary": "GitHub Copilot CLI 1.0.101 发布（北京时间 10 月 21 日凌晨）。动态工作流的子代理在受支持模型上可返回原生结构化结果；新增 assistedApprovalInstructions，用说明引导 Assisted Permissions 的确认判断；创建并进入目录的 shell 命令改为请求路径授权。团队可从团队自定义的 GitHub 市场安装指派插件，扩展能力申请改为显式批准；无 OAuth 处理器的 headless/SDK 会话在令牌需登录时跳过 MCP 连接。【值得关注】审批语义正在分层：哪些走策略、哪些必须显式批准、哪些交给自然语言说明，直接决定 CI 里能否无人值守地跑 agent。",
+    "summaryFull": "GitHub Copilot CLI 1.0.101 发布（北京时间 10 月 21 日凌晨）。动态工作流的子代理在受支持模型上可返回原生结构化结果；新增 assistedApprovalInstructions，用说明引导 Assisted Permissions 的确认判断；创建并进入目录的 shell 命令改为请求路径授权。团队可从团队自定义的 GitHub 市场安装指派插件，扩展能力申请改为显式批准；无 OAuth 处理器的 headless/SDK 会话在令牌需登录时跳过 MCP 连接。【值得关注】审批语义正在分层：哪些走策略、哪些必须显式批准、哪些交给自然语言说明，直接决定 CI 里能否无人值守地跑 agent。",
+    "sourceName": "GitHub",
+    "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.101",
+    "publishedAt": "2026-10-20T18:49:53.000Z"
+  },
+  {
+    "title": "微软 MIT 开源编码 agent 评测平台 Scope：Cosmos DB 分区键采用率 47%→100%",
+    "summary": "微软开源 MIT 许可、可自托管的编码 agent 评测平台 Scope，提出 DevAx（开发者 agent 体验）。可驱动 GitHub Copilot、Claude Code 等真实 agent，按任务与 persona 固定模型、skills、MCP 服务器版本，用 DAG 组织验收标准、LLM Judge 打分，留存轨迹与快照。Azure Cosmos DB 用 8 个场景跑出 20 个 Agent Kit 问题、27 个文档问题，层级分区键采用率随后从 47% 升到 100%。【值得关注】把「agent 能否用我的产品」变成可复现实验，等于给 SDK 与文档团队加了一条 agent 反馈通道；自托管让私有代码不必外流。",
+    "summaryFull": "微软开源 MIT 许可、可自托管的编码 agent 评测平台 Scope，提出 DevAx（开发者 agent 体验）。可驱动 GitHub Copilot、Claude Code 等真实 agent，按任务与 persona 固定模型、skills、MCP 服务器版本，用 DAG 组织验收标准、LLM Judge 打分，留存轨迹与快照。Azure Cosmos DB 用 8 个场景跑出 20 个 Agent Kit 问题、27 个文档问题，层级分区键采用率随后从 47% 升到 100%。【值得关注】把「agent 能否用我的产品」变成可复现实验，等于给 SDK 与文档团队加了一条 agent 反馈通道；自托管让私有代码不必外流。",
+    "sourceName": "Microsoft Open Source Blog",
+    "sourceUrl": "https://opensource.microsoft.com/blog/2026/10/19/introducing-scope-open-source-evaluation-for-ai-coding-agents/",
+    "publishedAt": "2026-10-19T16:00:00.000Z"
+  }
+]

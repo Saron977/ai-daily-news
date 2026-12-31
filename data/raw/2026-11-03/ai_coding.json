@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Messages API 公测 message threads：首字延迟降约 35%，Claude Code 默认启用",
+    "summary": "Anthropic 11 月 2 日公测 message threads：首次请求发送完整对话开启线程，之后每次只发新消息和上一条响应 ID，线程在内存加密保存、最后请求 5 分钟后过期。官方称多数 Claude Code 用户已默认开启，50 万至 100 万 token 的请求首字延迟中位数降约 35%，但每轮仍读取完整对话，token 消耗不变；原生平台及 AWS、Microsoft Foundry、Google Cloud 均可使用。【值得关注】长会话的重复上传被服务端缓存替代，编码 agent 响应手感会明显改善；但 5 分钟过期意味着低频长任务仍要回退到全量重发。",
+    "summaryFull": "Anthropic 11 月 2 日公测 message threads：首次请求发送完整对话开启线程，之后每次只发新消息和上一条响应 ID，线程在内存加密保存、最后请求 5 分钟后过期。官方称多数 Claude Code 用户已默认开启，50 万至 100 万 token 的请求首字延迟中位数降约 35%，但每轮仍读取完整对话，token 消耗不变；原生平台及 AWS、Microsoft Foundry、Google Cloud 均可使用。【值得关注】长会话的重复上传被服务端缓存替代，编码 agent 响应手感会明显改善；但 5 分钟过期意味着低频长任务仍要回退到全量重发。",
+    "sourceName": "Anthropic 官方博客",
+    "sourceUrl": "https://claude.com/resources/articles/message-threads",
+    "publishedAt": "2026-11-02T13:00:00.000Z"
+  },
+  {
+    "title": "5 款 AI 编程工具内置浏览器被曝越权：Cursor 已修，Codex 与 VS Code 仍未修复",
+    "summary": "安全公司 Forever Security 披露 Embrace 嵌入式浏览器漏洞，波及 Cursor、Copilot、Claude Desktop、VS Code 与 Codex。本地 HTML 可借 Web Worker 绕过目录限制读取全盘文件，Codex 甚至无目录限制，可读到 SSH 私钥与云凭证；Cursor 可被提示注入触发 RCE，Copilot 地址栏可伪造。Cursor 10 月 1 日、Copilot 10 月 13 日已修（v1.1.29），Codex 与 VS Code 仍未修复。【值得关注】AI 编程工具把浏览器权限接进本地文件系统，等于给提示注入开后门；补丁前别用内置浏览器打开不可信 HTML。",
+    "summaryFull": "安全公司 Forever Security 披露 Embrace 嵌入式浏览器漏洞，波及 Cursor、Copilot、Claude Desktop、VS Code 与 Codex。本地 HTML 可借 Web Worker 绕过目录限制读取全盘文件，Codex 甚至无目录限制，可读到 SSH 私钥与云凭证；Cursor 可被提示注入触发 RCE，Copilot 地址栏可伪造。Cursor 10 月 1 日、Copilot 10 月 13 日已修（v1.1.29），Codex 与 VS Code 仍未修复。【值得关注】AI 编程工具把浏览器权限接进本地文件系统，等于给提示注入开后门；补丁前别用内置浏览器打开不可信 HTML。",
+    "sourceName": "The Elec",
+    "sourceUrl": "https://www.thelec.net/news/articleView.html?idxno=15134",
+    "publishedAt": "2026-11-02T01:23:27.000Z"
+  },
+  {
+    "title": "DeepSeek Harness 上线 Creator Mode：一句话生成可安装插件，番茄钟 5 分 24 秒完成",
+    "summary": "DeepSeek Harness 团队 11 月 2 日推出 Creator Mode：用自然语言描述需求，即可生成可安装的自定义插件，扩展工具、技能与交互界面。官方以「你的 Harness，由你定义」为口号，发布 7 组中英文演示提示词，覆盖 3D 建筑展厅、Transformer 三维可视化、像素风界面、海报与视频编辑工作台、论文阅读器、会话统计等；演示中悬浮番茄钟插件从开发到安装验证约 5 分 24 秒。官方提示部分插件经多轮对话调整，单条提示词未必能复现最终效果。【值得关注】插件自动生成把「让 agent 写代码」推进到「让 agent 改造自己的运行环境」，但代码正确性、权限与第三方插件质量仍缺审核机制。",
+    "summaryFull": "DeepSeek Harness 团队 11 月 2 日推出 Creator Mode：用自然语言描述需求，即可生成可安装的自定义插件，扩展工具、技能与交互界面。官方以「你的 Harness，由你定义」为口号，发布 7 组中英文演示提示词，覆盖 3D 建筑展厅、Transformer 三维可视化、像素风界面、海报与视频编辑工作台、论文阅读器、会话统计等；演示中悬浮番茄钟插件从开发到安装验证约 5 分 24 秒。官方提示部分插件经多轮对话调整，单条提示词未必能复现最终效果。【值得关注】插件自动生成把「让 agent 写代码」推进到「让 agent 改造自己的运行环境」，但代码正确性、权限与第三方插件质量仍缺审核机制。",
+    "sourceName": "华尔街见闻",
+    "sourceUrl": "https://awtmt.com/articles/3785017",
+    "publishedAt": "2026-11-02T13:57:00.000Z"
+  },
+  {
+    "title": "Vercel 开源 agent-desktop：编码 agent 可后台操控桌面，子代理各有独立光标",
+    "summary": "Vercel Labs 10 月 31 日发布 agent-desktop，让编码 agent 直接操作三平台桌面应用：不靠截图猜坐标，而是读取系统可访问性树并返回带 ref 的 JSON，按 ref 点击输入后再快照确认；默认后台运行、不抢鼠标焦点，多子代理各有独立光标。项目为 Apache-2.0，npm 安装，需 macOS 13+/Win10 1809+/Ubuntu 24.04+，1.0.2 于 10 月 30 日发布。【值得关注】把可访问性树而非像素作为操作接口，成本与可靠性优于截图方案，桌面自动化可能成为编码 agent 的下一项标准能力；但读取整个桌面也放大了隐私与误操作风险。",
+    "summaryFull": "Vercel Labs 10 月 31 日发布 agent-desktop，让编码 agent 直接操作三平台桌面应用：不靠截图猜坐标，而是读取系统可访问性树并返回带 ref 的 JSON，按 ref 点击输入后再快照确认；默认后台运行、不抢鼠标焦点，多子代理各有独立光标。项目为 Apache-2.0，npm 安装，需 macOS 13+/Win10 1809+/Ubuntu 24.04+，1.0.2 于 10 月 30 日发布。【值得关注】把可访问性树而非像素作为操作接口，成本与可靠性优于截图方案，桌面自动化可能成为编码 agent 的下一项标准能力；但读取整个桌面也放大了隐私与误操作风险。",
+    "sourceName": "ShiftDelete",
+    "sourceUrl": "https://shiftdelete.net/en/vercel-agent-desktop-en",
+    "publishedAt": "2026-11-01T07:29:03.000Z"
+  }
+]

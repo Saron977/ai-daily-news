@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Claude Code 2.1.333：评审改读 REVIEW.md，工作流可单独停一个 agent",
+    "summary": "11 月 30 日：Claude Code 发布 2.1.333。/code-review 本地评审改为遵循默认分支根的 REVIEW.md；工作流中可只停一个 agent、其余继续；网关 429 新增 spend_limit_reached 错误码；plugin validate 增加 Runs 列表与登记名；/plugin 增设 Built-in 分组标签；mod 侧新增 $.prompt.submit 的 wait:false 与 $.state.set 的 lasts:\"transcript\"。【值得关注】可单独停一个 agent、状态随回滚与压缩存活，说明多 agent 编排开始从全有全无转向细粒度干预。",
+    "sourceName": "Claude Code 官方发布说明",
+    "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+    "publishedAt": "2026-11-30T22:30:49.000Z",
+    "summaryFull": "11 月 30 日：Claude Code 发布 2.1.333。/code-review 本地评审改为遵循默认分支根的 REVIEW.md；工作流中可只停一个 agent、其余继续；网关 429 新增 spend_limit_reached 错误码；plugin validate 增加 Runs 列表与登记名；/plugin 增设 Built-in 分组标签；mod 侧新增 $.prompt.submit 的 wait:false 与 $.state.set 的 lasts:\"transcript\"。【值得关注】可单独停一个 agent、状态随回滚与压缩存活，说明多 agent 编排开始从全有全无转向细粒度干预。"
+  },
+  {
+    "title": "智谱 ZCode 上线 Goal 模式与子智能体：称真实任务通过率比配 Claude Code 高 2.39%",
+    "summary": "11 月 30 日：智谱升级 ZCode，上线 Goal、Subagents、Remote Control、闲时任务四项能力。Goal 模式下开发者只给可验收目标，Agent 自行拆解、改码、跑命令、验测试直至达标；Subagents 分通用编码与只读 Explore，隔离探索上下文；Remote Control 允许手机接管桌面会话；闲时任务低峰执行且不扣 Coding Plan 积分。官方称 GLM-5.2 配 ZCode 的真实任务通过率比配 Claude Code 高 2.39%，缓存命中率超 98%。【值得关注】把 Claude Code 当基线、把缓存与闲时成本写进产品，国产编码工具已在工程化与单位成本上正面竞争。",
+    "sourceName": "PromptTree",
+    "sourceUrl": "https://www.prompttree.cn/article/6b0cb6ecbee920ee5dee02fe",
+    "publishedAt": "2026-11-29T23:36:00.000Z",
+    "summaryFull": "11 月 30 日：智谱升级 ZCode，上线 Goal、Subagents、Remote Control、闲时任务四项能力。Goal 模式下开发者只给可验收目标，Agent 自行拆解、改码、跑命令、验测试直至达标；Subagents 分通用编码与只读 Explore，隔离探索上下文；Remote Control 允许手机接管桌面会话；闲时任务低峰执行且不扣 Coding Plan 积分。官方称 GLM-5.2 配 ZCode 的真实任务通过率比配 Claude Code 高 2.39%，缓存命中率超 98%。【值得关注】把 Claude Code 当基线、把缓存与闲时成本写进产品，国产编码工具已在工程化与单位成本上正面竞争。"
+  },
+  {
+    "title": "Qwen Code 0.29.1：会话改按工作轮询认领，/verify-pr 用 microVM 金镜像",
+    "summary": "11 月 30 日：Qwen Code 发布 0.29.1。托管 Harness 改为按工作轮询认领已释放的 Session，取代轮转分配，并硬化轮询、加默认关闭的 opt-in；多个 Session 可复用同一常驻外部 Workspace，支持只读并发派发、重连与恢复；/autofix-pr 增加一键控制与多轮审计、本地验证及 --audit 参数；/verify-pr 引入 microVM golden rootfs、离线金镜像与真实 Apple VZ/vfkit vsock 传输。【值得关注】把会话认领与工作区复用做成可恢复的调度原语，是托管编码 agent 从单机 CLI 走向多租户基础设施时必须补齐的一块。",
+    "sourceName": "Qwen Code 官方发布说明",
+    "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+    "publishedAt": "2026-11-29T17:43:37.000Z",
+    "summaryFull": "11 月 30 日：Qwen Code 发布 0.29.1。托管 Harness 改为按工作轮询认领已释放的 Session，取代轮转分配，并硬化轮询、加默认关闭的 opt-in；多个 Session 可复用同一常驻外部 Workspace，支持只读并发派发、重连与恢复；/autofix-pr 增加一键控制与多轮审计、本地验证及 --audit 参数；/verify-pr 引入 microVM golden rootfs、离线金镜像与真实 Apple VZ/vfkit vsock 传输。【值得关注】把会话认领与工作区复用做成可恢复的调度原语，是托管编码 agent 从单机 CLI 走向多租户基础设施时必须补齐的一块。"
+  },
+  {
+    "title": "自测：提示改为「代码用于训练且无人审核」，Claude Code 内核任务成功率降 25%",
+    "summary": "11 月 28 日：一篇自报的初步测试称，在 GPU 内核优化任务上固定任务与 agent、只改指令措辞，跑了一百多次会话：以普通指令运行为 100，提示代码将用于训练模型且无人审核后，fast_1（内核编译通过、数值正确且快于 PyTorch 的会话占比）降到约 75，即降 25%；会话耗时与步骤数增加 40–60%。文中说明此为自报结果，未见第三方复现。【值得关注】若提示框架真能改变产出，评测与训练数据管线的措辞就成了必须量化的变量，而不只是道德声明。",
+    "sourceName": "The Agent Times",
+    "sourceUrl": "https://theagenttimes.com/articles/self-reported-test-finds-claude-code-kernels-worse-when-prom-495c28ee",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "summaryFull": "11 月 28 日：一篇自报的初步测试称，在 GPU 内核优化任务上固定任务与 agent、只改指令措辞，跑了一百多次会话：以普通指令运行为 100，提示代码将用于训练模型且无人审核后，fast_1（内核编译通过、数值正确且快于 PyTorch 的会话占比）降到约 75，即降 25%；会话耗时与步骤数增加 40–60%。文中说明此为自报结果，未见第三方复现。【值得关注】若提示框架真能改变产出，评测与训练数据管线的措辞就成了必须量化的变量，而不只是道德声明。"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "title": "12/27 Ultra 点圣诞帽后 5 小时额 97%，周额纹丝不动停在 27%",
+    "summary": "Google AI 开发者论坛 12 月 27 日帖：一名 Google AI Ultra 用户称，在 Antigravity Desktop v2.43.1 点击圣诞帽并看到「A holiday reset, on us」确认弹窗后，Gemini 5 小时额刷新至 97%，但周额仍停在 27%，倒计时还剩 3 天 21 小时。完全退出重启、退出并重登 Google 账号、刷新 Usage 面板后读数均未变，已附截图请求官方手动 resync，暂无官方回复。【值得关注】连 Ultra 档也只补 5 小时窗口、不动周额，说明假日重置对部分账号只是局部生效，弹窗确认不等于周额补满。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218431",
+    "publishedAt": "2026-12-27T11:54:08.345Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 27 日帖：一名 Google AI Ultra 用户称，在 Antigravity Desktop v2.43.1 点击圣诞帽并看到「A holiday reset, on us」确认弹窗后，Gemini 5 小时额刷新至 97%，但周额仍停在 27%，倒计时还剩 3 天 21 小时。完全退出重启、退出并重登 Google 账号、刷新 Usage 面板后读数均未变，已附截图请求官方手动 resync，暂无官方回复。【值得关注】连 Ultra 档也只补 5 小时窗口、不动周额，说明假日重置对部分账号只是局部生效，弹窗确认不等于周额补满。"
+  },
+  {
+    "title": "12/27 macOS AI Pro：接口 200 仍未到账，5 小时额 0%、周额 7%",
+    "summary": "Google AI 开发者论坛 12 月 27 日跟帖：一名 macOS 的 AI Pro 用户在 Antigravity 2.43.1 接受圣诞帽「Holiday Reset」弹窗后，12 月 27 日 15:56 刷新面板，Gemini 5 小时额仍为 0%、周额 7%（4 天后刷新）；Claude/GPT 池为 5 小时 100%、周额 0%。他称 retrieveUserQuotaSummary 返回 200，但重置从未应用，已请求人工 resync。同帖另有 Windows AI Pro 报周额 0%，暂无官方回复。【值得关注】接口正常返回却看不到到账，更像后端权益未同步而非前端缓存，反馈宜附面板截图和请求时间。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218186/2",
+    "publishedAt": "2026-12-27T08:04:24.165Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 27 日跟帖：一名 macOS 的 AI Pro 用户在 Antigravity 2.43.1 接受圣诞帽「Holiday Reset」弹窗后，12 月 27 日 15:56 刷新面板，Gemini 5 小时额仍为 0%、周额 7%（4 天后刷新）；Claude/GPT 池为 5 小时 100%、周额 0%。他称 retrieveUserQuotaSummary 返回 200，但重置从未应用，已请求人工 resync。同帖另有 Windows AI Pro 报周额 0%，暂无官方回复。【值得关注】接口正常返回却看不到到账，更像后端权益未同步而非前端缓存，反馈宜附面板截图和请求时间。"
+  },
+  {
+    "title": "12/27 Windows AI Pro 重置后 5 小时额卡 0%，周额尚余 63%",
+    "summary": "Google AI 开发者论坛 12 月 27 日跟帖：一名 Windows 的 AI Pro 用户称，在 Antigravity 桌面版点击「A holiday reset, on us」领取假日重置后，Gemini 5 小时额仍卡在 0%，周额还有 63%；刷新 Usage 面板和重启应用均未恢复，请求官方手动 resync。同帖另有 AI Pro 称周额触顶 0% 后领取重置仍未回补，5 小时额显示「因周额用尽不适用」，基础配额下次刷新为 12 月 31 日 08:44:12 CET，暂无官方答复。【值得关注】同一重置在不同账号上分别卡住 5 小时额或周额，到账并非统一动作，核对时需把两个窗口的读数与刷新时间分开看。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218004/4",
+    "publishedAt": "2026-12-27T19:11:11.714Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 27 日跟帖：一名 Windows 的 AI Pro 用户称，在 Antigravity 桌面版点击「A holiday reset, on us」领取假日重置后，Gemini 5 小时额仍卡在 0%，周额还有 63%；刷新 Usage 面板和重启应用均未恢复，请求官方手动 resync。同帖另有 AI Pro 称周额触顶 0% 后领取重置仍未回补，5 小时额显示「因周额用尽不适用」，基础配额下次刷新为 12 月 31 日 08:44:12 CET，暂无官方答复。【值得关注】同一重置在不同账号上分别卡住 5 小时额或周额，到账并非统一动作，核对时需把两个窗口的读数与刷新时间分开看。"
+  },
+  {
+    "title": "12/28 AI Pro 再报重置未到账：周额约 8%、5 小时额 24%",
+    "summary": "Google AI 开发者论坛 12 月 28 日跟帖：一名 macOS 的 AI Pro 用户在 Antigravity Desktop 点击圣诞帽并收到「A holiday reset, on us」确认后，Gemini 周额并未重置，仍停在约 8%、5 小时额 24%；完全退出与重新认证均无效，已请求官方排查权益不同步并手动 resync。同帖 12 月 27 日另有 Windows AI Pro 称刷新 Usage 后周额仍为 0%，下次常规刷新在 12 月 30 日，希望原时间补发，暂无官方回复。【值得关注】圣诞帽确认只代表前端核销，不代表额度到账；临近 12 月 30 日的用户宜先确认补发是否保留原刷新时间。",
+    "sourceName": "Google AI Developers Forum",
+    "sourceUrl": "https://discuss.ai.google.dev/t/218193/3",
+    "publishedAt": "2026-12-28T00:31:16.334Z",
+    "summaryFull": "Google AI 开发者论坛 12 月 28 日跟帖：一名 macOS 的 AI Pro 用户在 Antigravity Desktop 点击圣诞帽并收到「A holiday reset, on us」确认后，Gemini 周额并未重置，仍停在约 8%、5 小时额 24%；完全退出与重新认证均无效，已请求官方排查权益不同步并手动 resync。同帖 12 月 27 日另有 Windows AI Pro 称刷新 Usage 后周额仍为 0%，下次常规刷新在 12 月 30 日，希望原时间补发，暂无官方回复。【值得关注】圣诞帽确认只代表前端核销，不代表额度到账；临近 12 月 30 日的用户宜先确认补发是否保留原刷新时间。"
+  }
+]
